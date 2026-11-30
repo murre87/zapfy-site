@@ -1,0 +1,387 @@
+#!/usr/bin/env python3
+# Zapfy website generator. Copyright (c) 2026 ProfitAlgos. All rights reserved.
+# Writes index.html (Swedish) and en/index.html (English) from one template.
+# Run from the repository root: python3 tools/build.py
+import html, os
+
+SITE = "https://murre87.github.io/zapfy-site/"
+PLAY = "https://play.google.com/store/apps/details?id=app.zapfy"
+
+T = {
+"sv": dict(
+  lang="sv", other="en", other_label="English", other_href="en/", root="",
+  title="Zapfy – IPTV-spelare för Android",
+  desc="Zapfy gör IPTV-tjänsten du redan har till en snygg app: tv-guide, filmer och serier, Chromecast och offline. För telefon, surfplatta och Android TV.",
+  nav=["Funktioner", "Offline", "Premium", "Frågor"],
+  get="Hämta appen",
+  h1="Din IPTV,<br>snyggt samlad.",
+  lead="Live-tv med en riktig tv-guide, filmer och serier med stora bilder, Chromecast och nedladdning för offline. Allt från tjänsten du redan betalar för.",
+  play_small="Ladda ned på", play_big="Google Play",
+  more="Se vad den kan",
+  hero_note="Android 7.0 och senare · telefon, surfplatta och Android TV",
+  works="Fungerar med",
+  formats=["Xtream API", "M3U-länk eller fil", "Stalker-portaler", "XMLTV-guider", "Chromecast", "Google TV"],
+  f=[
+    ("Allt på ett ställe", "Hem samlar det du faktiskt tittar på.",
+     "Fortsätt titta, senaste kanaler, favoriter och nya filmer och serier på en enda skärm. Sökningen letar i alla kanaler, filmer och serier samtidigt, i alla dina tjänster.",
+     ["Veckans topp 10 från TMDB, matchad mot det din tjänst faktiskt har", "Sök i alla tjänster på en gång", "Fortsätt där du slutade, även på en annan enhet"],
+     "01b_home_top10"),
+    ("Tv-guide", "En tv-guide som går att förstå.",
+     "Se vad som går nu och sedan på varje kanal, bläddra framåt i tiden och zappa med ett tryck. En kanalbanner visar vad du hamnat på.",
+     ["Nu och sedan på alla kanaler", "Favoriter, egna grupper, dolda och omdöpta kanaler", "Byter själv till en annan kopia när en ström hackar"],
+     "08_live_guide"),
+    ("Filmer och serier", "Filmer och serier som ser ut som de ska.",
+     "Stora bilder, betyg, skådespelare och handling på ditt språk. Serier visar säsonger och avsnitt, och knappen Fortsätt vet exakt vilket avsnitt du är på och hur mycket som är kvar.",
+     ["Handling översatt till ditt språk", "Nästa avsnitt startar automatiskt", "Välj ljudspråk och undertexter före start"],
+     "05_series_detail"),
+  ],
+  off_kicker="Offline",
+  off_h="Ladda ner en hel säsong. Titta var som helst.",
+  off_p="Välj kvalitet innan du laddar ner. Mindre filer betyder att hela säsongen får plats i mobilen inför flyget, stugan eller tåget.",
+  q=[("Original", "Som leverantören har filen"), ("1080p", "Full HD"), ("720p", "Ungefär hälften så stor"), ("360p", "Minst, för små skärmar")],
+  off_list=["Fortsätter själv efter avbrott och omstart", "Kan vänta på wifi innan den laddar ner", "Undertexter följer med", "Nedladdat blir huvudvyn när du är utan nät"],
+  cast_h="Casta till tv:n med ett tryck.",
+  cast_p="Skicka live-tv, filmer och serier till Chromecast och Google TV. Undertexterna följer med, och telefonen blir fjärrkontroll.",
+  big_h="Lika hemma på den stora skärmen.",
+  big_p="På surfplatta och Android TV får tv-guiden en förhandsvisning och plats för fler kanaler på en gång.",
+  priv_kicker="Integritet",
+  priv_h="Dina inloggningar stannar i telefonen.",
+  priv=[
+    ("Inga konton hos oss", "Zapfy har ingen egen server och inga egna konton. Appen pratar direkt med din tjänst."),
+    ("Ingen reklam", "Inga annonser och ingen spårning för reklam."),
+    ("Synk om du vill", "Logga in med Google för att synka Fortsätt titta och favoriter. Det sparas i en dold mapp i din egen Google Drive."),
+    ("Felsökning du styr", "En logg utan inloggningar hjälper oss att rätta fel. Stäng av den med ett tryck och radera det som skickats."),
+  ],
+  prem_kicker="Gratis och Premium",
+  prem_h="Börja gratis. Lås upp allt när du vill.",
+  prem_p="Alla får sju dagar med allt. Sedan fortsätter gratisversionen, eller så väljer du Premium som årsprenumeration i Google Play. Säg upp när du vill.",
+  free="Gratis", prem="Premium",
+  rows=[("Live-tv, tv-guide, filmer och serier", 1, 1), ("Sök, favoriter och topplistor", 1, 1), ("Bild-i-bild och minispelare", 1, 1),
+        ("Casta till Chromecast och Google TV", 0, 1), ("Ladda ner och titta offline", 0, 1), ("Egna grupper och dolda kategorier", 0, 1), ("Flera tjänster samtidigt", 0, 1)],
+  yes="Ingår", no="Ingår inte",
+  faq_h="Vanliga frågor",
+  faq=[
+    ("Ingår det kanaler eller filmer?", "Nej. Zapfy är en spelare. Du behöver ett eget konto hos en leverantör du har rätt att använda, och lägger till det i appen med Xtream-inloggning, M3U-länk eller fil, eller Stalker-portal."),
+    ("Vilka enheter fungerar den på?", "Android-telefoner och surfplattor med Android 7.0 eller senare, i stående och liggande läge, och Android TV."),
+    ("Varför ska jag lägga in en TMDB-nyckel?", "Topplistor, bilder och handling på ditt språk kommer från TMDB. Nyckeln är gratis och tar ett par minuter att skaffa, appen visar hur. Utan den fungerar allt annat som vanligt."),
+    ("Vad händer med mina inloggningar?", "De sparas bara i appen på din enhet. Om du slår på synk med Google och väljer att synka leverantörer sparas de krypterade i din egen Google Drive, aldrig hos oss."),
+    ("Fungerar nedladdning med alla tjänster?", "Det fungerar med filmer och serier som tjänsten låter dig spela. Live-tv kan inte laddas ner. Vissa leverantörer begränsar farten eller antalet anslutningar."),
+  ],
+  cta_h="Gör din IPTV snygg i kväll.",
+  cta_p="Sju dagar med allt, sedan bestämmer du.",
+  foot_privacy="Integritetspolicy", foot_contact="Kontakt",
+  foot_note="Zapfy är en spelare och innehåller inga kanaler, filmer eller serier. Bilderna på sidan visar påhittade titlar. Den här produkten använder TMDB:s API men är inte godkänd eller certifierad av TMDB. Google Play och Chromecast är varumärken som tillhör Google LLC.",
+  shot_alt={"01b_home_top10": "Zapfys startsida med topp 10 och fortsätt titta", "08_live_guide": "Tv-guiden i Zapfy", "05_series_detail": "Seriesida med säsonger och fortsätt-knapp",
+            "06_quality_picker": "Val av nedladdningskvalitet", "09_saved": "Nedladdat med lagringsmätare", "03_film_detail": "Filmsida", "07_live_list": "Kanallista", "02_films": "Filmer"},
+),
+"en": dict(
+  lang="en", other="sv", other_label="Svenska", other_href="../", root="../",
+  title="Zapfy – IPTV player for Android",
+  desc="Zapfy turns the IPTV service you already have into a beautiful app: TV guide, films and series, Chromecast and offline. For phone, tablet and Android TV.",
+  nav=["Features", "Offline", "Premium", "FAQ"],
+  get="Get the app",
+  h1="Your IPTV,<br>beautifully organised.",
+  lead="Live TV with a real programme guide, films and series with big artwork, Chromecast and downloads for offline. All from the service you already pay for.",
+  play_small="Get it on", play_big="Google Play",
+  more="See what it does",
+  hero_note="Android 7.0 and later · phone, tablet and Android TV",
+  works="Works with",
+  formats=["Xtream API", "M3U link or file", "Stalker portals", "XMLTV guides", "Chromecast", "Google TV"],
+  f=[
+    ("Everything in one place", "Home gathers what you actually watch.",
+     "Continue watching, recent channels, favourites and new films and series on one screen. Search looks through every channel, film and series at once, across all your services.",
+     ["Weekly Top 10 from TMDB, matched to what your service actually has", "Search every service at once", "Pick up where you left off, even on another device"],
+     "01b_home_top10"),
+    ("TV guide", "A TV guide that makes sense.",
+     "See what's on now and next on every channel, browse ahead and zap with one tap. A channel banner tells you where you landed.",
+     ["Now and next on every channel", "Favourites, your own groups, hidden and renamed channels", "Switches to another copy by itself when a stream stalls"],
+     "08_live_guide"),
+    ("Films and series", "Films and series that look the part.",
+     "Big artwork, ratings, cast and synopses in your language. Series show seasons and episodes, and Resume knows exactly which episode you're on and how much is left.",
+     ["Synopses translated to your language", "Next episode starts automatically", "Choose audio language and subtitles before you press play"],
+     "05_series_detail"),
+  ],
+  off_kicker="Offline",
+  off_h="Download a whole season. Watch anywhere.",
+  off_p="Pick the quality before you download. Smaller files mean the whole season fits on your phone for the plane, the cabin or the train.",
+  q=[("Original", "The file as your provider has it"), ("1080p", "Full HD"), ("720p", "About half the size"), ("360p", "Smallest, for small screens")],
+  off_list=["Resumes by itself after drop-outs and restarts", "Can wait for Wi-Fi before downloading", "Subtitles come along", "Downloads become the main view when you're offline"],
+  cast_h="Cast to your TV in one tap.",
+  cast_p="Send live TV, films and series to Chromecast and Google TV. Subtitles come along, and your phone becomes the remote.",
+  big_h="Just as at home on the big screen.",
+  big_p="On tablets and Android TV the guide gets a live preview and room for more channels at once.",
+  priv_kicker="Privacy",
+  priv_h="Your logins stay on your phone.",
+  priv=[
+    ("No accounts with us", "Zapfy has no server of its own and no accounts. The app talks straight to your service."),
+    ("No ads", "No adverts and no ad tracking."),
+    ("Sync if you want", "Sign in with Google to sync Continue watching and favourites. It's stored in a hidden folder in your own Google Drive."),
+    ("Diagnostics you control", "A log with logins removed helps us fix bugs. Turn it off in one tap and delete what was sent."),
+  ],
+  prem_kicker="Free and Premium",
+  prem_h="Start free. Unlock everything when you like.",
+  prem_p="Everyone gets seven days with everything. After that the free version carries on, or you choose Premium as a yearly subscription in Google Play. Cancel any time.",
+  free="Free", prem="Premium",
+  rows=[("Live TV, TV guide, films and series", 1, 1), ("Search, favourites and top lists", 1, 1), ("Picture-in-picture and mini player", 1, 1),
+        ("Cast to Chromecast and Google TV", 0, 1), ("Download and watch offline", 0, 1), ("Your own groups and hidden categories", 0, 1), ("Several services at once", 0, 1)],
+  yes="Included", no="Not included",
+  faq_h="Questions",
+  faq=[
+    ("Does it include channels or films?", "No. Zapfy is a player. You need your own account with a provider you're entitled to use, and add it in the app with an Xtream login, an M3U link or file, or a Stalker portal."),
+    ("Which devices does it run on?", "Android phones and tablets with Android 7.0 or later, in portrait and landscape, and Android TV."),
+    ("Why add a TMDB key?", "Top lists, artwork and synopses in your language come from TMDB. The key is free and takes a couple of minutes to get, and the app shows you how. Without it everything else works as usual."),
+    ("What happens to my logins?", "They're stored only in the app on your device. If you turn on Google sync and choose to sync providers, they're stored encrypted in your own Google Drive, never with us."),
+    ("Do downloads work with every service?", "They work with films and series your service lets you play. Live TV can't be downloaded. Some providers limit speed or the number of connections."),
+  ],
+  cta_h="Make your IPTV look good tonight.",
+  cta_p="Seven days with everything, then you decide.",
+  foot_privacy="Privacy policy", foot_contact="Contact",
+  foot_note="Zapfy is a player and does not include any channels, films or series. Images on this page show made-up titles. This product uses the TMDB API but is not endorsed or certified by TMDB. Google Play and Chromecast are trademarks of Google LLC.",
+  shot_alt={"01b_home_top10": "Zapfy home screen with Top 10 and continue watching", "08_live_guide": "The Zapfy TV guide", "05_series_detail": "Series page with seasons and resume button",
+            "06_quality_picker": "Choosing download quality", "09_saved": "Downloads with storage meter", "03_film_detail": "Film page", "07_live_list": "Channel list", "02_films": "Films"},
+),
+}
+
+POSTERS = [f"f{i:02d}" for i in range(1, 13)] + [f"s{i:02d}" for i in range(1, 9)]
+
+ICON = {
+ "check": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+ "dash": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 12h10" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>',
+ "play": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.6 2.3c-.4.4-.6 1-.6 1.7v16c0 .7.2 1.3.6 1.7l9.3-9.7z" fill="#00d3ff"/><path d="M17 15.2l-3.1-3.2 3.1-3.2 3.7 2.1c1.1.6 1.1 1.6 0 2.2z" fill="#ffce00"/><path d="M17 15.2 13.9 12 4.6 21.7c.4.4 1 .4 1.7 0z" fill="#ff3a44"/><path d="M17 8.8 6.3 2.3c-.7-.4-1.3-.4-1.7 0L13.9 12z" fill="#00f076"/></svg>',
+ "cast": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18.5a2.5 2.5 0 012.5 2.5M3 14.5a6.5 6.5 0 016.5 6.5M3 10.5A10.5 10.5 0 0113.5 21M3 7V5.5A1.5 1.5 0 014.5 4h15A1.5 1.5 0 0121 5.5v13a1.5 1.5 0 01-1.5 1.5H17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>',
+ "lock": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 10.5V8a3.5 3.5 0 017 0v2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>',
+ "noad": '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M6 18 18 6" stroke="currentColor" stroke-width="1.8"/></svg>',
+ "sync": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 8.5A7.5 7.5 0 005.3 9M5 15.5A7.5 7.5 0 0018.7 15M19 4v4.5h-4.5M5 20v-4.5h4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+ "bug": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M15.5 16.5l2 2 3.5-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
+}
+LOGO = '<svg class="mark" viewBox="0 0 168 168" aria-hidden="true"><rect width="168" height="168" rx="38" fill="#23252A"/><path d="M56 40c0-6 6-9 11-6l66 44c5 3 5 9 0 12l-66 44c-5 3-11 0-11-6z" fill="#F2A93B"/><path d="M92 52 70 88h16l-8 28 24-38H86z" fill="#16171A"/></svg>'
+
+
+def e(s):
+    return html.escape(s, quote=True)
+
+
+def phone(root, lang, shot, alt, cls=""):
+    return (f'<figure class="phone {cls}"><img src="{root}assets/shots/{lang}/{shot}.webp" alt="{e(alt)}" '
+            f'width="590" height="1278"></figure>')
+
+
+def play_btn(t, cls=""):
+    return (f'<a class="gp {cls}" href="{PLAY}" rel="noopener">{ICON["play"]}'
+            f'<span><small>{t["play_small"]}</small><b>{t["play_big"]}</b></span></a>')
+
+
+def page(t):
+    r, L = t["root"], t["lang"]
+    wall = "".join(f'<img src="{r}assets/art/{p}_poster.webp" alt="" width="300" height="450">' for p in POSTERS * 2)
+    feats = []
+    for i, (k, h, p, li, shot) in enumerate(t["f"]):
+        items = "".join(f"<li>{ICON['check']}<span>{e(x)}</span></li>" for x in li)
+        feats.append(f'''<section class="feat{' flip' if i % 2 else ''}" {'id="funktioner"' if i == 0 else ''}>
+  <div class="feat-text"><p class="kicker">{e(k)}</p><h2>{e(h)}</h2><p>{e(p)}</p><ul class="ticks">{items}</ul></div>
+  <div class="feat-pic">{phone(r, L, shot, t["shot_alt"][shot])}</div>
+</section>''')
+    quality = "".join(f'<li class="{"on" if j == 2 else ""}"><b>{e(a)}</b><span>{e(b)}</span></li>' for j, (a, b) in enumerate(t["q"]))
+    offl = "".join(f"<li>{ICON['check']}<span>{e(x)}</span></li>" for x in t["off_list"])
+    priv = "".join(f'<div class="pv">{ICON[ic]}<h3>{e(a)}</h3><p>{e(b)}</p></div>'
+                   for ic, (a, b) in zip(["lock", "noad", "sync", "bug"], t["priv"]))
+    rows = "".join(
+        f'<tr><th scope="row">{e(a)}</th>'
+        f'<td class="{"y" if f else "n"}" aria-label="{e(t["yes"] if f else t["no"])}">{ICON["check"] if f else ICON["dash"]}</td>'
+        f'<td class="y p" aria-label="{e(t["yes"])}">{ICON["check"]}</td></tr>' for a, f, p in t["rows"])
+    faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in t["faq"])
+    formats = "".join(f"<li>{e(x)}</li>" for x in t["formats"])
+    nav_ids = ["funktioner", "offline", "premium", "fragor"]
+    nav = "".join(f'<a href="#{i}">{e(n)}</a>' for i, n in zip(nav_ids, t["nav"]))
+    canonical = SITE + ("" if L == "sv" else "en/")
+    return f'''<!doctype html>
+<html lang="{L}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{e(t["title"])}</title>
+<meta name="description" content="{e(t["desc"])}">
+<link rel="canonical" href="{canonical}">
+<link rel="alternate" hreflang="sv" href="{SITE}">
+<link rel="alternate" hreflang="en" href="{SITE}en/">
+<meta property="og:title" content="{e(t["title"])}">
+<meta property="og:description" content="{e(t["desc"])}">
+<meta property="og:image" content="{SITE}assets/og.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#16171A">
+<link rel="icon" href="{r}favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="{r}assets/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{r}assets/site.css">
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="brand" href="{'./' if L == 'sv' else './'}">{LOGO}<span>Zapfy</span></a>
+  <nav class="links">{nav}</nav>
+  <a class="lang" href="{t["other_href"]}" hreflang="{t["other"]}" lang="{t["other"]}">{e(t["other_label"])}</a>
+  <a class="btn small" href="{PLAY}" rel="noopener">{e(t["get"])}</a>
+</div></header>
+
+<main>
+<section class="hero">
+  <div class="wall" aria-hidden="true"><div class="wall-in">{wall}</div></div>
+  <div class="hero-in">
+    <div class="hero-text">
+      <h1>{t["h1"]}</h1>
+      <p class="lead">{e(t["lead"])}</p>
+      <div class="ctas">{play_btn(t)}<a class="btn ghost" href="#funktioner">{e(t["more"])}</a></div>
+      <p class="note">{e(t["hero_note"])}</p>
+    </div>
+    <div class="hero-pic">
+      {phone(r, L, "03_film_detail", t["shot_alt"]["03_film_detail"], "back l")}
+      {phone(r, L, "07_live_list", t["shot_alt"]["07_live_list"], "back r")}
+      {phone(r, L, "01b_home_top10", t["shot_alt"]["01b_home_top10"], "front")}
+    </div>
+  </div>
+</section>
+
+<section class="works"><div class="works-in"><p>{e(t["works"])}</p><ul>{formats}</ul></div></section>
+
+{"".join(feats)}
+
+<section class="offline" id="offline"><div class="off-in">
+  <div class="off-pics">
+    {phone(r, L, "06_quality_picker", t["shot_alt"]["06_quality_picker"], "a")}
+    {phone(r, L, "09_saved", t["shot_alt"]["09_saved"], "b")}
+  </div>
+  <div class="off-text">
+    <p class="kicker">{e(t["off_kicker"])} <span class="tag">Premium</span></p>
+    <h2>{e(t["off_h"])}</h2>
+    <p>{e(t["off_p"])}</p>
+    <ul class="quality">{quality}</ul>
+    <ul class="ticks">{offl}</ul>
+  </div>
+</div></section>
+
+<section class="cast"><div class="cast-in">
+  <div class="cast-icon">{ICON["cast"]}</div>
+  <div><h2>{e(t["cast_h"])} <span class="tag">Premium</span></h2><p>{e(t["cast_p"])}</p></div>
+</div></section>
+
+<section class="big"><div class="big-in">
+  <div class="big-text"><h2>{e(t["big_h"])}</h2><p>{e(t["big_p"])}</p></div>
+  <figure class="tablet"><img src="{r}assets/shots/{L}/tablet_guide.webp" alt="{e(t["shot_alt"]["08_live_guide"])}" width="1600" height="1000"></figure>
+</div></section>
+
+<section class="privacy"><div class="priv-in">
+  <p class="kicker">{e(t["priv_kicker"])}</p>
+  <h2>{e(t["priv_h"])}</h2>
+  <div class="pv-grid">{priv}</div>
+</div></section>
+
+<section class="premium" id="premium"><div class="prem-in">
+  <div class="prem-text"><p class="kicker">{e(t["prem_kicker"])}</p><h2>{e(t["prem_h"])}</h2><p>{e(t["prem_p"])}</p>{play_btn(t)}</div>
+  <div class="table-wrap"><table class="cmp">
+    <thead><tr><th></th><th scope="col">{e(t["free"])}</th><th scope="col" class="p">{e(t["prem"])}</th></tr></thead>
+    <tbody>{rows}</tbody>
+  </table></div>
+</div></section>
+
+<section class="faq" id="fragor"><div class="faq-in">
+  <h2>{e(t["faq_h"])}</h2>
+  <div class="faq-list">{faq}</div>
+</div></section>
+
+<section class="cta"><div class="cta-in">
+  {LOGO}
+  <h2>{e(t["cta_h"])}</h2>
+  <p>{e(t["cta_p"])}</p>
+  {play_btn(t)}
+</div></section>
+</main>
+
+<footer class="foot"><div class="foot-in">
+  <div class="foot-row">
+    <a class="brand" href="./">{LOGO}<span>Zapfy</span></a>
+    <nav><a href="{r}{'privacy/' if L == 'sv' else 'privacy/#english'}">{e(t["foot_privacy"])}</a>
+    <a href="mailto:info@profitalgos.com">{e(t["foot_contact"])}: info@profitalgos.com</a>
+    <a href="{t["other_href"]}" lang="{t["other"]}">{e(t["other_label"])}</a></nav>
+  </div>
+  <p class="small">{e(t["foot_note"])}</p>
+  <p class="small">© 2026 ProfitAlgos (Take Mountain Invest AB). All rights reserved.</p>
+</div></footer>
+</body>
+</html>
+'''
+
+
+def md(src):
+    """Tiny Markdown subset: headings, paragraphs, lists, **bold**, `code`, [links](url), bare URLs."""
+    import re
+    def inline(t):
+        t = e(t)
+        t = re.sub(r"`([^`]+)`", r"<code>\1</code>", t)
+        t = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", t)
+        t = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)", r'<a href="\2">\1</a>', t)
+        t = re.sub(r'(?<!href=")(?<!">)(https?://[^\s<,)]+[^\s<,).])', r'<a href="\1">\1</a>', t)
+        return t
+    out, para, lst = [], [], []
+    def flush():
+        if para: out.append("<p>" + inline(" ".join(para)) + "</p>"); para.clear()
+        if lst: out.append("<ul>" + "".join("<li>" + inline(x) + "</li>" for x in lst) + "</ul>"); lst.clear()
+    for line in src.splitlines():
+        s = line.rstrip()
+        m = re.match(r"^(#{1,3}) (.*)", s)
+        if m:
+            flush(); n = len(m.group(1)); title = m.group(2)
+            ident = ' id="english"' if title.strip().lower() == "english" else (' id="svenska"' if title.strip().lower() == "svenska" else "")
+            out.append(f"<h{n}{ident}>{inline(title)}</h{n}>")
+        elif s.startswith("- "):
+            if para: flush()
+            lst.append(s[2:])
+        elif s.startswith("  ") and lst:
+            lst[-1] += " " + s.strip()
+        elif not s:
+            flush()
+        else:
+            if lst: flush()
+            para.append(s)
+    flush()
+    return "\n".join(out)
+
+
+def privacy():
+    body = md(open("privacy/policy.md").read())
+    return f'''<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zapfy – integritetspolicy / privacy policy</title>
+<meta name="description" content="Integritetspolicy för Zapfy. Privacy policy for Zapfy.">
+<link rel="canonical" href="{SITE}privacy/">
+<meta name="theme-color" content="#16171A">
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <a class="brand" href="../">{LOGO}<span>Zapfy</span></a>
+  <nav class="links"><a href="#svenska">Svenska</a><a href="#english">English</a></nav>
+  <a class="btn small" href="{PLAY}" rel="noopener">Google Play</a>
+</div></header>
+<main class="legal">
+{body}
+</main>
+<footer class="foot"><div class="foot-in"><p class="small">© 2026 ProfitAlgos (Take Mountain Invest AB). All rights reserved.</p></div></footer>
+</body>
+</html>
+'''
+
+
+if __name__ == "__main__":
+    os.makedirs("en", exist_ok=True)
+    open("index.html", "w").write(page(T["sv"]))
+    open("en/index.html", "w").write(page(T["en"]))
+    open("privacy/index.html", "w").write(privacy())
+    print("ok")
