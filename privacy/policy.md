@@ -1,6 +1,6 @@
 # Zapfy – integritetspolicy / Privacy policy
 
-Senast uppdaterad / Last updated: 2026-11-29
+Senast uppdaterad / Last updated: 2026-11-30
 
 ## Svenska
 
@@ -44,14 +44,14 @@ myaccount.google.com → Säkerhet → Appar från tredje part.
 - **Google Play**: köp i appen hanteras helt av Google Play. Zapfy ser aldrig dina betaluppgifter.
 - **Google Drive** (`googleapis.com`): bara om du loggat in med Google, se Synka med Google.
 
-### Diagnostik (på som standard, kan stängas av)
-Zapfy skickar automatiskt appens felsökningslogg till utvecklarens server (`energywizzard.profitalgos.com`):
+### Diagnostik (av som standard, du väljer själv att slå på)
+Om du slår på "Skicka statistik för utvärdering" skickar Zapfy appens felsökningslogg till utvecklarens server (`energywizzard.profitalgos.com`):
 loggrader, appversion, telefonmodell, Android-version och ett slumpat enhets-id på 8 tecken. Id:t är
 pseudonymt: det innehåller inget namn eller hårdvaru-id, men det knyter ihop loggar från samma installation.
 Servern ser också din IP-adress när loggen tas emot. Lösenord, nycklar, användarnamn i adresser och
-MAC-adresser tas bort innan något skrivs. Syftet är att hitta och rätta fel; den rättsliga grunden är
-berättigat intresse (att appen fungerar), och du kan när som helst invända genom att stänga av funktionen.
-Loggar sparas i 14 dagar på utvecklarens egen server inom EU och delas inte med någon. Du stänger av det under
+MAC-adresser tas bort innan något skrivs. Syftet är att utvärdera appen och hitta och rätta fel; den rättsliga grunden är
+ditt samtycke, som du när som helst kan dra tillbaka genom att stänga av funktionen.
+Loggar sparas i 14 dagar på utvecklarens egen server inom EU och delas inte med någon. Du slår på eller av det under
 Inställningar → Om → Diagnostik, och knappen "Radera mina uppladdade loggar" tar bort det som redan skickats.
 
 ### Barn
@@ -101,14 +101,14 @@ the TMDB key you added yourself, no personal data; Chromecast and devices on you
 on; Google Play for in-app purchases, handled entirely by Google; Google Drive (`googleapis.com`) only if you
 signed in with Google.
 
-**Diagnostics (on by default, can be turned off):** Zapfy automatically sends its troubleshooting log to the
+**Diagnostics (off by default, you choose to turn it on):** If you turn on "Send statistics for evaluation purposes", Zapfy sends its troubleshooting log to the
 developer's server (`energywizzard.profitalgos.com`): log lines, app version, phone model, Android version and
 a random 8-character device id. The id is pseudonymous: it holds no name or hardware id, but it links logs
 from the same installation. The server also sees your IP address when it receives a log. Passwords, keys,
-usernames in URLs and MAC addresses are removed before anything is written. Purpose: finding and fixing bugs;
-legal basis: legitimate interest (keeping the app working), and you can object at any time by turning it off.
+usernames in URLs and MAC addresses are removed before anything is written. Purpose: evaluating the app and finding and fixing bugs;
+legal basis: your consent, which you can withdraw at any time by turning it off.
 Logs are kept for 14 days on the developer's own server in the EU and are not shared with anyone.
-Turn it off in Settings → About → Diagnostics; "Delete my uploaded logs" removes what was already sent.
+Turn it on or off in Settings → About → Diagnostics; "Delete my uploaded logs" removes what was already sent.
 
 **Children:** Zapfy is not directed at children and collects no data from anyone.
 
