@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Suggest an improvement – Zapfy</title>
+<meta name="description" content="What&#x27;s missing, what bugs you, what would make Zapfy better? We read everything.">
+<link rel="canonical" href="https://murre87.github.io/zapfy-site/feedback/">
+<link rel="alternate" hreflang="en" href="https://murre87.github.io/zapfy-site/feedback/">
+<link rel="alternate" hreflang="sv" href="https://murre87.github.io/zapfy-site/sv/feedback/">
+<meta name="theme-color" content="#16171A">
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<script>{try{var q=new URLSearchParams(location.search);if(!q.has('lang')&&/^sv\b/i.test(navigator.language||'')){location.replace('../sv/feedback/'+location.search)}}catch(e){}}</script>
+<header class="top"><div class="top-in">
+  <a class="brand" href="../"><svg class="mark" viewBox="0 0 168 168" aria-hidden="true"><rect width="168" height="168" rx="38" fill="#23252A"/><path d="M56 40c0-6 6-9 11-6l66 44c5 3 5 9 0 12l-66 44c-5 3-11 0-11-6z" fill="#F2A93B"/><path d="M92 52 70 88h16l-8 28 24-38H86z" fill="#16171A"/></svg><span>Zapfy</span></a>
+  <a class="lang" href="../sv/feedback/" lang="sv">Svenska</a>
+</div></header>
+<main class="legal fb-page">
+  <h1>Suggest an improvement</h1>
+  <p class="lead">What&#x27;s missing, what bugs you, what would make Zapfy better? We read everything.</p>
+  <form id="fb" novalidate>
+    <fieldset><legend>What is it about?</legend><div class="chips"><label class="chip"><input type="radio" name="kind" value="Idea or wish" checked><span>Idea or wish</span></label><label class="chip"><input type="radio" name="kind" value="Something doesn&#x27;t work"><span>Something doesn&#x27;t work</span></label><label class="chip"><input type="radio" name="kind" value="Other"><span>Other</span></label></div></fieldset>
+    <label for="msg">Your suggestion</label>
+    <textarea id="msg" rows="7" placeholder="For example: I&#x27;d like to sort channels by number."></textarea>
+    <p class="err" id="err" hidden>Write a few words first.</p>
+    <label for="ver">App version (if you know it)</label>
+    <input id="ver" type="text" inputmode="decimal" autocomplete="off">
+    <button class="btn" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.6 10.8c.7.5 1.1 1.3 1.1 2.2h5c0-.9.4-1.7 1.1-2.2A6 6 0 0012 3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Open email and send</button>
+  </form>
+  <p class="small fb-note">The button opens your email app with the text filled in, so you see exactly what is sent before you press Send. You can also email us directly at <a href="mailto:info@profitalgos.com">info@profitalgos.com</a>.</p>
+  <p><a href="../">Back to the home page</a></p>
+</main>
+<footer class="foot"><div class="foot-in"><p class="small">© 2026 ProfitAlgos (Take Mountain Invest AB). All rights reserved.</p></div></footer>
+<script>{
+var q=new URLSearchParams(location.search),f=document.getElementById('fb'),m=document.getElementById('msg'),v=document.getElementById('ver'),er=document.getElementById('err');
+var src=q.get('src')||'web';v.value=(q.get('v')||'').slice(0,40);
+f.addEventListener('submit',function(ev){ev.preventDefault();var txt=m.value.trim();if(!txt){er.hidden=false;m.focus();return}er.hidden=true;
+var kind=(f.querySelector('input[name=kind]:checked')||{value:''}).value;
+var subject="Zapfy suggestion"+': '+kind;
+var body=txt+'\n\n--\n'+(v.value?'Zapfy '+v.value+'\n':'')+'Source: '+src;
+location.href='mailto:info@profitalgos.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);});
+}</script>
+</body>
+</html>
