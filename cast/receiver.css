@@ -1,0 +1,18 @@
+/* Zapfy: look of Google's Styled Media Receiver on the TV (registered in the Cast Developer Console).
+   Copyright (C) 2026 ProfitAlgos. All rights reserved. */
+.background {
+  background: #1b1c20 radial-gradient(120% 90% at 30% 20%, #33363d 0%, #1b1c20 60%, #121316 100%);
+}
+.logo {
+  background-image: url(logo.png);
+}
+.progressBar {
+  background-color: #F2A93B;
+}
+.splash {
+  background-image: url(splash.jpg);
+}
+.watermark {
+  background-image: url(watermark.png);
+  background-size: 57px 57px;
+}
