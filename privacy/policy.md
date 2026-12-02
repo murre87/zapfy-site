@@ -41,6 +41,8 @@ myaccount.google.com → Säkerhet → Appar från tredje part.
   beskrivningar, med den TMDB-nyckel du själv lagt in. Inga personuppgifter skickas. TMDB:s egen integritetspolicy gäller där.
 - **Chromecast/enheter i ditt hemnätverk**: bara när du själv castar.
 - **Programguider (XMLTV) du väljer att slå på**: själva nedladdningen av guiden.
+- **Fria kanaler (iptv-org)**: bara om du slår på Fria kanaler. Appen hämtar då den öppna kanallistan från
+  `iptv-org.github.io` (GitHub) och videon direkt från respektive kanal. Inga personuppgifter skickas.
 - **Google Play**: köp i appen hanteras helt av Google Play. Zapfy ser aldrig dina betaluppgifter.
 - **Google Drive** (`googleapis.com`): bara om du loggat in med Google, se Synka med Google.
 
@@ -98,7 +100,7 @@ remove Zapfy's access at myaccount.google.com → Security → Third-party apps.
 **Where the app connects:** your own services (to fetch lists, guide and video, sending your login as the
 service requires); The Movie Database (TMDB) with a title and year for charts, artwork and synopses, using
 the TMDB key you added yourself, no personal data; Chromecast and devices on your home network only when you cast; guide (XMLTV) feeds you turn
-on; Google Play for in-app purchases, handled entirely by Google; Google Drive (`googleapis.com`) only if you
+on; the open iptv-org channel list (`iptv-org.github.io`, GitHub) and the channels' own streams, only if you turn on Free channels, no personal data; Google Play for in-app purchases, handled entirely by Google; Google Drive (`googleapis.com`) only if you
 signed in with Google.
 
 **Diagnostics (off by default, you choose to turn it on):** If you turn on "Send statistics for evaluation purposes", Zapfy sends its troubleshooting log to the
