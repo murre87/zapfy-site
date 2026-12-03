@@ -62,6 +62,7 @@ T = {
   off_list=["Fortsätter själv efter avbrott och omstart", "Kan vänta på wifi innan den laddar ner", "Undertexter följer med", "Nedladdat blir huvudvyn när du är utan nät"],
   cast_h="Casta till tv:n med ett tryck.",
   cast_p="Skicka live-tv, filmer och serier till Chromecast och Google TV. Undertexterna följer med, och telefonen blir fjärrkontroll.",
+  cast_tv="Har du Google TV eller Android TV? Installera appen Zapfy TV på tv:n. Då spelar tv:n själv det du castar från telefonen: jämnare uppspelning, undertexter direkt ur filmen och telefonen blir ledig.",
   big_h="Lika hemma på den stora skärmen.",
   big_p="På surfplatta och Android TV får tv-guiden en förhandsvisning och plats för fler kanaler på en gång.",
   priv_kicker="Integritet",
@@ -148,6 +149,7 @@ T = {
   off_list=["Resumes by itself after drop-outs and restarts", "Can wait for Wi-Fi before downloading", "Subtitles come along", "Downloads become the main view when you're offline"],
   cast_h="Cast to your TV in one tap.",
   cast_p="Send live TV, films and series to Chromecast and Google TV. Subtitles come along, and your phone becomes the remote.",
+  cast_tv="Got a Google TV or Android TV? Install the Zapfy TV app on the TV. The TV then plays what you cast from your phone itself: smoother playback, subtitles straight from the film, and your phone is free.",
   big_h="Just as at home on the big screen.",
   big_p="On tablets and Android TV the guide gets a live preview and room for more channels at once.",
   priv_kicker="Privacy",
@@ -316,7 +318,7 @@ def page(t):
 
 <section class="cast"><div class="cast-in">
   <div class="cast-icon">{ICON["cast"]}</div>
-  <div><h2>{e(t["cast_h"])} <span class="tag">Premium</span></h2><p>{e(t["cast_p"])}</p></div>
+  <div><h2>{e(t["cast_h"])} <span class="tag">Premium</span></h2><p>{e(t["cast_p"])}</p><p>{e(t["cast_tv"])}</p></div>
 </div></section>
 
 <section class="big"><div class="big-in">
