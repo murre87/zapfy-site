@@ -1,6 +1,6 @@
 # Zapfy – integritetspolicy / Privacy policy
 
-Senast uppdaterad / Last updated: 2026-12-11
+Senast uppdaterad / Last updated: 2026-12-21
 
 Gäller appen Zapfy på telefon och surfplatta och TV-appen Zapfy TV. / Covers the Zapfy app on phones and tablets and the TV app Zapfy TV.
 
@@ -57,6 +57,14 @@ inget och har ingen inloggning. Den tar bara emot det telefonen castar och hämt
 Medan du castar skickar Zapfy TV en kort teknisk logg (t.ex. vilken film som startade, bildformat och fel) till
 telefonen i ditt hemnätverk. Telefonen lägger den i sin egen felsökningslogg, med samma maskning, och den skickas
 till oss bara om du har slagit på Diagnostik i telefonappen.
+
+### AI-guiden och kraschrapportering (Google Firebase)
+
+AI-guiden (Google Firebase AI): bara om du själv ställer en fråga och först godkänt förklaringen i appen. Med varje fråga skickas din fråga, datum och klockslag och sammanhang ur din Zapfy (matchande titlar, kommande sportmatcher, tv-program med kanalnamn och tider; vid "visa fler" även tidigare förslag). Leverantörsinloggning och strömadresser skickas aldrig. Samtycket kan återkallas i Inställningar.
+
+Kraschrapportering (Google Firebase Crashlytics): om appen kraschar skickas stackspår, appversion, enhetsmodell, Android-version och en installationsidentifierare till Google så felet kan rättas. Leverantörsinloggning och strömadresser bifogas aldrig.
+
+Röst-sök använder systemets taligenkännare; Zapfy spelar inte in eller sparar ljud.
 
 ### Diagnostik (av som standard, du väljer själv att slå på)
 Om du slår på "Skicka statistik för utvärdering" skickar Zapfy appens felsökningslogg till utvecklarens server (`energywizzard.profitalgos.com`):
@@ -124,6 +132,8 @@ on; the open iptv-org channel list (`iptv-org.github.io`, GitHub) and the channe
 signed in with Google.
 
 **Zapfy TV:** Zapfy TV on Google TV/Android TV collects no data and sends nothing to us. It stores nothing and has no sign-in; it only receives what the phone casts and fetches the video straight from your service. While you cast, Zapfy TV sends a short technical log (such as which video started, the picture format and errors) to the phone on your home network. The phone adds it to its own troubleshooting log, masked the same way, and it only reaches us if you turned on Diagnostics in the phone app.
+
+**AI guide and crash reporting (Google Firebase):** AI guide (Google Firebase AI): only if you ask the AI guide a question and first accepted the in-app explanation. Your question, the date and time, and context from your Zapfy (matching library titles, upcoming sport fixtures and TV programmes with channel names and times; on "show more" also your previous suggestions) are sent with every question. Provider logins and stream addresses are never sent. Consent can be withdrawn in Settings. Crash reporting (Google Firebase Crashlytics): if the app crashes, a crash report with stack trace, app version, device model, Android version and an installation identifier is sent to Google so the fault can be found and fixed. Provider logins and stream addresses are never attached. Voice search uses the system speech recogniser; Zapfy does not record or store audio.
 
 **Diagnostics (off by default, you choose to turn it on):** If you turn on "Send statistics for evaluation purposes", Zapfy sends its troubleshooting log to the
 developer's server (`energywizzard.profitalgos.com`): log lines, app version, phone model, Android version and
