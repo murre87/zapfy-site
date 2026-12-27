@@ -12,13 +12,13 @@ MAIL = "info@profitalgos.com"
 T = {
 "sv": dict(
   lang="sv", other="en", other_label="English", other_href="../", root="../",
-  title="Zapfy – IPTV-spelare för Android",
+  title="Zapfy: IPTV Player – för TV och mobil",
   desc="Zapfy gör IPTV-tjänsten du redan har till en snygg app: tv-guide, filmer och serier, Chromecast och offline. För telefon, surfplatta och Android TV.",
   nav=["Funktioner", "Premium", "Frågor", "Ladda ner"],
   dl_btn="Ladda ner APK", dl_meta="Gratis · Android 7.0+",
   soon_small="Kommer snart till", soon_big="Google Play",
   dl_kicker="Ladda ner", dl_h="Installera Zapfy i dag.",
-  dl_p="Zapfy kommer snart till Google Play. Tills dess kan du installera appen direkt härifrån. Du får 30 dagar med allt i Premium, sedan fortsätter gratisversionen.",
+  dl_p="Zapfy: IPTV Player finns på Google Play för Android TV, telefon och surfplatta. Samsung TV (Tizen) är på väg. Gratisversionen räcker långt, Premium låser upp allt.",
   dl_steps=[("Ladda ner APK-filen", "Tryck på knappen på din Android-telefon, surfplatta eller tv."),
             ("Tillåt installation", "Android frågar en gång om webbläsaren får installera appar. Svara Tillåt."),
             ("Öppna och lägg till din tjänst", "Lägg in din Xtream-inloggning, M3U-länk eller Stalker-portal.")],
@@ -38,7 +38,7 @@ T = {
   lead="Live-tv med en riktig tv-guide, filmer och serier med stora bilder, Chromecast och nedladdning för offline. Allt från tjänsten du redan betalar för.",
   play_small="Ladda ned på", play_big="Google Play",
   more="Se vad den kan",
-  hero_note="Kommer snart till Google Play · Android 7.0 och senare, telefon, surfplatta och Android TV",
+  hero_note="Finns på Google Play · Android TV, telefon och surfplatta · Samsung TV (Tizen) kommer",
   works="Fungerar med",
   formats=["Xtream API", "M3U-länk eller fil", "Stalker-portaler", "XMLTV-guider", "Chromecast", "Google TV"],
   f=[
@@ -68,22 +68,22 @@ T = {
   priv_kicker="Integritet",
   priv_h="Dina inloggningar stannar i telefonen.",
   priv=[
-    ("Inga konton hos oss", "Zapfy har ingen egen server och inga egna konton. Appen pratar direkt med din tjänst."),
+    ("Konto om du vill", "Zapfy-konto med e-postkod, Google, Apple, Microsoft eller Samsung synkar tjänster, grupper, favoriter och sport mellan TV och mobil. Premium följer kontot."),
     ("Ingen reklam", "Inga annonser och ingen spårning för reklam."),
-    ("Synk om du vill", "Logga in med Google för att synka Fortsätt titta och favoriter. Det sparas i en dold mapp i din egen Google Drive."),
-    ("Felsökning bara om du vill", "Inget skickas till oss om du inte själv slår på felsökningsloggen. Den innehåller inga inloggningar och kan stängas av när som helst."),
+    ("Krypterad synk", "Din setup sparas krypterat. Tjänsteuppgifter och lösenord hamnar aldrig i kraschdata."),
+    ("Kraschinsamling med avstängning", "Kraschrapporter hjälper oss fixa fel och är på som standard. Stäng av i inställningar när du vill."),
   ],
   prem_kicker="Gratis och Premium",
   prem_h="Börja gratis. Lås upp allt när du vill.",
-  prem_p="Alla får 30 dagar med allt. Sedan fortsätter gratisversionen. Premium som årsprenumeration kommer med Google Play-versionen, och du säger upp när du vill.",
+  prem_p="Premium kostar 69 kr per år eller 249 kr för alltid, köps i Google Play och gäller på upp till 5 enheter. Gratis: live-tv, tablå, filmer och serier, sök och favoriter, en tjänst. Premium: catchup, dölja grupper och kanaler, sortering, egna grupper, flera tjänster, Chromecast och nedladdning.",
   free="Gratis", prem="Premium",
-  rows=[("Live-tv, tv-guide, filmer och serier", 1, 1), ("Sök, favoriter och topplistor", 1, 1), ("Bild-i-bild och minispelare", 1, 1),
-        ("Casta till Chromecast och Google TV", 0, 1), ("Ladda ner och titta offline", 0, 1), ("Egna grupper och dolda kategorier", 0, 1), ("Flera tjänster samtidigt", 0, 1)],
+  rows=[("Live-tv, tv-guide, filmer och serier", 1, 1), ("Sök, favoriter och topplistor", 1, 1), ("En tjänst, bild-i-bild och minispelare", 1, 1),
+        ("Catchup – se program i efterhand", 0, 1), ("Dölja grupper och kanaler, sortering, egna grupper", 0, 1), ("Flera tjänster samtidigt", 0, 1), ("Casta till Chromecast och Google TV", 0, 1), ("Ladda ner och titta offline", 0, 1)],
   yes="Ingår", no="Ingår inte",
   faq_h="Vanliga frågor",
   faq=[
     ("Ingår det kanaler eller filmer?", "Nej. Zapfy är en spelare. Du behöver ett eget konto hos en leverantör du har rätt att använda, och lägger till det i appen med Xtream-inloggning, M3U-länk eller fil, eller Stalker-portal."),
-    ("Vilka enheter fungerar den på?", "Android-telefoner och surfplattor med Android 7.0 eller senare, i stående och liggande läge, och Android TV."),
+    ("Vilka enheter fungerar den på?", "Android TV, telefoner och surfplattor med Android 7.0 eller senare. Samsung TV med Tizen är på väg, samma konto och synk."),
     ("Varför ska jag lägga in en TMDB-nyckel?", "Topplistor, bilder och handling på ditt språk kommer från TMDB. Nyckeln är gratis och tar ett par minuter att skaffa, appen visar hur. Utan den fungerar allt annat som vanligt."),
     ("Vad händer med mina inloggningar?", "De sparas bara i appen på din enhet. Om du slår på synk med Google och väljer att synka leverantörer sparas de krypterade i din egen Google Drive, aldrig hos oss."),
     ("Hur uppdateras appen?", "Appen kollar själv efter nya versioner. När en finns får du en fråga i appen och kan uppdatera med ett tryck."),
@@ -91,7 +91,7 @@ T = {
     ("Fungerar nedladdning med alla tjänster?", "Det fungerar med filmer och serier som tjänsten låter dig spela. Live-tv kan inte laddas ner. Vissa leverantörer begränsar farten eller antalet anslutningar."),
   ],
   cta_h="Gör din IPTV snygg i kväll.",
-  cta_p="30 dagar med allt i Premium, sedan fortsätter gratisversionen.",
+  cta_p="Gratis på Google Play. Premium 69 kr/år eller 249 kr för alltid.",
   foot_privacy="Integritetspolicy", foot_contact="Kontakt",
   foot_note="Zapfy är en spelare och innehåller inga kanaler, filmer eller serier. Bilderna på sidan visar påhittade titlar. Den här produkten använder TMDB:s API men är inte godkänd eller certifierad av TMDB. Google Play och Chromecast är varumärken som tillhör Google LLC.",
   shot_alt={"01b_home_top10": "Zapfys startsida med topp 10 och fortsätt titta", "08_live_guide": "Tv-guiden i Zapfy", "05_series_detail": "Seriesida med säsonger och fortsätt-knapp",
@@ -99,13 +99,13 @@ T = {
 ),
 "en": dict(
   lang="en", other="sv", other_label="Svenska", other_href="sv/", root="",
-  title="Zapfy – IPTV player for Android",
+  title="Zapfy: IPTV Player – for TV and phone",
   desc="Zapfy turns the IPTV service you already have into a beautiful app: TV guide, films and series, Chromecast and offline. For phone, tablet and Android TV.",
   nav=["Features", "Premium", "FAQ", "Download"],
   dl_btn="Download APK", dl_meta="Free · Android 7.0+",
   soon_small="Coming soon to", soon_big="Google Play",
   dl_kicker="Download", dl_h="Install Zapfy today.",
-  dl_p="Zapfy is coming to Google Play soon. Until then you can install it straight from here. You get 30 days with everything in Premium, then the free version carries on.",
+  dl_p="Zapfy: IPTV Player is on Google Play for Android TV, phone and tablet. Samsung TV (Tizen) is on its way. The free version goes a long way, Premium unlocks everything.",
   dl_steps=[("Download the APK file", "Tap the button on your Android phone, tablet or TV."),
             ("Allow the install", "Android asks once whether your browser may install apps. Choose Allow."),
             ("Open it and add your service", "Enter your Xtream login, M3U link or Stalker portal.")],
@@ -125,7 +125,7 @@ T = {
   lead="Live TV with a real programme guide, films and series with big artwork, Chromecast and downloads for offline. All from the service you already pay for.",
   play_small="Get it on", play_big="Google Play",
   more="See what it does",
-  hero_note="Coming soon to Google Play · Android 7.0 and later, phone, tablet and Android TV",
+  hero_note="On Google Play · Android TV, phone and tablet · Samsung TV (Tizen) coming",
   works="Works with",
   formats=["Xtream API", "M3U link or file", "Stalker portals", "XMLTV guides", "Chromecast", "Google TV"],
   f=[
@@ -155,22 +155,22 @@ T = {
   priv_kicker="Privacy",
   priv_h="Your logins stay on your phone.",
   priv=[
-    ("No accounts with us", "Zapfy has no server of its own and no accounts. The app talks straight to your service."),
+    ("Account if you want", "A Zapfy account with email code, Google, Apple, Microsoft or Samsung syncs services, groups, favourites and sport across TV and phone. Premium follows the account."),
     ("No ads", "No adverts and no ad tracking."),
-    ("Sync if you want", "Sign in with Google to sync Continue watching and favourites. It's stored in a hidden folder in your own Google Drive."),
-    ("Diagnostics only if you want", "Nothing is sent to us unless you turn on the troubleshooting log yourself. It contains no logins and you can turn it off any time."),
+    ("Encrypted sync", "Your setup is stored encrypted. Service details and passwords never end up in crash data."),
+    ("Crash reports with an off switch", "Crash reports help us fix faults and are on by default. Turn them off in settings any time."),
   ],
   prem_kicker="Free and Premium",
   prem_h="Start free. Unlock everything when you like.",
-  prem_p="Everyone gets 30 days with everything. After that the free version carries on. Premium as a yearly subscription arrives with the Google Play version, and you can cancel any time.",
+  prem_p="Premium is 69 SEK per year or 249 SEK forever, bought in Google Play and valid on up to 5 devices. Free: live TV, guide, films and series, search and favourites, one service. Premium: catch-up, hiding groups and channels, sorting, custom groups, multiple services, Chromecast and downloads.",
   free="Free", prem="Premium",
-  rows=[("Live TV, TV guide, films and series", 1, 1), ("Search, favourites and top lists", 1, 1), ("Picture-in-picture and mini player", 1, 1),
-        ("Cast to Chromecast and Google TV", 0, 1), ("Download and watch offline", 0, 1), ("Your own groups and hidden categories", 0, 1), ("Several services at once", 0, 1)],
+  rows=[("Live TV, TV guide, films and series", 1, 1), ("Search, favourites and top lists", 1, 1), ("One service, picture-in-picture and mini player", 1, 1),
+        ("Catch-up – watch programmes afterwards", 0, 1), ("Hide groups and channels, sorting, custom groups", 0, 1), ("Several services at once", 0, 1), ("Cast to Chromecast and Google TV", 0, 1), ("Download and watch offline", 0, 1)],
   yes="Included", no="Not included",
   faq_h="Questions",
   faq=[
     ("Does it include channels or films?", "No. Zapfy is a player. You need your own account with a provider you're entitled to use, and add it in the app with an Xtream login, an M3U link or file, or a Stalker portal."),
-    ("Which devices does it run on?", "Android phones and tablets with Android 7.0 or later, in portrait and landscape, and Android TV."),
+    ("Which devices does it run on?", "Android TV, phones and tablets with Android 7.0 or later. Samsung TV with Tizen is on its way, same account and sync."),
     ("Why add a TMDB key?", "Top lists, artwork and synopses in your language come from TMDB. The key is free and takes a couple of minutes to get, and the app shows you how. Without it everything else works as usual."),
     ("What happens to my logins?", "They're stored only in the app on your device. If you turn on Google sync and choose to sync providers, they're stored encrypted in your own Google Drive, never with us."),
     ("How does the app update?", "The app checks for new versions itself. When there is one, it asks you and you can update in one tap."),
@@ -178,7 +178,7 @@ T = {
     ("Do downloads work with every service?", "They work with films and series your service lets you play. Live TV can't be downloaded. Some providers limit speed or the number of connections."),
   ],
   cta_h="Make your IPTV look good tonight.",
-  cta_p="30 days with everything in Premium, then the free version carries on.",
+  cta_p="Free on Google Play. Premium 69 SEK/year or 249 SEK forever.",
   foot_privacy="Privacy policy", foot_contact="Contact",
   foot_note="Zapfy is a player and does not include any channels, films or series. Images on this page show made-up titles. This product uses the TMDB API but is not endorsed or certified by TMDB. Google Play and Chromecast are trademarks of Google LLC.",
   shot_alt={"01b_home_top10": "Zapfy home screen with Top 10 and continue watching", "08_live_guide": "The Zapfy TV guide", "05_series_detail": "Series page with seasons and resume button",
@@ -213,14 +213,14 @@ def phone(root, lang, shot, alt, cls=""):
 
 
 def play_btn(t, cls=""):
-    """Download button for the website APK. Until the app is on Play the Play badge is a 'coming soon' label."""
-    return (f'<a class="btn dl {cls}" href="{APK}" rel="noopener">{ICON["down"]}'
-            f'<span><b>{e(t["dl_btn"])}</b><small>{e(t["dl_meta"])}</small></span></a>')
+    """Primary button: official Google Play listing."""
+    return (f'<a class="btn dl {cls}" href="{PLAY}" rel="noopener">{ICON["play"]}'
+            f'<span><small>{e(t["play_small"])}</small><b>{e(t["play_big"])}</b></span></a>')
 
 
 def soon_badge(t):
-    return (f'<span class="gp soon" title="{e(t["soon_small"])} {e(t["soon_big"])}">{ICON["play"]}'
-            f'<span><small>{e(t["soon_small"])}</small><b>{e(t["soon_big"])}</b></span></span>')
+    return (f'<a class="gp" href="{APK}" rel="noopener">{ICON["down"]}'
+            f'<span><b>{e(t["dl_btn"])}</b><small>{e(t["dl_meta"])}</small></span></a>')
 
 
 def page(t):
