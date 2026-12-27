@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Localized Nordic-blue site screenshots with own generated example posters.
-Posters are drawn here (invented titles per language, no third-party artwork),
-so they are free to use commercially. Legal footnote rendered by tools/build.py."""
+Own posters drawn here (invented titles per language) mixed with public-domain
+classic posters from Wikimedia Commons, see POSTER-LICENCES.md. Legal footnote rendered by tools/build.py."""
 import json, os, urllib.request
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -89,8 +89,14 @@ def make_poster(lang,title,i,w=400,h=600):
         y+=size+8
     d.rectangle([22,h-34,86,h-28],fill=acc)
     return im
+CLASSICS=["voyage-lune.jpg","the-kid.jpg","safety-last.jpg","the-general.jpg","metropolis.jpg","steamboat-bill.jpg"]
+def classic(i,w=400,h=600):
+    src=Image.open(f"assets/art/classics/{CLASSICS[i%len(CLASSICS)]}").convert("RGB")
+    im=Image.new("RGB",(w,h),BG); paste_cover(im,(0,0,w,h),src); return im
 def posters(lang):
-    return [make_poster(lang,t,i) for i,t in enumerate(TITLES.get(lang,TITLES["en"]))]
+    own=[make_poster(lang,t,i) for i,t in enumerate(TITLES.get(lang,TITLES["en"]))]
+    # mix: classic, own, classic, own ... (6 classics + 6 own)
+    return [classic(i//2) if i%2==0 else own[i] for i in range(12)]
 
 def rr(d,box,r,fill=None,outline=None,w=1): d.rounded_rectangle(box,r,fill=fill,outline=outline,width=w)
 def text(d,xy,s,lang,size=30,fill=INK,anchor="la",bold=True):
