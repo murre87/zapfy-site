@@ -1,6 +1,6 @@
 /* Zapfy website. Copyright (c) 2026 ProfitAlgos. All rights reserved.
-   Brand: graphite + amber, Manrope (same as the app). One dark visual world, like a cinema at night. */
-:root{color-scheme:dark;--bg:#121316;--bg2:#17181c;--card:#1e2025;--line:#2c2f36;--ink:#f4f2ee;--mute:#a9abb2;--amber:#f2a93b;--amber2:#ffc66b;--amberink:#1a1206;--gut:max(5vw,16px,env(safe-area-inset-left,0px));--gutr:max(5vw,16px,env(safe-area-inset-right,0px));--max:1200px}
+   Brand: Nordic blue, Manrope (same as the app). One dark visual world, like a cinema at night. */
+:root{color-scheme:dark;--bg:#0d1620;--bg2:#12202e;--card:#16283a;--line:#24405c;--ink:#f2f7fb;--mute:#a8bfd2;--amber:#4dc9e8;--amber2:#7ddcf5;--amberink:#06202e;--gut:max(5vw,16px,env(safe-area-inset-left,0px));--gutr:max(5vw,16px,env(safe-area-inset-right,0px));--max:1200px}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
