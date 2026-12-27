@@ -93,8 +93,8 @@ T = {
   cta_h="Gör din IPTV snygg i kväll.",
   cta_p="Gratis på Google Play. Premium 69 kr/år eller 249 kr för alltid.",
   foot_privacy="Integritetspolicy", foot_contact="Kontakt",
-  foot_note="Zapfy är en spelare och innehåller inga kanaler, filmer eller serier. Bilderna på sidan visar påhittade titlar. Den här produkten använder TMDB:s API men är inte godkänd eller certifierad av TMDB. Google Play och Chromecast är varumärken som tillhör Google LLC.",
-  shot_alt={"01b_home_top10": "Zapfys startsida med topp 10 och fortsätt titta", "08_live_guide": "Tv-guiden i Zapfy", "05_series_detail": "Seriesida med säsonger och fortsätt-knapp",
+ foot_note="Google Play och Chromecast är varumärken som tillhör Google LLC.",
+ legal="* Exempelbilder. Zapfy är bara en spelare och stödjer inte olaglig IPTV. Du behöver en egen laglig tjänst.", shot_alt={"01b_home_top10": "Zapfys startsida med topp 10 och fortsätt titta", "08_live_guide": "Tv-guiden i Zapfy", "05_series_detail": "Seriesida med säsonger och fortsätt-knapp",
             "06_quality_picker": "Val av nedladdningskvalitet", "09_saved": "Nedladdat med lagringsmätare", "03_film_detail": "Filmsida", "07_live_list": "Kanallista", "02_films": "Filmer"},
 ),
 "en": dict(
@@ -180,13 +180,15 @@ T = {
   cta_h="Make your IPTV look good tonight.",
   cta_p="Free on Google Play. Premium 69 SEK/year or 249 SEK forever.",
   foot_privacy="Privacy policy", foot_contact="Contact",
-  foot_note="Zapfy is a player and does not include any channels, films or series. Images on this page show made-up titles. This product uses the TMDB API but is not endorsed or certified by TMDB. Google Play and Chromecast are trademarks of Google LLC.",
-  shot_alt={"01b_home_top10": "Zapfy home screen with Top 10 and continue watching", "08_live_guide": "The Zapfy TV guide", "05_series_detail": "Series page with seasons and resume button",
+ foot_note="Google Play and Chromecast are trademarks of Google LLC.",
+ legal="* Example images only. Zapfy is a player only and does not support illegal IPTV. You need your own lawful service.", shot_alt={"01b_home_top10": "Zapfy home screen with Top 10 and continue watching", "08_live_guide": "The Zapfy TV guide", "05_series_detail": "Series page with seasons and resume button",
             "06_quality_picker": "Choosing download quality", "09_saved": "Downloads with storage meter", "03_film_detail": "Film page", "07_live_list": "Channel list", "02_films": "Films"},
 ),
 }
 
-POSTERS = [f"f{i:02d}" for i in range(1, 13)] + [f"s{i:02d}" for i in range(1, 9)]
+POSTERS=[f"poster-{i+1:02d}.jpg" for i in range(12)]
+LANGS=[("en","English"),("sv","Svenska"),("fr","Français"),("it","Italiano"),("he","עברית"),("ja","日本語"),("ro","Română"),("zh-Hant","繁體中文"),("is","Íslenska"),("id","Bahasa Indonesia"),("ar","العربية"),("vi","Tiếng Việt"),("de","Deutsch"),("pt","Português"),("cs","Čeština")]
+def lang_url(code): return SITE if code=="en" else SITE+code+"/"
 
 ICON = {
  "down": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19.5h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>',
@@ -200,15 +202,17 @@ ICON = {
  "sync": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 8.5A7.5 7.5 0 005.3 9M5 15.5A7.5 7.5 0 0018.7 15M19 4v4.5h-4.5M5 20v-4.5h4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
  "bug": '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h10M4 17h7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path d="M15.5 16.5l2 2 3.5-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>',
 }
-LOGO = '<svg class="mark" viewBox="0 0 168 168" aria-hidden="true"><rect width="168" height="168" rx="38" fill="#23252A"/><path d="M56 40c0-6 6-9 11-6l66 44c5 3 5 9 0 12l-66 44c-5 3-11 0-11-6z" fill="#F2A93B"/><path d="M92 52 70 88h16l-8 28 24-38H86z" fill="#16171A"/></svg>'
+LOGO = '<svg class="mark" viewBox="0 0 168 168" aria-hidden="true"><rect width="168" height="168" rx="38" fill="#0D2233"/><path d="M56 40c0-6 6-9 11-6l66 44c5 3 5 9 0 12l-66 44c-5 3-11 0-11-6z" fill="#4DC9E8"/><path d="M92 52 70 88h16l-8 28 24-38H86z" fill="#16171A"/></svg>'
 
 
 def e(s):
     return html.escape(s, quote=True)
 
 
+SHOTMAP={"01b_home_top10":"home","08_live_guide":"guide","05_series_detail":"series","03_film_detail":"series","07_live_list":"guide","06_quality_picker":"offline","09_saved":"saved","02_films":"films"}
 def phone(root, lang, shot, alt, cls=""):
-    return (f'<figure class="phone {cls}"><img src="{root}assets/shots/{lang}/{shot}.webp" alt="{e(alt)}" '
+    shot=SHOTMAP.get(shot,shot)
+    return (f'<figure class="phone {cls}"><img src="{root}assets/shots/{lang}/{shot}.webp" alt="{e(alt)} *" '
             f'width="590" height="1278"></figure>')
 
 
@@ -225,7 +229,7 @@ def soon_badge(t):
 
 def page(t):
     r, L = t["root"], t["lang"]
-    wall = "".join(f'<img src="{r}assets/art/{p}_poster.webp" alt="" width="300" height="450">' for p in POSTERS * 2)
+    wall = "".join(f'<img src="{r}assets/art/example/{p}" alt="*" width="300" height="450" loading="lazy">' for p in POSTERS * 2)
     feats = []
     for i, (k, h, p, li, shot) in enumerate(t["f"]):
         items = "".join(f"<li>{ICON['check']}<span>{e(x)}</span></li>" for x in li)
@@ -248,17 +252,16 @@ def page(t):
     import urllib.parse
     fb_href = "mailto:" + MAIL + "?subject=" + urllib.parse.quote(t["fb_subject"])
     nav = "".join(f'<a href="#{i}">{e(n)}</a>' for i, n in zip(nav_ids, t["nav"]))
-    canonical = SITE + ("sv/" if L == "sv" else "")
+    canonical = lang_url(L)
     return f'''<!doctype html>
-<html lang="{L}">
+<html lang="{L}" dir="{"rtl" if L in ("he","ar") else "ltr"}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{e(t["title"])}</title>
 <meta name="description" content="{e(t["desc"])}">
 <link rel="canonical" href="{canonical}">
-<link rel="alternate" hreflang="en" href="{SITE}">
-<link rel="alternate" hreflang="sv" href="{SITE}sv/">
+{chr(10).join(f'<link rel="alternate" hreflang="{c}" href="{lang_url(c)}">' for c,_ in LANGS)}
 <link rel="alternate" hreflang="x-default" href="{SITE}">
 <meta property="og:title" content="{e(t["title"])}">
 <meta property="og:description" content="{e(t["desc"])}">
@@ -276,7 +279,7 @@ def page(t):
 <header class="top"><div class="top-in">
   <a class="brand" href="./">{LOGO}<span>Zapfy</span></a>
   <nav class="links">{nav}</nav>
-  <a class="lang" href="{t["other_href"]}" hreflang="{t["other"]}" lang="{t["other"]}">{e(t["other_label"])}</a>
+  <select class="langsel" aria-label="Language" onchange="location.href=this.value">{''.join(f'<option value="{lang_url(c)}"{" selected" if c==L else ""}>{n}</option>' for c,n in LANGS)}</select>
   <a class="btn small" href="#ladda-ner">{e(t["get"])}</a>
 </div></header>
 
@@ -288,7 +291,7 @@ def page(t):
       <h1>{t["h1"]}</h1>
       <p class="lead">{e(t["lead"])}</p>
       <div class="ctas">{play_btn(t)}{soon_badge(t)}</div>
-      <p class="note">{e(t["hero_note"])}</p>
+      <p class="note">{e(t["hero_note"])}</p><p class="note legal-note">{e(t["legal"])}</p>
     </div>
     <div class="hero-pic">
       {phone(r, L, "03_film_detail", t["shot_alt"]["03_film_detail"], "back l")}
@@ -366,7 +369,7 @@ def page(t):
     <a href="mailto:info@profitalgos.com">{e(t["foot_contact"])}: info@profitalgos.com</a>
     <a href="{t["other_href"]}" lang="{t["other"]}">{e(t["other_label"])}</a></nav>
   </div>
-  <p class="small">{e(t["foot_note"])}</p>
+  <p class="small">{e(t["legal"])}</p><p class="small">{e(t["foot_note"])}</p>
   <p class="small">© 2026 ProfitAlgos (Take Mountain Invest AB). All rights reserved.</p>
 </div></footer>
 </body>
@@ -510,11 +513,28 @@ def privacy():
 '''
 
 
+def localized(code):
+    import copy
+    x=json.load(open("tools/i18n.json"))[code]; t=copy.deepcopy(T["en"])
+    for k in ("title","desc","nav","h1","lead","play_small","more","hero_note","works","get","dl_btn","dl_meta","cast_h","cast_p","big_h","big_p","priv_h","prem_h","prem_p","faq_h","cta_h","legal"):
+        if k in x: t[k]=x[k]
+    t["lang"]=code; t["root"]="../"; t["other"]="en"; t["other_label"]="English"; t["other_href"]="../"
+    t["f"]=[(x["feat_k"][i],x["feat_h"][i],x["feat_p"][i],x["feat_li"][i],shot) for i,shot in enumerate(["01b_home_top10","08_live_guide","05_series_detail"])]
+    t["off_h"]=x["off_h"]; t["off_p"]=x["off_p"]
+    if "faq_q" in x: t["faq"]=list(zip(x["faq_q"],x["faq_a"]))
+    t["dl_h"]=x["cta_h"]; t["dl_p"]=x["prem_p"]; t["cta_p"]=x["prem_p"]
+    t["foot_note"]=x["legal"]
+    return t
+
 if __name__ == "__main__":
     os.makedirs("sv", exist_ok=True)
     os.makedirs("en", exist_ok=True)
     open("index.html", "w").write(page(T["en"]))
     open("sv/index.html", "w").write(page(T["sv"]))
+    for code,_ in LANGS:
+        if code in ("en","sv"): continue
+        os.makedirs(code,exist_ok=True)
+        open(code+"/index.html","w").write(page(localized(code)))
     # The English page used to live at /en/; keep old links working.
     open("en/index.html", "w").write(f'<!doctype html><meta charset="utf-8"><title>Zapfy</title><link rel="canonical" href="{SITE}"><meta http-equiv="refresh" content="0; url=../"><a href="../">Zapfy</a>\n')
     open("privacy/index.html", "w").write(privacy())
