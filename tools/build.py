@@ -18,7 +18,7 @@ T = {
   dl_btn="Ladda ner APK", dl_meta="Gratis · Android 7.0+",
   soon_small="Kommer snart till", soon_big="Google Play",
   dl_kicker="Ladda ner", dl_h="Installera Zapfy i dag.",
-  dl_p="Zapfy: IPTV Player finns på Google Play för Android TV, telefon och surfplatta. Samsung TV (Tizen) är på väg. Gratisversionen räcker långt, Premium låser upp allt.",
+  dl_p="Zapfy: IPTV Player finns på Google Play för Android TV, telefon och surfplatta. Samsung TV (Tizen) finns, butiksversion på väg. Gratisversionen räcker långt, Premium låser upp allt.",
   dl_steps=[("Ladda ner APK-filen", "Tryck på knappen på din Android-telefon, surfplatta eller tv."),
             ("Tillåt installation", "Android frågar en gång om webbläsaren får installera appar. Svara Tillåt."),
             ("Öppna och lägg till din tjänst", "Lägg in din Xtream-inloggning, M3U-länk eller Stalker-portal.")],
@@ -38,7 +38,7 @@ T = {
   lead="Live-tv med en riktig tv-guide, filmer och serier med stora bilder, Chromecast och nedladdning för offline. Allt från tjänsten du redan betalar för.",
   play_small="Ladda ned på", play_big="Google Play",
   more="Se vad den kan",
-  hero_note="Finns på Google Play · Android TV, telefon och surfplatta · Samsung TV (Tizen) kommer",
+  hero_note="Finns på Google Play · Android TV, telefon och surfplatta · Samsung TV (Tizen) finns",
   works="Fungerar med",
   formats=["Xtream API", "M3U-länk eller fil", "Stalker-portaler", "XMLTV-guider", "Chromecast", "Google TV"],
   f=[
@@ -73,6 +73,14 @@ T = {
     ("Krypterad synk", "Din setup sparas krypterat. Tjänsteuppgifter och lösenord hamnar aldrig i kraschdata."),
     ("Kraschinsamling med avstängning", "Kraschrapporter hjälper oss fixa fel och är på som standard. Stäng av i inställningar när du vill."),
   ],
+  tiz_kicker="Samsung TV",
+  tiz_h="Zapfy finns för Samsung TV (Tizen).",
+  tiz_p="Samma Zapfy, samma konto och synk som på Android: tjänster, grupper, favoriter och sport följer med till tv:n. Appen finns, men den ligger inte i Samsung-butiken än. Tills vidare installeras den med Developer Mode och sdb från en dator, så det är för dig som är bekväm med det.",
+  tiz_steps=[("Slå på Developer Mode", "På tv:n: Appar, tryck 12345 på fjärrkontrollen, slå på Developer Mode och ange datorns IP-adress. Tv:n startar om."),
+            ("Installera med sdb", "På datorn: sdb connect till tv:ns IP-adress och installera Zapfy-paketet (.wgt) med sdb. Inget Samsung-konto eller butiksköp behövs."),
+            ("Logga in med Zapfy-kontot", "Öppna Zapfy på tv:n och logga in med samma konto som på mobilen. Tjänster och inställningar synkas krypterat.")],
+  tiz_prem="Premium köps på webben eller i Android-appen och låses upp på tv:n via ditt Zapfy-konto. Ingen betalning i Samsung-appen.",
+  tiz_note="* Samsung-butiken är på väg. Developer Mode-installation är på egen risk och kan behöva göras om efter tv-uppdateringar.",
   prem_kicker="Gratis och Premium",
   prem_h="Börja gratis. Lås upp allt när du vill.",
   prem_p="Premium kostar 69 kr per år eller 249 kr för alltid, köps i Google Play och gäller på upp till 5 enheter. Gratis: live-tv, tablå, filmer och serier, sök och favoriter, en tjänst. Premium: catchup, dölja grupper och kanaler, sortering, egna grupper, flera tjänster, Chromecast och nedladdning.",
@@ -83,7 +91,7 @@ T = {
   faq_h="Vanliga frågor",
   faq=[
     ("Ingår det kanaler eller filmer?", "Nej. Zapfy är en spelare. Du behöver ett eget konto hos en leverantör du har rätt att använda, och lägger till det i appen med Xtream-inloggning, M3U-länk eller fil, eller Stalker-portal."),
-    ("Vilka enheter fungerar den på?", "Android TV, telefoner och surfplattor med Android 7.0 eller senare. Samsung TV med Tizen är på väg, samma konto och synk."),
+    ("Vilka enheter fungerar den på?", "Android TV, telefoner och surfplattor med Android 7.0 eller senare. Samsung TV med Tizen finns, installeras tills vidare med Developer Mode, samma konto och synk."),
     ("Varför ska jag lägga in en TMDB-nyckel?", "Topplistor, bilder och handling på ditt språk kommer från TMDB. Nyckeln är gratis och tar ett par minuter att skaffa, appen visar hur. Utan den fungerar allt annat som vanligt."),
     ("Vad händer med mina inloggningar?", "De sparas bara i appen på din enhet. Om du slår på synk med Google och väljer att synka leverantörer sparas de krypterade i din egen Google Drive, aldrig hos oss."),
     ("Hur uppdateras appen?", "Appen kollar själv efter nya versioner. När en finns får du en fråga i appen och kan uppdatera med ett tryck."),
@@ -105,7 +113,7 @@ T = {
   dl_btn="Download APK", dl_meta="Free · Android 7.0+",
   soon_small="Coming soon to", soon_big="Google Play",
   dl_kicker="Download", dl_h="Install Zapfy today.",
-  dl_p="Zapfy: IPTV Player is on Google Play for Android TV, phone and tablet. Samsung TV (Tizen) is on its way. The free version goes a long way, Premium unlocks everything.",
+  dl_p="Zapfy: IPTV Player is on Google Play for Android TV, phone and tablet. Samsung TV (Tizen) app exists, store version on its way. The free version goes a long way, Premium unlocks everything.",
   dl_steps=[("Download the APK file", "Tap the button on your Android phone, tablet or TV."),
             ("Allow the install", "Android asks once whether your browser may install apps. Choose Allow."),
             ("Open it and add your service", "Enter your Xtream login, M3U link or Stalker portal.")],
@@ -125,7 +133,7 @@ T = {
   lead="Live TV with a real programme guide, films and series with big artwork, Chromecast and downloads for offline. All from the service you already pay for.",
   play_small="Get it on", play_big="Google Play",
   more="See what it does",
-  hero_note="On Google Play · Android TV, phone and tablet · Samsung TV (Tizen) coming",
+  hero_note="On Google Play · Android TV, phone and tablet · Samsung TV (Tizen) here",
   works="Works with",
   formats=["Xtream API", "M3U link or file", "Stalker portals", "XMLTV guides", "Chromecast", "Google TV"],
   f=[
@@ -160,6 +168,14 @@ T = {
     ("Encrypted sync", "Your setup is stored encrypted. Service details and passwords never end up in crash data."),
     ("Crash reports with an off switch", "Crash reports help us fix faults and are on by default. Turn them off in settings any time."),
   ],
+  tiz_kicker="Samsung TV",
+  tiz_h="Zapfy is here for Samsung TV (Tizen).",
+  tiz_p="The same Zapfy, same account and sync as on Android: services, groups, favourites and sport follow you to the TV. The app exists, but it is not in the Samsung store yet. For now it is installed with Developer Mode and sdb from a computer, so it is for you if you are comfortable with that.",
+  tiz_steps=[("Turn on Developer Mode", "On the TV: Apps, press 12345 on the remote, turn on Developer Mode and enter your computer's IP address. The TV restarts."),
+            ("Install with sdb", "On the computer: sdb connect to the TV's IP address and install the Zapfy package (.wgt) with sdb. No Samsung account or store purchase needed."),
+            ("Sign in with your Zapfy account", "Open Zapfy on the TV and sign in with the same account as on your phone. Services and settings sync encrypted.")],
+  tiz_prem="Premium is bought on the web or in the Android app and unlocked on the TV through your Zapfy account. No payment in the Samsung app.",
+  tiz_note="* The Samsung store version is on its way. Developer Mode installation is at your own risk and may need redoing after TV updates.",
   prem_kicker="Free and Premium",
   prem_h="Start free. Unlock everything when you like.",
   prem_p="Premium is 69 SEK per year or 249 SEK forever, bought in Google Play and valid on up to 5 devices. Free: live TV, guide, films and series, search and favourites, one service. Premium: catch-up, hiding groups and channels, sorting, custom groups, multiple services, Chromecast and downloads.",
@@ -170,7 +186,7 @@ T = {
   faq_h="Questions",
   faq=[
     ("Does it include channels or films?", "No. Zapfy is a player. You need your own account with a provider you're entitled to use, and add it in the app with an Xtream login, an M3U link or file, or a Stalker portal."),
-    ("Which devices does it run on?", "Android TV, phones and tablets with Android 7.0 or later. Samsung TV with Tizen is on its way, same account and sync."),
+    ("Which devices does it run on?", "Android TV, phones and tablets with Android 7.0 or later. Samsung TV with Tizen exists, installed for now with Developer Mode, same account and sync."),
     ("Why add a TMDB key?", "Top lists, artwork and synopses in your language come from TMDB. The key is free and takes a couple of minutes to get, and the app shows you how. Without it everything else works as usual."),
     ("What happens to my logins?", "They're stored only in the app on your device. If you turn on Google sync and choose to sync providers, they're stored encrypted in your own Google Drive, never with us."),
     ("How does the app update?", "The app checks for new versions itself. When there is one, it asks you and you can update in one tap."),
@@ -245,6 +261,7 @@ def page(t):
         f'<tr><th scope="row">{e(a)}</th>'
         f'<td class="{"y" if f else "n"}" aria-label="{e(t["yes"] if f else t["no"])}">{ICON["check"] if f else ICON["dash"]}</td>'
         f'<td class="y p" aria-label="{e(t["yes"])}">{ICON["check"]}</td></tr>' for a, f, p in t["rows"])
+    tiz_steps = "".join(f"<li><strong>{e(s)}</strong><span>{e(d)}</span></li>" for s, d in t["tiz_steps"])
     faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in t["faq"])
     formats = "".join(f"<li>{e(x)}</li>" for x in t["formats"])
     nav_ids = ["funktioner", "premium", "fragor", "ladda-ner"]
@@ -327,6 +344,12 @@ def page(t):
 <section class="big"><div class="big-in">
   <div class="big-text"><h2>{e(t["big_h"])}</h2><p>{e(t["big_p"])}</p></div>
   <figure class="tablet"><img src="{r}assets/shots/{L}/tablet_guide.webp" alt="{e(t["shot_alt"]["08_live_guide"])}" width="1600" height="1000"></figure>
+</div></section>
+
+<section class="tizen" id="samsung-tv"><div class="tiz-in">
+  <p class="kicker">{e(t["tiz_kicker"])}</p><h2>{e(t["tiz_h"])}</h2><p class="lead2">{e(t["tiz_p"])}</p>
+  <ol class="tiz-steps">{tiz_steps}</ol>
+  <p>{e(t["tiz_prem"])}</p><p class="small">{e(t["tiz_note"])}</p>
 </div></section>
 
 <section class="privacy"><div class="priv-in">
@@ -516,11 +539,12 @@ def privacy():
 def localized(code):
     import copy
     x=json.load(open("tools/i18n.json"))[code]; t=copy.deepcopy(T["en"])
-    for k in ("title","desc","nav","h1","lead","play_small","more","hero_note","works","get","dl_btn","dl_meta","cast_h","cast_p","big_h","big_p","priv_h","prem_h","prem_p","faq_h","cta_h","legal"):
+    for k in ("title","desc","nav","h1","lead","play_small","more","hero_note","works","get","dl_btn","dl_meta","cast_h","cast_p","big_h","big_p","priv_h","prem_h","prem_p","faq_h","cta_h","legal","tiz_kicker","tiz_h","tiz_p","tiz_prem","tiz_note"):
         if k in x: t[k]=x[k]
     t["lang"]=code; t["root"]="../"; t["other"]="en"; t["other_label"]="English"; t["other_href"]="../"
     t["f"]=[(x["feat_k"][i],x["feat_h"][i],x["feat_p"][i],x["feat_li"][i],shot) for i,shot in enumerate(["01b_home_top10","08_live_guide","05_series_detail"])]
     t["off_h"]=x["off_h"]; t["off_p"]=x["off_p"]
+    if "tiz_steps" in x: t["tiz_steps"]=[tuple(s) for s in x["tiz_steps"]]
     if "faq_q" in x: t["faq"]=list(zip(x["faq_q"],x["faq_a"]))
     t["dl_h"]=x["cta_h"]; t["dl_p"]=x["prem_p"]; t["cta_p"]=x["prem_p"]
     t["foot_note"]=x["legal"]
