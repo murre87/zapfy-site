@@ -1,0 +1,1055 @@
+{
+ "de": {
+  "big_h": "Auf dem großen Bildschirm genauso zu Hause.",
+  "big_p": "Auf Tablets und Android TV bekommt das Programm eine Live-Vorschau und Platz für mehr Sender auf einmal.",
+  "cast_h": "Mit einem Fingertipp auf deinen TV streamen.",
+  "cast_p": "Sende Live-TV, Filme und Serien an Chromecast und Google TV. Untertitel kommen mit, und dein Handy wird zur Fernbedienung.",
+  "continue": "Weiterschauen",
+  "cta_h": "Mach dein IPTV noch heute Abend schön.",
+  "desc": "Zapfy verwandelt den IPTV-Dienst, den du schon hast, in eine schöne App: TV-Programm, Filme und Serien, Chromecast und Offline-Modus. Für Handy, Tablet und Android TV.",
+  "dl_btn": "APK herunterladen",
+  "dl_meta": "Kostenlos · Android 7.0+",
+  "faq_a": [
+   "Nein. Zapfy ist nur ein Player: Er liefert keine Sender und keine Inhalte. Du brauchst deinen eigenen legalen IPTV-Anbieter.",
+   "Zapfy läuft auf Android TV, Handys und Tablets mit Android 7.0 oder neuer. Die Version für Samsung TV (Tizen) kommt bald.",
+   "Der TMDB-Schlüssel wird für Top-Listen, Bilder und Inhaltsangaben gebraucht. Einen kostenlosen Schlüssel bekommst du bei TMDB."
+  ],
+  "faq_h": "Fragen",
+  "faq_q": [
+   "Enthält Zapfy Sender?",
+   "Auf welchen Geräten läuft Zapfy?",
+   "Warum brauche ich einen TMDB-Schlüssel?"
+  ],
+  "favourites": "Favoriten",
+  "feat_h": [
+   "Die Startseite sammelt, was du wirklich schaust.",
+   "Ein TV-Programm, das Sinn ergibt.",
+   "Filme und Serien, die gut aussehen."
+  ],
+  "feat_k": [
+   "Alles an einem Ort",
+   "TV-Programm",
+   "Filme und Serien"
+  ],
+  "feat_li": [
+   [
+    "Wöchentliche Top 10 von TMDB, abgestimmt auf das, was dein Dienst wirklich hat",
+    "Durchsuche alle Dienste auf einmal",
+    "Mach dort weiter, wo du aufgehört hast, sogar auf einem anderen Gerät"
+   ],
+   [
+    "Jetzt und als Nächstes auf jedem Sender",
+    "Favoriten, eigene Gruppen, ausgeblendete und umbenannte Sender",
+    "Wechselt von selbst zu einer anderen Kopie, wenn ein Stream hängt"
+   ],
+   [
+    "Inhaltsangaben in deiner Sprache",
+    "Die nächste Folge startet automatisch",
+    "Wähle Audiosprache und Untertitel, bevor du auf Play drückst"
+   ]
+  ],
+  "feat_p": [
+   "Weiterschauen, letzte Sender, Favoriten und neue Filme und Serien auf einem Bildschirm. Die Suche durchsucht jeden Sender, jeden Film und jede Serie auf einmal, über alle deine Dienste hinweg.",
+   "Sieh, was jetzt und als Nächstes auf jedem Sender läuft, blättere voraus und zappe mit einem Fingertipp. Ein Senderbanner zeigt dir, wo du gelandet bist.",
+   "Große Bilder, Bewertungen, Besetzung und Inhaltsangaben in deiner Sprache. Serien zeigen Staffeln und Folgen, und Fortsetzen weiß genau, bei welcher Folge du bist und wie viel noch übrig ist."
+  ],
+  "get": "Herunterladen",
+  "h1": "Dein IPTV,<br>wunderschön organisiert.",
+  "hero_note": "Bei Google Play · Android TV, Handy und Tablet · Samsung TV (Tizen) kommt bald",
+  "lead": "Live-TV mit echtem Programmführer, Filme und Serien mit großen Bildern, Chromecast und Downloads für unterwegs. Alles aus dem Dienst, für den du schon zahlst.",
+  "legal": "* Nur Beispielbilder. Zapfy ist nur ein Player und unterstützt kein illegales IPTV. Du brauchst deinen eigenen legalen Dienst. Dieses Produkt nutzt die TMDB-API, wird aber von TMDB weder unterstützt noch zertifiziert.",
+  "more": "Sieh dir an, was sie kann",
+  "nav": [
+   "Funktionen",
+   "Premium",
+   "FAQ",
+   "Herunterladen"
+  ],
+  "off_h": "Lade eine ganze Staffel herunter. Schau überall.",
+  "off_p": "Wähle die Qualität vor dem Download. Kleinere Dateien bedeuten, dass die ganze Staffel auf dein Handy passt – fürs Flugzeug, die Hütte oder den Zug.",
+  "play": "Abspielen",
+  "play_small": "Jetzt bei",
+  "prem_h": "Starte kostenlos. Schalte alles frei, wann du willst.",
+  "prem_p": "Premium kostet 69 SEK pro Jahr oder 249 SEK für immer, wird bei Google Play gekauft und gilt für bis zu 5 Geräte. Kostenlos: Live-TV, Programm, Filme und Serien, Suche und Favoriten, ein Dienst. Premium: Catch-up, Gruppen und Sender ausblenden, Sortieren, eigene Gruppen, mehrere Dienste, Chromecast und Downloads.",
+  "priv_h": "Deine Zugangsdaten bleiben auf deinem Handy.",
+  "search": "Suchen",
+  "shot_films": "Filme",
+  "shot_guide": "TV-Programm",
+  "shot_home": "Top-10-Filme dieser Woche",
+  "shot_series": "Serien",
+  "title": "Zapfy: IPTV-Player – für TV und Handy",
+  "works": "Funktioniert mit"
+ },
+ "fr": {
+  "big_h": "Tout aussi à l'aise sur grand écran.",
+  "big_p": "Sur tablette et Android TV, le guide gagne un aperçu en direct et de la place pour plus de chaînes à la fois.",
+  "cast_h": "Diffusez sur votre TV d'un seul toucher.",
+  "cast_p": "Envoyez la TV en direct, les films et les séries vers Chromecast et Google TV. Les sous-titres suivent, et votre téléphone devient la télécommande.",
+  "continue": "Continuer à regarder",
+  "cta_h": "Rendez votre IPTV belle dès ce soir.",
+  "desc": "Zapfy transforme le service IPTV que vous avez déjà en une belle application : guide TV, films et séries, Chromecast et mode hors ligne. Pour téléphone, tablette et Android TV.",
+  "dl_btn": "Télécharger l'APK",
+  "dl_meta": "Gratuit · Android 7.0+",
+  "faq_a": [
+   "Non. Zapfy est uniquement un lecteur : il ne fournit ni chaînes ni contenu. Vous avez besoin de votre propre fournisseur IPTV légal.",
+   "Zapfy fonctionne sur Android TV, les téléphones et les tablettes sous Android 7.0 ou version ultérieure. La version pour TV Samsung (Tizen) arrive bientôt.",
+   "La clé TMDB permet d'afficher les classements, les affiches et les synopsis. Vous pouvez obtenir une clé gratuite auprès de TMDB."
+  ],
+  "faq_h": "Questions",
+  "faq_q": [
+   "Zapfy inclut-il des chaînes ?",
+   "Sur quels appareils Zapfy fonctionne-t-il ?",
+   "Pourquoi faut-il une clé TMDB ?"
+  ],
+  "favourites": "Favoris",
+  "feat_h": [
+   "L'accueil rassemble ce que vous regardez vraiment.",
+   "Un guide TV clair et logique.",
+   "Des films et des séries à la hauteur."
+  ],
+  "feat_k": [
+   "Tout au même endroit",
+   "Guide TV",
+   "Films et séries"
+  ],
+  "feat_li": [
+   [
+    "Top 10 hebdomadaire de TMDB, adapté à ce que votre service propose vraiment",
+    "Recherchez dans tous vos services en une fois",
+    "Reprenez là où vous vous étiez arrêté, même sur un autre appareil"
+   ],
+   [
+    "Maintenant et ensuite sur chaque chaîne",
+    "Favoris, vos propres groupes, chaînes masquées et renommées",
+    "Bascule tout seul sur une autre copie quand un flux se bloque"
+   ],
+   [
+    "Synopsis dans votre langue",
+    "L'épisode suivant démarre automatiquement",
+    "Choisissez la langue audio et les sous-titres avant d'appuyer sur lecture"
+   ]
+  ],
+  "feat_p": [
+   "Reprendre la lecture, chaînes récentes, favoris et nouveaux films et séries sur un seul écran. La recherche parcourt toutes les chaînes, tous les films et toutes les séries en une fois, sur tous vos services.",
+   "Voyez ce qui passe maintenant et ensuite sur chaque chaîne, parcourez la suite et zappez d'un toucher. Une bannière vous indique sur quelle chaîne vous êtes arrivé.",
+   "Grandes affiches, notes, casting et synopsis dans votre langue. Les séries affichent les saisons et les épisodes, et la reprise sait exactement à quel épisode vous en êtes et combien il en reste."
+  ],
+  "get": "Télécharger",
+  "h1": "Votre IPTV,<br>parfaitement organisée.",
+  "hero_note": "Sur Google Play · Android TV, téléphone et tablette · TV Samsung (Tizen) bientôt",
+  "lead": "La TV en direct avec un vrai guide des programmes, des films et des séries avec de grandes affiches, Chromecast et des téléchargements pour regarder hors ligne. Tout cela à partir du service que vous payez déjà.",
+  "legal": "* Images d'exemple uniquement. Zapfy est uniquement un lecteur et ne prend pas en charge l'IPTV illégale. Vous avez besoin de votre propre service légal. Ce produit utilise l'API TMDB mais n'est ni approuvé ni certifié par TMDB.",
+  "more": "Voir ce qu'elle fait",
+  "nav": [
+   "Fonctionnalités",
+   "Premium",
+   "FAQ",
+   "Télécharger"
+  ],
+  "off_h": "Téléchargez une saison entière. Regardez partout.",
+  "off_p": "Choisissez la qualité avant de télécharger. Des fichiers plus légers permettent de faire tenir toute la saison sur votre téléphone pour l'avion, le chalet ou le train.",
+  "play": "Lecture",
+  "play_small": "Disponible sur",
+  "prem_h": "Commencez gratuitement. Débloquez tout quand vous voulez.",
+  "prem_p": "Premium coûte 69 SEK par an ou 249 SEK à vie, s'achète sur Google Play et vaut pour 5 appareils maximum. Gratuit : TV en direct, guide, films et séries, recherche et favoris, un service. Premium : replay, masquage de groupes et de chaînes, tri, groupes personnalisés, plusieurs services, Chromecast et téléchargements.",
+  "priv_h": "Vos identifiants restent sur votre téléphone.",
+  "search": "Rechercher",
+  "shot_films": "Films",
+  "shot_guide": "Guide TV",
+  "shot_home": "Top 10 des films cette semaine",
+  "shot_series": "Séries",
+  "title": "Zapfy : lecteur IPTV – pour TV et téléphone",
+  "works": "Compatible avec"
+ },
+ "it": {
+  "big_h": "A suo agio anche sul grande schermo.",
+  "big_p": "Su tablet e Android TV la guida guadagna un'anteprima in diretta e spazio per più canali insieme.",
+  "cast_h": "Trasmetti sulla tua TV con un tocco.",
+  "cast_p": "Invia TV in diretta, film e serie a Chromecast e Google TV. I sottotitoli vengono con te e il telefono diventa il telecomando.",
+  "continue": "Continua a guardare",
+  "cta_h": "Rendi bella la tua IPTV già stasera.",
+  "desc": "Zapfy trasforma il servizio IPTV che hai già in una bella app: guida TV, film e serie, Chromecast e offline. Per telefono, tablet e Android TV.",
+  "dl_btn": "Scarica l'APK",
+  "dl_meta": "Gratis · Android 7.0+",
+  "faq_a": [
+   "No. Zapfy è solo un lettore: non fornisce canali né contenuti. Ti serve il tuo fornitore IPTV legale.",
+   "Zapfy funziona su Android TV, telefoni e tablet con Android 7.0 o versioni successive. La versione per TV Samsung (Tizen) è in arrivo.",
+   "La chiave TMDB serve per le classifiche, le locandine e le trame. Puoi ottenere una chiave gratuita da TMDB."
+  ],
+  "faq_h": "Domande",
+  "faq_q": [
+   "Zapfy include dei canali?",
+   "Su quali dispositivi funziona Zapfy?",
+   "Perché serve una chiave TMDB?"
+  ],
+  "favourites": "Preferiti",
+  "feat_h": [
+   "La home raccoglie ciò che guardi davvero.",
+   "Una guida TV chiara e sensata.",
+   "Film e serie all'altezza."
+  ],
+  "feat_k": [
+   "Tutto in un unico posto",
+   "Guida TV",
+   "Film e serie"
+  ],
+  "feat_li": [
+   [
+    "Top 10 settimanale di TMDB, abbinata a ciò che il tuo servizio ha davvero",
+    "Cerca in tutti i servizi in una volta",
+    "Riprendi da dove avevi lasciato, anche su un altro dispositivo"
+   ],
+   [
+    "Ora e dopo su ogni canale",
+    "Preferiti, i tuoi gruppi, canali nascosti e rinominati",
+    "Passa da solo a un'altra copia quando uno stream si blocca"
+   ],
+   [
+    "Trame nella tua lingua",
+    "L'episodio successivo parte automaticamente",
+    "Scegli lingua audio e sottotitoli prima di premere play"
+   ]
+  ],
+  "feat_p": [
+   "Continua a guardare, canali recenti, preferiti e nuovi film e serie in un'unica schermata. La ricerca esplora ogni canale, film e serie in una volta, su tutti i tuoi servizi.",
+   "Guarda cosa c'è ora e dopo su ogni canale, scorri in avanti e fai zapping con un tocco. Un banner ti dice su quale canale sei arrivato.",
+   "Grandi locandine, valutazioni, cast e trame nella tua lingua. Le serie mostrano stagioni ed episodi, e la ripresa sa esattamente a che episodio sei e quanto manca."
+  ],
+  "get": "Scarica",
+  "h1": "La tua IPTV,<br>organizzata alla perfezione.",
+  "hero_note": "Su Google Play · Android TV, telefono e tablet · TV Samsung (Tizen) in arrivo",
+  "lead": "TV in diretta con una vera guida ai programmi, film e serie con grandi locandine, Chromecast e download per guardare offline. Tutto dal servizio che paghi già.",
+  "legal": "* Solo immagini di esempio. Zapfy è solo un lettore e non supporta l'IPTV illegale. Ti serve il tuo servizio legale. Questo prodotto utilizza l'API TMDB ma non è approvato né certificato da TMDB.",
+  "more": "Guarda cosa fa",
+  "nav": [
+   "Funzioni",
+   "Premium",
+   "FAQ",
+   "Scarica"
+  ],
+  "off_h": "Scarica un'intera stagione. Guarda ovunque.",
+  "off_p": "Scegli la qualità prima di scaricare. File più piccoli significano che l'intera stagione sta sul tuo telefono per l'aereo, la baita o il treno.",
+  "play": "Riproduci",
+  "play_small": "Disponibile su",
+  "prem_h": "Inizia gratis. Sblocca tutto quando vuoi.",
+  "prem_p": "Premium costa 69 SEK all'anno o 249 SEK per sempre, si acquista su Google Play ed è valido su un massimo di 5 dispositivi. Gratis: TV in diretta, guida, film e serie, ricerca e preferiti, un servizio. Premium: catch-up, nascondere gruppi e canali, ordinamento, gruppi personalizzati, più servizi, Chromecast e download.",
+  "priv_h": "Le tue credenziali restano sul tuo telefono.",
+  "search": "Cerca",
+  "shot_films": "Film",
+  "shot_guide": "Guida TV",
+  "shot_home": "Top 10 film di questa settimana",
+  "shot_series": "Serie",
+  "title": "Zapfy: lettore IPTV – per TV e telefono",
+  "works": "Compatibile con"
+ },
+ "pt": {
+  "big_h": "Igualmente à vontade no grande ecrã.",
+  "big_p": "Em tablets e Android TV, o guia ganha uma pré-visualização em direto e espaço para mais canais de uma vez.",
+  "cast_h": "Transmita para a sua TV com um toque.",
+  "cast_p": "Envie TV em direto, filmes e séries para Chromecast e Google TV. As legendas vão consigo e o telefone torna-se o comando.",
+  "continue": "Continuar a ver",
+  "cta_h": "Deixe o seu IPTV bonito já esta noite.",
+  "desc": "O Zapfy transforma o serviço IPTV que já tem numa aplicação bonita: guia de TV, filmes e séries, Chromecast e offline. Para telefone, tablet e Android TV.",
+  "dl_btn": "Transferir APK",
+  "dl_meta": "Grátis · Android 7.0+",
+  "faq_a": [
+   "Não. O Zapfy é apenas um leitor: não fornece canais nem conteúdos. Precisa do seu próprio fornecedor IPTV legal.",
+   "O Zapfy funciona em Android TV, telefones e tablets com Android 7.0 ou superior. A versão para TV Samsung (Tizen) está a chegar.",
+   "A chave TMDB serve para as listas de tops, imagens e sinopses. Pode obter uma chave gratuita no TMDB."
+  ],
+  "faq_h": "Perguntas",
+  "faq_q": [
+   "O Zapfy inclui canais?",
+   "Em que dispositivos funciona o Zapfy?",
+   "Porque é precisa uma chave TMDB?"
+  ],
+  "favourites": "Favoritos",
+  "feat_h": [
+   "O início reúne o que realmente vê.",
+   "Um guia de TV que faz sentido.",
+   "Filmes e séries com o aspeto certo."
+  ],
+  "feat_k": [
+   "Tudo num só lugar",
+   "Guia de TV",
+   "Filmes e séries"
+  ],
+  "feat_li": [
+   [
+    "Top 10 semanal do TMDB, adaptado ao que o seu serviço realmente tem",
+    "Pesquise em todos os serviços de uma vez",
+    "Continue onde parou, mesmo noutro dispositivo"
+   ],
+   [
+    "Agora e a seguir em cada canal",
+    "Favoritos, os seus próprios grupos, canais ocultos e renomeados",
+    "Muda sozinho para outra cópia quando um stream bloqueia"
+   ],
+   [
+    "Sinopses na sua língua",
+    "O episódio seguinte começa automaticamente",
+    "Escolha o idioma do áudio e as legendas antes de carregar em reproduzir"
+   ]
+  ],
+  "feat_p": [
+   "Continuar a ver, canais recentes, favoritos e novos filmes e séries num só ecrã. A pesquisa percorre todos os canais, filmes e séries de uma vez, em todos os seus serviços.",
+   "Veja o que está a dar agora e a seguir em cada canal, avance na programação e mude de canal com um toque. Um banner diz-lhe onde aterrou.",
+   "Grandes imagens, classificações, elenco e sinopses na sua língua. As séries mostram temporadas e episódios, e a retoma sabe exatamente em que episódio está e quanto falta."
+  ],
+  "get": "Transferir",
+  "h1": "O seu IPTV,<br>bem organizado.",
+  "hero_note": "No Google Play · Android TV, telefone e tablet · TV Samsung (Tizen) em breve",
+  "lead": "TV em direto com um verdadeiro guia de programação, filmes e séries com grandes imagens, Chromecast e transferências para ver offline. Tudo a partir do serviço que já paga.",
+  "legal": "* Apenas imagens de exemplo. O Zapfy é apenas um leitor e não suporta IPTV ilegal. Precisa do seu próprio serviço legal. Este produto utiliza a API do TMDB, mas não é aprovado nem certificado pelo TMDB.",
+  "more": "Veja o que faz",
+  "nav": [
+   "Funcionalidades",
+   "Premium",
+   "FAQ",
+   "Transferir"
+  ],
+  "off_h": "Transfira uma temporada inteira. Veja em qualquer lugar.",
+  "off_p": "Escolha a qualidade antes de transferir. Ficheiros mais pequenos fazem com que a temporada inteira caiba no seu telefone para o avião, a cabana ou o comboio.",
+  "play": "Reproduzir",
+  "play_small": "Disponível no",
+  "prem_h": "Comece grátis. Desbloqueie tudo quando quiser.",
+  "prem_p": "O Premium custa 69 SEK por ano ou 249 SEK para sempre, compra-se no Google Play e é válido em até 5 dispositivos. Grátis: TV em direto, guia, filmes e séries, pesquisa e favoritos, um serviço. Premium: catch-up, ocultar grupos e canais, ordenação, grupos personalizados, vários serviços, Chromecast e transferências.",
+  "priv_h": "Os seus dados de acesso ficam no seu telefone.",
+  "search": "Pesquisar",
+  "shot_films": "Filmes",
+  "shot_guide": "Guia de TV",
+  "shot_home": "Top 10 filmes desta semana",
+  "shot_series": "Séries",
+  "title": "Zapfy: leitor IPTV – para TV e telefone",
+  "works": "Funciona com"
+ },
+ "ar": {
+  "big_h": "في بيته تمامًا على الشاشة الكبيرة أيضًا.",
+  "big_p": "على الأجهزة اللوحية وAndroid TV يحصل الدليل على معاينة مباشرة ومساحة لقنوات أكثر في وقت واحد.",
+  "cast_h": "ابثّ إلى تلفزيونك بضغطة واحدة.",
+  "cast_p": "أرسل التلفزيون المباشر والأفلام والمسلسلات إلى Chromecast وGoogle TV. ترافقك الترجمة، ويصبح هاتفك جهاز التحكم.",
+  "continue": "متابعة المشاهدة",
+  "cta_h": "اجعل خدمة IPTV لديك تبدو رائعة الليلة.",
+  "desc": "يحوّل Zapfy خدمة IPTV التي لديك أصلًا إلى تطبيق جميل: دليل برامج وأفلام ومسلسلات وChromecast ومشاهدة دون اتصال. للهاتف والجهاز اللوحي وAndroid TV.",
+  "dl_btn": "تنزيل APK",
+  "dl_meta": "مجاني · Android 7.0 فأحدث",
+  "faq_a": [
+   "لا. Zapfy مشغّل فقط ولا يوفّر قنوات أو أفلامًا أو مسلسلات. تحتاج إلى خدمة IPTV قانونية خاصة بك من مزوّدك.",
+   "Android TV والهواتف والأجهزة اللوحية بنظام Android 7.0 فأحدث. وإصدار تلفزيونات Samsung (Tizen) قادم.",
+   "يتيح مفتاح TMDB المجاني القوائم الأفضل والصور والملخصات بلغتك. يمكنك إضافته في الإعدادات؛ وبدونه يعمل Zapfy أيضًا، لكن ببيانات وصفية أقل."
+  ],
+  "faq_h": "الأسئلة",
+  "faq_q": [
+   "هل يشمل Zapfy قنوات؟",
+   "على أي أجهزة يعمل Zapfy؟",
+   "لماذا أحتاج إلى مفتاح TMDB؟"
+  ],
+  "favourites": "المفضلة",
+  "feat_h": [
+   "تجمع الشاشة الرئيسية ما تشاهده فعلًا.",
+   "دليل برامج واضح ومنطقي.",
+   "أفلام ومسلسلات بمظهر يليق بها."
+  ],
+  "feat_k": [
+   "كل شيء في مكان واحد",
+   "دليل البرامج",
+   "الأفلام والمسلسلات"
+  ],
+  "feat_li": [
+   [
+    "أفضل 10 أسبوعيًا من TMDB، مطابقة لما توفره خدمتك فعلًا",
+    "ابحث في كل الخدمات دفعة واحدة",
+    "تابع من حيث توقفت، حتى على جهاز آخر"
+   ],
+   [
+    "الآن والتالي على كل قناة",
+    "المفضلة ومجموعاتك الخاصة وإخفاء القنوات وإعادة تسميتها",
+    "ينتقل تلقائيًا إلى نسخة أخرى عند تعثّر البث"
+   ],
+   [
+    "ملخصات بلغتك",
+    "تبدأ الحلقة التالية تلقائيًا",
+    "اختر لغة الصوت والترجمة قبل الضغط على تشغيل"
+   ]
+  ],
+  "feat_p": [
+   "متابعة المشاهدة والقنوات الأخيرة والمفضلة والأفلام والمسلسلات الجديدة في شاشة واحدة. يبحث البحث في كل قناة وفيلم ومسلسل دفعة واحدة، عبر جميع خدماتك.",
+   "اعرف ما يُعرض الآن وما يليه على كل قناة، وتصفّح إلى الأمام وتنقّل بين القنوات بضغطة واحدة. ويخبرك شريط القناة بالضبط أين وصلت.",
+   "صور كبيرة وتقييمات وطاقم تمثيل وملخصات بلغتك. تعرض المسلسلات المواسم والحلقات، وتعرف ميزة المتابعة بالضبط في أي حلقة أنت وكم تبقّى منها."
+  ],
+  "get": "تنزيل",
+  "h1": "خدمة IPTV لديك،<br>منظّمة بشكل جميل.",
+  "hero_note": "على Google Play · Android TV والهاتف والجهاز اللوحي · قريبًا على تلفزيونات Samsung (Tizen)",
+  "lead": "تلفزيون مباشر مع دليل برامج حقيقي، وأفلام ومسلسلات بصور كبيرة، وChromecast وتنزيلات للمشاهدة دون اتصال. كل ذلك من الخدمة التي تدفع مقابلها أصلًا.",
+  "legal": "* الصور للتوضيح فقط. Zapfy مشغّل فقط ولا يدعم IPTV غير القانوني. تحتاج إلى خدمة قانونية خاصة بك. يستخدم هذا المنتج واجهة TMDB API لكنه غير معتمد أو مصدّق من TMDB.",
+  "more": "اكتشف ما يقدّمه",
+  "nav": [
+   "المزايا",
+   "Premium",
+   "الأسئلة الشائعة",
+   "التنزيل"
+  ],
+  "off_h": "نزّل موسمًا كاملًا. وشاهد أينما كنت.",
+  "off_p": "اختر الجودة قبل التنزيل. الملفات الأصغر تعني أن الموسم كله يتسع في هاتفك للطائرة أو الكوخ أو القطار.",
+  "play": "تشغيل",
+  "play_small": "احصل عليه على",
+  "prem_h": "ابدأ مجانًا. وافتح كل شيء متى شئت.",
+  "prem_p": "يبلغ سعر Premium ‏69 كرونة سويدية (SEK) سنويًا أو 249 SEK مدى الحياة، ويُشترى في Google Play ويسري على ما يصل إلى 5 أجهزة. مجانًا: التلفزيون المباشر والدليل والأفلام والمسلسلات والبحث والمفضلة وخدمة واحدة. في Premium: المشاهدة اللاحقة (catch-up) وإخفاء المجموعات والقنوات والفرز والمجموعات المخصصة وخدمات متعددة وChromecast والتنزيلات.",
+  "priv_h": "تبقى بيانات تسجيل دخولك على هاتفك.",
+  "search": "بحث",
+  "shot_films": "الأفلام",
+  "shot_guide": "دليل البرامج",
+  "shot_home": "أفضل 10 أفلام هذا الأسبوع",
+  "shot_series": "المسلسلات",
+  "title": "Zapfy: مشغّل IPTV – للتلفزيون والهاتف",
+  "works": "يعمل مع"
+ },
+ "he": {
+  "big_h": "מרגיש בבית גם על המסך הגדול.",
+  "big_p": "בטאבלטים וב-Android TV המדריך מקבל תצוגה מקדימה חיה ומקום ליותר ערוצים בבת אחת.",
+  "cast_h": "שדר לטלוויזיה בלחיצה אחת.",
+  "cast_p": "שלח טלוויזיה בשידור חי, סרטים וסדרות ל-Chromecast ול-Google TV. הכתוביות עוברות איתך, והטלפון הופך לשלט.",
+  "continue": "המשך צפייה",
+  "cta_h": "תן ל-IPTV שלך להיראות טוב כבר הערב.",
+  "desc": "Zapfy הופכת את שירות ה-IPTV שכבר יש לך לאפליקציה יפהפייה: מדריך שידורים, סרטים וסדרות, Chromecast וצפייה ללא חיבור. לטלפון, לטאבלט ול-Android TV.",
+  "dl_btn": "הורדת APK",
+  "dl_meta": "חינם · Android 7.0 ומעלה",
+  "faq_a": [
+   "לא. Zapfy היא נגן בלבד ואינה מספקת ערוצים, סרטים או סדרות. דרוש שירות IPTV חוקי משלך מספק משלך.",
+   "Android TV, טלפונים וטאבלטים עם Android 7.0 ומעלה. גרסה לטלוויזיות Samsung (Tizen) בדרך.",
+   "מפתח TMDB חינמי מאפשר רשימות מובילות, תמונות ותקצירים בשפה שלך. אפשר להוסיף אותו בהגדרות; בלעדיו Zapfy עדיין עובדת, פשוט עם פחות מטא-נתונים."
+  ],
+  "faq_h": "שאלות",
+  "faq_q": [
+   "האם Zapfy כוללת ערוצים?",
+   "באילו מכשירים Zapfy עובדת?",
+   "למה צריך מפתח TMDB?"
+  ],
+  "favourites": "מועדפים",
+  "feat_h": [
+   "מסך הבית אוסף את מה שאתה באמת צופה בו.",
+   "מדריך שידורים שעושה סדר.",
+   "סרטים וסדרות שנראים כמו שצריך."
+  ],
+  "feat_k": [
+   "הכול במקום אחד",
+   "מדריך שידורים",
+   "סרטים וסדרות"
+  ],
+  "feat_li": [
+   [
+    "טופ 10 שבועי מ-TMDB, מותאם למה שבאמת יש בשירות שלך",
+    "חיפוש בכל השירותים בבת אחת",
+    "המשך מהמקום שבו עצרת, גם במכשיר אחר"
+   ],
+   [
+    "עכשיו והבא בכל ערוץ",
+    "מועדפים, קבוצות משלך, ערוצים מוסתרים ושמות ערוצים מותאמים",
+    "עובר מעצמו לעותק אחר כששידור נתקע"
+   ],
+   [
+    "תקצירים בשפה שלך",
+    "הפרק הבא מתחיל אוטומטית",
+    "בחר שפת שמע וכתוביות עוד לפני לחיצה על ניגון"
+   ]
+  ],
+  "feat_p": [
+   "המשך צפייה, ערוצים אחרונים, מועדפים וסרטים וסדרות חדשים במסך אחד. החיפוש סורק כל ערוץ, סרט וסדרה בבת אחת, בכל השירותים שלך.",
+   "ראה מה משודר עכשיו ומה הבא בכל ערוץ, דפדף קדימה ועבור ערוץ בלחיצה אחת. באנר הערוץ מספר לך בדיוק לאן הגעת.",
+   "תמונות גדולות, דירוגים, שחקנים ותקצירים בשפה שלך. בסדרות מוצגות עונות ופרקים, וההמשך יודע בדיוק באיזה פרק אתה וכמה נשאר ממנו."
+  ],
+  "get": "הורדה",
+  "h1": "ה-IPTV שלך,<br>מסודר להפליא.",
+  "hero_note": "ב-Google Play · Android TV, טלפון וטאבלט · בקרוב לטלוויזיות Samsung (Tizen)",
+  "lead": "טלוויזיה בשידור חי עם מדריך שידורים אמיתי, סרטים וסדרות עם תמונות גדולות, Chromecast והורדות לצפייה ללא חיבור. הכול מהשירות שאתה כבר משלם עליו.",
+  "legal": "* התמונות להמחשה בלבד. Zapfy היא נגן בלבד ואינה תומכת ב-IPTV לא חוקי. דרוש שירות חוקי משלך. מוצר זה משתמש ב-API של TMDB אך אינו מאושר או מוסמך על ידי TMDB.",
+  "more": "לגלות מה יש בה",
+  "nav": [
+   "תכונות",
+   "Premium",
+   "שאלות נפוצות",
+   "הורדה"
+  ],
+  "off_h": "הורד עונה שלמה. צפה בכל מקום.",
+  "off_p": "בחר את האיכות לפני ההורדה. קבצים קטנים יותר פירושם שהעונה כולה נכנסת בטלפון — למטוס, לבקתה או לרכבת.",
+  "play": "נגן",
+  "play_small": "זמין ב-",
+  "prem_h": "מתחילים בחינם. פותחים הכול מתי שמתאים.",
+  "prem_p": "Premium עולה 69 קרונות שוודיות (SEK) לשנה או 249 SEK לתמיד, נרכש ב-Google Play ותקף בעד 5 מכשירים. בחינם: טלוויזיה בשידור חי, מדריך שידורים, סרטים וסדרות, חיפוש ומועדפים, שירות אחד. ב-Premium: צפייה חוזרת בשידורים (catch-up), הסתרת קבוצות וערוצים, מיון, קבוצות מותאמות, כמה שירותים, Chromecast והורדות.",
+  "priv_h": "פרטי ההתחברות שלך נשארים בטלפון שלך.",
+  "search": "חיפוש",
+  "shot_films": "סרטים",
+  "shot_guide": "מדריך שידורים",
+  "shot_home": "10 הסרטים המובילים השבוע",
+  "shot_series": "סדרות",
+  "title": "Zapfy: נגן IPTV – לטלוויזיה ולטלפון",
+  "works": "עובד עם"
+ },
+ "ja": {
+  "big_h": "大画面でも、まるで自宅のように。",
+  "big_p": "タブレットとAndroid TVでは、番組表にライブプレビューが付き、より多くのチャンネルを一度に表示できます。",
+  "cast_h": "ワンタップでテレビにキャスト。",
+  "cast_p": "ライブTV、映画、ドラマをChromecastやGoogle TVに送信。字幕も一緒に付いていき、スマホがリモコンになります。",
+  "continue": "続きから観る",
+  "cta_h": "今夜、あなたのIPTVを格好よく。",
+  "desc": "Zapfyは、すでにお持ちのIPTVサービスを美しいアプリに変えます。番組表、映画とドラマ、Chromecast、オフライン視聴に対応。スマホ、タブレット、Android TVで使えます。",
+  "dl_btn": "APKをダウンロード",
+  "dl_meta": "無料 · Android 7.0以降",
+  "faq_a": [
+   "いいえ。Zapfyはプレーヤーのみで、チャンネル、映画、ドラマは提供しません。ご自身のプロバイダーによる合法的なIPTVサービスが必要です。",
+   "Android TV、Android 7.0以降のスマホとタブレット。Samsung TV（Tizen）版は近日公開予定です。",
+   "無料のTMDBキーで、トップリスト、アートワーク、あなたの言語のあらすじが使えます。設定で追加できます。キーがなくてもZapfyは動作しますが、メタデータは少なくなります。"
+  ],
+  "faq_h": "質問",
+  "faq_q": [
+   "Zapfyにチャンネルは含まれていますか？",
+   "どのデバイスで使えますか？",
+   "なぜTMDBキーが必要なのですか？"
+  ],
+  "favourites": "お気に入り",
+  "feat_h": [
+   "ホームに、本当に観るものが集まります。",
+   "分かりやすい番組表。",
+   "見栄えのする映画とドラマ。"
+  ],
+  "feat_k": [
+   "すべてをひとつの場所に",
+   "番組表",
+   "映画とドラマ"
+  ],
+  "feat_li": [
+   [
+    "TMDBの週間トップ10を、あなたのサービスで実際に観られるものに照合",
+    "すべてのサービスを一度に検索",
+    "別のデバイスでも、止めたところから再開"
+   ],
+   [
+    "各チャンネルの現在と次の番組",
+    "お気に入り、自分のグループ、チャンネルの非表示と名前変更",
+    "ストリームが止まると、自動で別のコピーに切り替え"
+   ],
+   [
+    "あなたの言語のあらすじ",
+    "次のエピソードが自動で開始",
+    "再生前に音声言語と字幕を選択"
+   ]
+  ],
+  "feat_p": [
+   "続きから観る、最近のチャンネル、お気に入り、新着の映画とドラマをひとつの画面に。検索は、すべてのサービスを横断して、チャンネルも映画もドラマも一度に探します。",
+   "各チャンネルで今放送中と次に放送される番組を確認し、先まで見てワンタップでザッピング。チャンネルバナーが、どこに切り替わったかを知らせます。",
+   "大きなアートワーク、評価、キャスト、あなたの言語のあらすじ。ドラマはシーズンとエピソードを表示し、「続きから」はどのエピソードのどこまで観たかを正確に覚えています。"
+  ],
+  "get": "ダウンロード",
+  "h1": "あなたのIPTVを、<br>美しく整理。",
+  "hero_note": "Google Playで配信中 · Android TV、スマホ、タブレット · Samsung TV（Tizen）版は近日公開",
+  "lead": "本物の番組表つきのライブTV、大きなアートワークの映画とドラマ、Chromecast、オフライン用ダウンロード。すべて、すでに料金を払っているサービスから。",
+  "legal": "※ 画像はイメージです。Zapfyはプレーヤーのみで、違法なIPTVには対応していません。ご自身の合法的なサービスが必要です。本製品はTMDB APIを使用していますが、TMDBによる承認や認定は受けていません。",
+  "more": "できることを見る",
+  "nav": [
+   "機能",
+   "Premium",
+   "よくある質問",
+   "ダウンロード"
+  ],
+  "off_h": "シーズンまるごとダウンロード。どこでも視聴。",
+  "off_p": "ダウンロード前に画質を選べます。ファイルが小さいほど、飛行機や山小屋、電車用にシーズン全体がスマホに収まります。",
+  "play": "再生",
+  "play_small": "入手先：",
+  "prem_h": "まずは無料で。好きなときにすべてを解放。",
+  "prem_p": "Premiumは年額69 SEK、または買い切り249 SEK。Google Playで購入でき、最大5台のデバイスで有効です。無料版：ライブTV、番組表、映画とドラマ、検索、お気に入り、サービス1つ。Premium：見逃し配信（キャッチアップ）、グループとチャンネルの非表示、並べ替え、カスタムグループ、複数サービス、Chromecast、ダウンロード。",
+  "priv_h": "ログイン情報はスマホの中だけに。",
+  "search": "検索",
+  "shot_films": "映画",
+  "shot_guide": "番組表",
+  "shot_home": "今週の映画トップ10",
+  "shot_series": "ドラマ",
+  "title": "Zapfy：IPTVプレーヤー – テレビとスマホに",
+  "works": "対応サービス"
+ },
+ "zh-Hant": {
+  "big_h": "在大螢幕上同樣自在。",
+  "big_p": "在平板和 Android TV 上，節目表多了即時預覽，也能一次容納更多頻道。",
+  "cast_h": "輕點一下，投放到電視。",
+  "cast_p": "將直播電視、電影與影集傳送到 Chromecast 和 Google TV。字幕會一起過去，手機則變成遙控器。",
+  "continue": "繼續觀看",
+  "cta_h": "今晚就讓你的 IPTV 煥然一新。",
+  "desc": "Zapfy 將你已有的 IPTV 服務變成精美的 App：節目表、電影與影集、Chromecast 和離線觀看。適用於手機、平板和 Android TV。",
+  "dl_btn": "下載 APK",
+  "dl_meta": "免費 · Android 7.0 以上",
+  "faq_a": [
+   "不包含。Zapfy 只是播放器，不提供頻道、電影或影集。你需要向自己的供應商訂閱合法的 IPTV 服務。",
+   "Android TV，以及 Android 7.0 以上的手機和平板。Samsung 電視（Tizen）版本即將推出。",
+   "免費的 TMDB 金鑰可啟用排行榜、圖片和你語言的劇情簡介。可在設定中加入；沒有金鑰 Zapfy 也能運作，只是中繼資料較少。"
+  ],
+  "faq_h": "常見問題",
+  "faq_q": [
+   "Zapfy 包含頻道嗎？",
+   "支援哪些裝置？",
+   "為什麼需要 TMDB 金鑰？"
+  ],
+  "favourites": "我的最愛",
+  "feat_h": [
+   "首頁匯集你真正會看的內容。",
+   "一目了然的節目表。",
+   "電影與影集，呈現得體。"
+  ],
+  "feat_k": [
+   "一切集中在一處",
+   "節目表",
+   "電影與影集"
+  ],
+  "feat_li": [
+   [
+    "TMDB 每週 Top 10，與你的服務實際有的內容比對",
+    "一次搜尋所有服務",
+    "在另一台裝置也能接續上次進度"
+   ],
+   [
+    "每個頻道的現在與下一檔節目",
+    "我的最愛、自訂群組、隱藏與重新命名頻道",
+    "串流卡住時自動切換到另一份來源"
+   ],
+   [
+    "你語言的劇情簡介",
+    "下一集自動播放",
+    "按下播放前先選好音訊語言與字幕"
+   ]
+  ],
+  "feat_p": [
+   "繼續觀看、最近頻道、我的最愛，以及新上架的電影與影集，全部在同一個畫面。搜尋會一次找遍所有服務的每個頻道、電影和影集。",
+   "查看每個頻道正在播什麼、接下來播什麼，往後瀏覽，輕點一下即可轉台。頻道橫幅會告訴你切換到了哪裡。",
+   "大圖、評分、演員陣容，以及你語言的劇情簡介。影集會顯示季與集，「繼續觀看」更清楚知道你看到哪一集、還剩多少。"
+  ],
+  "get": "下載",
+  "h1": "你的 IPTV，<br>整理得賞心悅目。",
+  "hero_note": "Google Play 上架中 · Android TV、手機和平板 · Samsung 電視（Tizen）即將推出",
+  "lead": "附真正節目表的直播電視、大圖呈現的電影與影集、Chromecast，以及可離線觀看的下載。全部來自你已經付費的服務。",
+  "legal": "* 圖片僅供示意。Zapfy 只是播放器，不支援非法 IPTV。你需要自己合法的服務。本產品使用 TMDB API，但未經 TMDB 背書或認證。",
+  "more": "看看它能做什麼",
+  "nav": [
+   "功能",
+   "Premium",
+   "常見問題",
+   "下載"
+  ],
+  "off_h": "下載整季，隨處觀看。",
+  "off_p": "下載前先選畫質。檔案越小，整季越容易放進手機，搭飛機、去小木屋或坐火車都能看。",
+  "play": "播放",
+  "play_small": "前往取得：",
+  "prem_h": "免費開始，隨時解鎖全部功能。",
+  "prem_p": "Premium 每年 69 SEK，或 249 SEK 終身買斷，於 Google Play 購買，最多可用於 5 台裝置。免費版：直播電視、節目表、電影與影集、搜尋和我的最愛，一個服務。Premium：回看（catch-up）、隱藏群組與頻道、排序、自訂群組、多個服務、Chromecast 和下載。",
+  "priv_h": "你的登入資料只留在手機裡。",
+  "search": "搜尋",
+  "shot_films": "電影",
+  "shot_guide": "節目表",
+  "shot_home": "本週電影 Top 10",
+  "shot_series": "影集",
+  "title": "Zapfy：IPTV 播放器 – 電視與手機皆適用",
+  "works": "支援"
+ },
+ "cs": {
+  "big_h": "Na velké obrazovce jako doma.",
+  "big_p": "Na tabletech a Android TV získá program živý náhled a místo pro více kanálů najednou.",
+  "cast_h": "Odesílejte na TV jedním klepnutím.",
+  "cast_p": "Posílejte živé vysílání, filmy a seriály na Chromecast a Google TV. Titulky jdou s sebou a telefon se stane dálkovým ovládáním.",
+  "continue": "Pokračovat ve sledování",
+  "cta_h": "Ať vaše IPTV vypadá skvěle už dnes večer.",
+  "desc": "Zapfy promění IPTV službu, kterou už máte, v krásnou aplikaci: televizní program, filmy a seriály, Chromecast a offline sledování. Pro telefon, tablet a Android TV.",
+  "dl_btn": "Stáhnout APK",
+  "dl_meta": "Zdarma · Android 7.0+",
+  "faq_a": [
+   "Ne. Zapfy je pouze přehrávač a neobsahuje žádné kanály ani obsah. Potřebujete vlastního legálního poskytovatele IPTV.",
+   "Android TV, telefon a tablet s Androidem 7.0 nebo novějším. Verze pro Samsung TV (Tizen) se připravuje.",
+   "Bezplatný klíč TMDB vám přináší žebříčky, obrázky a popisy filmů a seriálů. Získáte ho zdarma od TMDB."
+  ],
+  "faq_h": "Dotazy",
+  "faq_q": [
+   "Obsahuje Zapfy kanály?",
+   "Na kterých zařízeních Zapfy funguje?",
+   "Proč potřebuji klíč TMDB?"
+  ],
+  "favourites": "Oblíbené",
+  "feat_h": [
+   "Domovská obrazovka shromažďuje to, na co se opravdu díváte.",
+   "Televizní program, který dává smysl.",
+   "Filmy a seriály, které vypadají skvěle."
+  ],
+  "feat_k": [
+   "Vše na jednom místě",
+   "Televizní program",
+   "Filmy a seriály"
+  ],
+  "feat_li": [
+   [
+    "Týdenní Top 10 z TMDB, přizpůsobené tomu, co vaše služba skutečně nabízí",
+    "Vyhledávejte ve všech službách najednou",
+    "Pokračujte tam, kde jste skončili, i na jiném zařízení"
+   ],
+   [
+    "Nyní a dále na každém kanálu",
+    "Oblíbené, vlastní skupiny, skryté a přejmenované kanály",
+    "Když se stream zasekne, sám přepne na jinou kopii"
+   ],
+   [
+    "Popisy ve vašem jazyce",
+    "Další epizoda se spustí automaticky",
+    "Zvolte si jazyk zvuku a titulky ještě před spuštěním"
+   ]
+  ],
+  "feat_p": [
+   "Pokračování ve sledování, nedávné kanály, oblíbené a nové filmy a seriály na jedné obrazovce. Vyhledávání prohledá každý kanál, film a seriál najednou, ve všech vašich službách.",
+   "Podívejte se, co běží teď a co bude dál na každém kanálu, procházejte dopředu a přepínejte jedním klepnutím. Banner kanálu vám řekne, kam jste se dostali.",
+   "Velké obrázky, hodnocení, obsazení a popisy ve vašem jazyce. Seriály zobrazují řady a epizody a pokračování přesně ví, u které epizody jste a kolik zbývá."
+  ],
+  "get": "Stáhnout",
+  "h1": "Vaše IPTV,<br>krásně uspořádané.",
+  "hero_note": "Na Google Play · Android TV, telefon a tablet · Samsung TV (Tizen) se připravuje",
+  "lead": "Živé vysílání s opravdovým televizním programem, filmy a seriály s velkými obrázky, Chromecast a stahování pro offline sledování. Vše ze služby, za kterou už platíte.",
+  "legal": "* Pouze ukázkové obrázky. Zapfy je pouze přehrávač a nepodporuje nelegální IPTV. Potřebujete vlastní legální službu. Tento produkt používá API TMDB, ale TMDB jej neschválila ani necertifikovala.",
+  "more": "Podívejte se, co umí",
+  "nav": [
+   "Funkce",
+   "Premium",
+   "Časté dotazy",
+   "Stáhnout"
+  ],
+  "off_h": "Stáhněte si celou řadu. Dívejte se kdekoli.",
+  "off_p": "Před stažením si zvolte kvalitu. Menší soubory znamenají, že se celá řada vejde do telefonu na let, chatu nebo vlak.",
+  "play": "Přehrát",
+  "play_small": "Získejte na",
+  "prem_h": "Začněte zdarma. Odemkněte vše, kdykoli budete chtít.",
+  "prem_p": "Premium stojí 69 SEK ročně nebo 249 SEK navždy, kupuje se na Google Play a platí až pro 5 zařízení. Zdarma: živé vysílání, program, filmy a seriály, vyhledávání a oblíbené, jedna služba. Premium: zpětné sledování (catch-up), skrývání skupin a kanálů, řazení, vlastní skupiny, více služeb, Chromecast a stahování.",
+  "priv_h": "Vaše přihlašovací údaje zůstávají ve vašem telefonu.",
+  "search": "Hledat",
+  "shot_films": "Filmy",
+  "shot_guide": "Televizní program",
+  "shot_home": "Top 10 filmů tohoto týdne",
+  "shot_series": "Seriály",
+  "title": "Zapfy: IPTV Player – pro TV a telefon",
+  "works": "Funguje s"
+ },
+ "id": {
+  "big_h": "Senyaman di rumah di layar besar.",
+  "big_p": "Di tablet dan Android TV, panduan mendapat pratinjau langsung dan ruang untuk lebih banyak saluran sekaligus.",
+  "cast_h": "Cast ke TV Anda dengan satu ketukan.",
+  "cast_p": "Kirim TV langsung, film, dan serial ke Chromecast dan Google TV. Subtitle ikut serta, dan ponsel Anda menjadi remote-nya.",
+  "continue": "Lanjut menonton",
+  "cta_h": "Buat IPTV Anda tampil bagus malam ini.",
+  "desc": "Zapfy mengubah layanan IPTV yang sudah Anda miliki menjadi aplikasi yang indah: panduan TV, film dan serial, Chromecast, dan tontonan offline. Untuk ponsel, tablet, dan Android TV.",
+  "dl_btn": "Unduh APK",
+  "dl_meta": "Gratis · Android 7.0+",
+  "faq_a": [
+   "Tidak. Zapfy hanya pemutar dan tidak menyertakan saluran atau konten apa pun. Anda memerlukan penyedia IPTV sah Anda sendiri.",
+   "Android TV, ponsel, dan tablet dengan Android 7.0 atau lebih baru. Versi Samsung TV (Tizen) segera hadir.",
+   "Kunci TMDB gratis memberi Anda daftar teratas, gambar, dan sinopsis untuk film dan serial. Anda bisa mendapatkannya gratis dari TMDB."
+  ],
+  "faq_h": "Pertanyaan",
+  "faq_q": [
+   "Apakah Zapfy menyertakan saluran?",
+   "Di perangkat apa Zapfy bekerja?",
+   "Mengapa saya butuh kunci TMDB?"
+  ],
+  "favourites": "Favorit",
+  "feat_h": [
+   "Beranda mengumpulkan yang benar-benar Anda tonton.",
+   "Panduan TV yang masuk akal.",
+   "Film dan serial yang tampil menawan."
+  ],
+  "feat_k": [
+   "Semua di satu tempat",
+   "Panduan TV",
+   "Film dan serial"
+  ],
+  "feat_li": [
+   [
+    "Top 10 mingguan dari TMDB, dicocokkan dengan yang benar-benar dimiliki layanan Anda",
+    "Cari di semua layanan sekaligus",
+    "Lanjutkan dari tempat terakhir, bahkan di perangkat lain"
+   ],
+   [
+    "Sekarang dan berikutnya di setiap saluran",
+    "Favorit, grup Anda sendiri, saluran tersembunyi dan berganti nama",
+    "Otomatis beralih ke salinan lain saat streaming tersendat"
+   ],
+   [
+    "Sinopsis dalam bahasa Anda",
+    "Episode berikutnya mulai otomatis",
+    "Pilih bahasa audio dan subtitle sebelum menekan putar"
+   ]
+  ],
+  "feat_p": [
+   "Lanjut menonton, saluran terakhir, favorit, serta film dan serial baru dalam satu layar. Pencarian menelusuri setiap saluran, film, dan serial sekaligus, di semua layanan Anda.",
+   "Lihat yang sedang tayang dan berikutnya di setiap saluran, jelajahi jadwal ke depan, dan pindah saluran dengan satu ketukan. Banner saluran memberi tahu di mana Anda mendarat.",
+   "Gambar besar, rating, pemeran, dan sinopsis dalam bahasa Anda. Serial menampilkan musim dan episode, dan fitur Lanjutkan tahu persis episode Anda dan sisa waktunya."
+  ],
+  "get": "Unduh",
+  "h1": "IPTV Anda,<br>tertata dengan indah.",
+  "hero_note": "Di Google Play · Android TV, ponsel, dan tablet · Samsung TV (Tizen) segera hadir",
+  "lead": "TV langsung dengan panduan acara sungguhan, film dan serial dengan gambar besar, Chromecast, dan unduhan untuk offline. Semua dari layanan yang sudah Anda bayar.",
+  "legal": "* Hanya gambar contoh. Zapfy hanya pemutar dan tidak mendukung IPTV ilegal. Anda memerlukan layanan sah Anda sendiri. Produk ini menggunakan API TMDB tetapi tidak didukung atau disertifikasi oleh TMDB.",
+  "more": "Lihat kemampuannya",
+  "nav": [
+   "Fitur",
+   "Premium",
+   "FAQ",
+   "Unduh"
+  ],
+  "off_h": "Unduh satu musim penuh. Tonton di mana saja.",
+  "off_p": "Pilih kualitas sebelum mengunduh. File yang lebih kecil berarti satu musim penuh muat di ponsel Anda untuk pesawat, kabin, atau kereta.",
+  "play": "Putar",
+  "play_small": "Dapatkan di",
+  "prem_h": "Mulai gratis. Buka semuanya kapan pun Anda mau.",
+  "prem_p": "Premium seharga 69 SEK per tahun atau 249 SEK selamanya, dibeli di Google Play dan berlaku hingga 5 perangkat. Gratis: TV langsung, panduan, film dan serial, pencarian dan favorit, satu layanan. Premium: catch-up, menyembunyikan grup dan saluran, pengurutan, grup kustom, banyak layanan, Chromecast, dan unduhan.",
+  "priv_h": "Login Anda tetap di ponsel Anda.",
+  "search": "Cari",
+  "shot_films": "Film",
+  "shot_guide": "Panduan TV",
+  "shot_home": "Top 10 film minggu ini",
+  "shot_series": "Serial",
+  "title": "Zapfy: IPTV Player – untuk TV dan ponsel",
+  "works": "Bekerja dengan"
+ },
+ "is": {
+  "big_h": "Eins og heima á stóra skjánum.",
+  "big_p": "Á spjaldtölvum og Android TV fær dagskráin beina forskoðun og pláss fyrir fleiri stöðvar í einu.",
+  "cast_h": "Varpaðu á sjónvarpið með einum smelli.",
+  "cast_p": "Sendu beint sjónvarp, kvikmyndir og þætti á Chromecast og Google TV. Textinn fylgir með og síminn þinn verður fjarstýringin.",
+  "continue": "Halda áfram að horfa",
+  "cta_h": "Láttu IPTV-ið þitt líta vel út í kvöld.",
+  "desc": "Zapfy breytir IPTV-þjónustunni sem þú ert þegar með í fallegt app: sjónvarpsdagskrá, kvikmyndir og þætti, Chromecast og áhorf án nettengingar. Fyrir síma, spjaldtölvu og Android TV.",
+  "dl_btn": "Sækja APK",
+  "dl_meta": "Ókeypis · Android 7.0+",
+  "faq_a": [
+   "Nei. Zapfy er eingöngu spilari og inniheldur engar stöðvar eða efni. Þú þarft þinn eigin löglega IPTV-veitanda.",
+   "Android TV, síma og spjaldtölvu með Android 7.0 eða nýrra. Útgáfa fyrir Samsung TV (Tizen) er á leiðinni.",
+   "Ókeypis TMDB-lykillinn færir þér topplista, myndir og lýsingar fyrir kvikmyndir og þætti. Þú getur fengið hann ókeypis frá TMDB."
+  ],
+  "faq_h": "Spurningar",
+  "faq_q": [
+   "Inniheldur Zapfy stöðvar?",
+   "Á hvaða tækjum virkar Zapfy?",
+   "Af hverju þarf ég TMDB-lykil?"
+  ],
+  "favourites": "Uppáhalds",
+  "feat_h": [
+   "Heimaskjárinn safnar því sem þú horfir raunverulega á.",
+   "Sjónvarpsdagskrá sem er auðskilin.",
+   "Kvikmyndir og þættir sem líta vel út."
+  ],
+  "feat_k": [
+   "Allt á einum stað",
+   "Sjónvarpsdagskrá",
+   "Kvikmyndir og þættir"
+  ],
+  "feat_li": [
+   [
+    "Vikulegur Top 10 frá TMDB, paraður við það sem þjónustan þín býður raunverulega upp á",
+    "Leitaðu í öllum þjónustum í einu",
+    "Haltu áfram þar sem þú hættir, jafnvel á öðru tæki"
+   ],
+   [
+    "Núna og næst á hverri stöð",
+    "Uppáhalds, þínir eigin hópar, falda og endurnefndar stöðvar",
+    "Skiptir sjálft yfir í annað eintak þegar straumur stöðvast"
+   ],
+   [
+    "Lýsingar á þínu tungumáli",
+    "Næsti þáttur byrjar sjálfkrafa",
+    "Veldu tungumál hljóðs og texta áður en þú ýtir á spila"
+   ]
+  ],
+  "feat_p": [
+   "Haltu áfram að horfa, nýlegar stöðvar, uppáhalds og nýjar kvikmyndir og þættir á einum skjá. Leitin leitar í hverri stöð, kvikmynd og þáttum í einu, í öllum þjónustum þínum.",
+   "Sjáðu hvað er í gangi núna og hvað kemur næst á hverri stöð, flettu áfram og skiptu um stöð með einum smelli. Stöðvarborði segir þér hvar þú lentir.",
+   "Stórar myndir, einkunnir, leikarar og lýsingar á þínu tungumáli. Þættir sýna seríur og þætti og áframhald veit nákvæmlega hvaða þátt þú ert á og hve mikið er eftir."
+  ],
+  "get": "Sækja",
+  "h1": "IPTV-ið þitt,<br>fallega skipulagt.",
+  "hero_note": "Á Google Play · Android TV, sími og spjaldtölva · Samsung TV (Tizen) á leiðinni",
+  "lead": "Beint sjónvarp með alvöru dagskrá, kvikmyndir og þættir með stórum myndum, Chromecast og niðurhal fyrir áhorf án nettengingar. Allt frá þjónustunni sem þú borgar þegar fyrir.",
+  "legal": "* Aðeins dæmamyndir. Zapfy er eingöngu spilari og styður ekki ólöglegt IPTV. Þú þarft þína eigin löglegu þjónustu. Þessi vara notar TMDB API en er ekki samþykkt eða vottuð af TMDB.",
+  "more": "Sjáðu hvað það gerir",
+  "nav": [
+   "Eiginleikar",
+   "Premium",
+   "Algengar spurningar",
+   "Sækja"
+  ],
+  "off_h": "Sæktu heila seríu. Horfðu hvar sem er.",
+  "off_p": "Veldu gæði áður en þú sækir. Minni skrár þýða að heil sería kemst fyrir í símanum þínum fyrir flugið, bústaðinn eða lestina.",
+  "play": "Spila",
+  "play_small": "Sækja á",
+  "prem_h": "Byrjaðu ókeypis. Opnaðu allt þegar þér hentar.",
+  "prem_p": "Premium kostar 69 SEK á ári eða 249 SEK að eilífu, keypt á Google Play og gilt á allt að 5 tækjum. Ókeypis: beint sjónvarp, dagskrá, kvikmyndir og þættir, leit og uppáhalds, ein þjónusta. Premium: eftiráhorf (catch-up), felun hópa og stöðva, röðun, sérsniðnir hópar, margar þjónustur, Chromecast og niðurhal.",
+  "priv_h": "Innskráningarnar þínar verða áfram í símanum þínum.",
+  "search": "Leita",
+  "shot_films": "Kvikmyndir",
+  "shot_guide": "Sjónvarpsdagskrá",
+  "shot_home": "Top 10 kvikmyndir vikunnar",
+  "shot_series": "Þættir",
+  "title": "Zapfy: IPTV Player – fyrir sjónvarp og síma",
+  "works": "Virkar með"
+ },
+ "ro": {
+  "big_h": "La fel de acasă pe ecranul mare.",
+  "big_p": "Pe tablete și Android TV, ghidul primește o previzualizare în direct și loc pentru mai multe canale deodată.",
+  "cast_h": "Trimite pe TV cu o singură atingere.",
+  "cast_p": "Trimite TV în direct, filme și seriale pe Chromecast și Google TV. Subtitrările vin și ele, iar telefonul tău devine telecomanda.",
+  "continue": "Continuă vizionarea",
+  "cta_h": "Fă-ți IPTV-ul să arate bine în seara asta.",
+  "desc": "Zapfy transformă serviciul IPTV pe care îl ai deja într-o aplicație frumoasă: ghid TV, filme și seriale, Chromecast și vizionare offline. Pentru telefon, tabletă și Android TV.",
+  "dl_btn": "Descarcă APK",
+  "dl_meta": "Gratuit · Android 7.0+",
+  "faq_a": [
+   "Nu. Zapfy este doar un player și nu include canale sau conținut. Ai nevoie de propriul furnizor IPTV legal.",
+   "Android TV, telefon și tabletă cu Android 7.0 sau mai nou. O versiune pentru Samsung TV (Tizen) este în pregătire.",
+   "Cheia gratuită TMDB îți aduce listele de top, imaginile și rezumatele pentru filme și seriale. O poți obține gratuit de la TMDB."
+  ],
+  "faq_h": "Întrebări",
+  "faq_q": [
+   "Include Zapfy canale?",
+   "Pe ce dispozitive funcționează Zapfy?",
+   "De ce am nevoie de o cheie TMDB?"
+  ],
+  "favourites": "Favorite",
+  "feat_h": [
+   "Ecranul principal adună ce urmărești cu adevărat.",
+   "Un ghid TV ușor de înțeles.",
+   "Filme și seriale care arată așa cum trebuie."
+  ],
+  "feat_k": [
+   "Totul într-un singur loc",
+   "Ghid TV",
+   "Filme și seriale"
+  ],
+  "feat_li": [
+   [
+    "Top 10 săptămânal de la TMDB, potrivit cu ce are cu adevărat serviciul tău",
+    "Caută în toate serviciile deodată",
+    "Continuă de unde ai rămas, chiar și pe alt dispozitiv"
+   ],
+   [
+    "Acum și urmează pe fiecare canal",
+    "Favorite, grupurile tale, canale ascunse și redenumite",
+    "Comută singur pe altă copie când un stream se blochează"
+   ],
+   [
+    "Rezumate în limba ta",
+    "Episodul următor pornește automat",
+    "Alege limba audio și subtitrările înainte să apeși play"
+   ]
+  ],
+  "feat_p": [
+   "Continuă vizionarea, canalele recente, favoritele și filmele și serialele noi pe un singur ecran. Căutarea verifică fiecare canal, film și serial deodată, în toate serviciile tale.",
+   "Vezi ce se difuzează acum și ce urmează pe fiecare canal, răsfoiește înainte și schimbă canalul cu o singură atingere. Un banner al canalului îți arată unde ai ajuns.",
+   "Imagini mari, note, distribuție și rezumate în limba ta. Serialele afișează sezoanele și episoadele, iar reluarea știe exact la ce episod ești și cât a mai rămas."
+  ],
+  "get": "Descarcă",
+  "h1": "IPTV-ul tău,<br>organizat frumos.",
+  "hero_note": "Pe Google Play · Android TV, telefon și tabletă · Samsung TV (Tizen) în curând",
+  "lead": "TV în direct cu un ghid de programe adevărat, filme și seriale cu imagini mari, Chromecast și descărcări pentru offline. Totul din serviciul pentru care plătești deja.",
+  "legal": "* Doar imagini de exemplu. Zapfy este doar un player și nu susține IPTV-ul ilegal. Ai nevoie de propriul serviciu legal. Acest produs folosește API-ul TMDB, dar nu este aprobat sau certificat de TMDB.",
+  "more": "Vezi ce poate face",
+  "nav": [
+   "Funcții",
+   "Premium",
+   "Întrebări frecvente",
+   "Descarcă"
+  ],
+  "off_h": "Descarcă un sezon întreg. Urmărește oriunde.",
+  "off_p": "Alege calitatea înainte de descărcare. Fișierele mai mici înseamnă că întregul sezon încape pe telefonul tău pentru avion, cabană sau tren.",
+  "play": "Redă",
+  "play_small": "Obține din",
+  "prem_h": "Începe gratuit. Deblochează totul când vrei.",
+  "prem_p": "Premium costă 69 SEK pe an sau 249 SEK pentru totdeauna, cumpărat din Google Play și valabil pe până la 5 dispozitive. Gratuit: TV în direct, ghid, filme și seriale, căutare și favorite, un singur serviciu. Premium: reluare (catch-up), ascunderea grupurilor și canalelor, sortare, grupuri personalizate, servicii multiple, Chromecast și descărcări.",
+  "priv_h": "Datele tale de autentificare rămân pe telefonul tău.",
+  "search": "Caută",
+  "shot_films": "Filme",
+  "shot_guide": "Ghid TV",
+  "shot_home": "Top 10 filme săptămâna aceasta",
+  "shot_series": "Seriale",
+  "title": "Zapfy: IPTV Player – pentru TV și telefon",
+  "works": "Funcționează cu"
+ },
+ "vi": {
+  "big_h": "Thoải mái như ở nhà trên màn hình lớn.",
+  "big_p": "Trên máy tính bảng và Android TV, lịch phát sóng có xem trước trực tiếp và chỗ cho nhiều kênh hơn cùng lúc.",
+  "cast_h": "Truyền lên TV chỉ với một chạm.",
+  "cast_p": "Gửi TV trực tiếp, phim và phim bộ lên Chromecast và Google TV. Phụ đề đi kèm, và điện thoại của bạn trở thành điều khiển từ xa.",
+  "continue": "Tiếp tục xem",
+  "cta_h": "Làm cho IPTV của bạn trông đẹp tối nay.",
+  "desc": "Zapfy biến dịch vụ IPTV bạn đã có thành một ứng dụng đẹp mắt: lịch phát sóng TV, phim và phim bộ, Chromecast và xem ngoại tuyến. Cho điện thoại, máy tính bảng và Android TV.",
+  "dl_btn": "Tải APK",
+  "dl_meta": "Miễn phí · Android 7.0+",
+  "faq_a": [
+   "Không. Zapfy chỉ là trình phát và không bao gồm kênh hay nội dung nào. Bạn cần nhà cung cấp IPTV hợp pháp của riêng mình.",
+   "Android TV, điện thoại và máy tính bảng chạy Android 7.0 trở lên. Phiên bản Samsung TV (Tizen) sắp ra mắt.",
+   "Khóa TMDB miễn phí mang đến cho bạn danh sách hàng đầu, hình ảnh và tóm tắt phim và phim bộ. Bạn có thể lấy miễn phí từ TMDB."
+  ],
+  "faq_h": "Câu hỏi",
+  "faq_q": [
+   "Zapfy có bao gồm kênh không?",
+   "Zapfy hoạt động trên thiết bị nào?",
+   "Vì sao tôi cần khóa TMDB?"
+  ],
+  "favourites": "Yêu thích",
+  "feat_h": [
+   "Trang chủ tập hợp những gì bạn thực sự xem.",
+   "Lịch phát sóng TV dễ hiểu.",
+   "Phim và phim bộ trông thật ấn tượng."
+  ],
+  "feat_k": [
+   "Mọi thứ ở một nơi",
+   "Lịch phát sóng TV",
+   "Phim và phim bộ"
+  ],
+  "feat_li": [
+   [
+    "Top 10 hằng tuần từ TMDB, khớp với những gì dịch vụ của bạn thực sự có",
+    "Tìm kiếm mọi dịch vụ cùng lúc",
+    "Tiếp tục từ nơi bạn dừng lại, ngay cả trên thiết bị khác"
+   ],
+   [
+    "Đang phát và sắp phát trên mọi kênh",
+    "Yêu thích, nhóm của riêng bạn, kênh ẩn và đổi tên",
+    "Tự chuyển sang bản sao khác khi luồng bị đứng"
+   ],
+   [
+    "Tóm tắt bằng ngôn ngữ của bạn",
+    "Tập tiếp theo tự động phát",
+    "Chọn ngôn ngữ âm thanh và phụ đề trước khi nhấn phát"
+   ]
+  ],
+  "feat_p": [
+   "Tiếp tục xem, kênh gần đây, kênh yêu thích cùng phim và phim bộ mới trên một màn hình. Tìm kiếm quét mọi kênh, phim và phim bộ cùng lúc, trên tất cả dịch vụ của bạn.",
+   "Xem chương trình đang phát và sắp phát trên mọi kênh, duyệt lịch sắp tới và chuyển kênh chỉ với một chạm. Biểu ngữ kênh cho bạn biết bạn đang ở đâu.",
+   "Hình ảnh lớn, đánh giá, dàn diễn viên và tóm tắt bằng ngôn ngữ của bạn. Phim bộ hiển thị mùa và tập, và tính năng Tiếp tục biết chính xác bạn đang ở tập nào và còn bao nhiêu."
+  ],
+  "get": "Tải xuống",
+  "h1": "IPTV của bạn,<br>được sắp xếp thật đẹp.",
+  "hero_note": "Trên Google Play · Android TV, điện thoại và máy tính bảng · Samsung TV (Tizen) sắp ra mắt",
+  "lead": "TV trực tiếp với lịch phát sóng thực thụ, phim và phim bộ với hình ảnh lớn, Chromecast và tải xuống để xem ngoại tuyến. Tất cả từ dịch vụ bạn đã trả tiền.",
+  "legal": "* Chỉ là hình ảnh ví dụ. Zapfy chỉ là trình phát và không hỗ trợ IPTV bất hợp pháp. Bạn cần dịch vụ hợp pháp của riêng mình. Sản phẩm này sử dụng API TMDB nhưng không được TMDB chứng thực hay chứng nhận.",
+  "more": "Xem Zapfy làm được gì",
+  "nav": [
+   "Tính năng",
+   "Premium",
+   "Câu hỏi thường gặp",
+   "Tải xuống"
+  ],
+  "off_h": "Tải cả một mùa. Xem ở bất cứ đâu.",
+  "off_p": "Chọn chất lượng trước khi tải. File nhỏ hơn nghĩa là cả mùa vừa trong điện thoại của bạn cho chuyến bay, nhà gỗ hay tàu hỏa.",
+  "play": "Phát",
+  "play_small": "Tải trên",
+  "prem_h": "Bắt đầu miễn phí. Mở khóa mọi thứ khi bạn muốn.",
+  "prem_p": "Premium có giá 69 SEK mỗi năm hoặc 249 SEK mãi mãi, mua trên Google Play và dùng được trên tối đa 5 thiết bị. Miễn phí: TV trực tiếp, lịch phát sóng, phim và phim bộ, tìm kiếm và yêu thích, một dịch vụ. Premium: xem lại (catch-up), ẩn nhóm và kênh, sắp xếp, nhóm tùy chỉnh, nhiều dịch vụ, Chromecast và tải xuống.",
+  "priv_h": "Thông tin đăng nhập của bạn ở lại trên điện thoại.",
+  "search": "Tìm kiếm",
+  "shot_films": "Phim",
+  "shot_guide": "Lịch phát sóng TV",
+  "shot_home": "Top 10 phim tuần này",
+  "shot_series": "Phim bộ",
+  "title": "Zapfy: IPTV Player – cho TV và điện thoại",
+  "works": "Hoạt động với"
+ }
+}
