@@ -57,7 +57,7 @@
   "h1": "Dein IPTV,<br>wunderschön organisiert.",
   "hero_note": "Bei Google Play · Android TV, Handy und Tablet · Samsung TV (Tizen) kommt bald",
   "lead": "Live-TV mit echtem Programmführer, Filme und Serien mit großen Bildern, Chromecast und Downloads für unterwegs. Alles aus dem Dienst, für den du schon zahlst.",
-  "legal": "* Nur Beispielbilder. Zapfy ist nur ein Player und unterstützt kein illegales IPTV. Du brauchst deinen eigenen legalen Dienst. Dieses Produkt nutzt die TMDB-API, wird aber von TMDB weder unterstützt noch zertifiziert.",
+  "legal": "* Nur Beispielbilder. Zapfy ist nur ein Player und unterstützt kein illegales IPTV. Du brauchst deinen eigenen legalen Dienst.",
   "more": "Sieh dir an, was sie kann",
   "nav": [
    "Funktionen",
@@ -138,7 +138,7 @@
   "h1": "Votre IPTV,<br>parfaitement organisée.",
   "hero_note": "Sur Google Play · Android TV, téléphone et tablette · TV Samsung (Tizen) bientôt",
   "lead": "La TV en direct avec un vrai guide des programmes, des films et des séries avec de grandes affiches, Chromecast et des téléchargements pour regarder hors ligne. Tout cela à partir du service que vous payez déjà.",
-  "legal": "* Images d'exemple uniquement. Zapfy est uniquement un lecteur et ne prend pas en charge l'IPTV illégale. Vous avez besoin de votre propre service légal. Ce produit utilise l'API TMDB mais n'est ni approuvé ni certifié par TMDB.",
+  "legal": "* Images d'exemple uniquement. Zapfy est uniquement un lecteur et ne prend pas en charge l'IPTV illégale. Vous avez besoin de votre propre service légal.",
   "more": "Voir ce qu'elle fait",
   "nav": [
    "Fonctionnalités",
@@ -219,7 +219,7 @@
   "h1": "La tua IPTV,<br>organizzata alla perfezione.",
   "hero_note": "Su Google Play · Android TV, telefono e tablet · TV Samsung (Tizen) in arrivo",
   "lead": "TV in diretta con una vera guida ai programmi, film e serie con grandi locandine, Chromecast e download per guardare offline. Tutto dal servizio che paghi già.",
-  "legal": "* Solo immagini di esempio. Zapfy è solo un lettore e non supporta l'IPTV illegale. Ti serve il tuo servizio legale. Questo prodotto utilizza l'API TMDB ma non è approvato né certificato da TMDB.",
+  "legal": "* Solo immagini di esempio. Zapfy è solo un lettore e non supporta l'IPTV illegale. Ti serve il tuo servizio legale.",
   "more": "Guarda cosa fa",
   "nav": [
    "Funzioni",
@@ -300,7 +300,7 @@
   "h1": "O seu IPTV,<br>bem organizado.",
   "hero_note": "No Google Play · Android TV, telefone e tablet · TV Samsung (Tizen) em breve",
   "lead": "TV em direto com um verdadeiro guia de programação, filmes e séries com grandes imagens, Chromecast e transferências para ver offline. Tudo a partir do serviço que já paga.",
-  "legal": "* Apenas imagens de exemplo. O Zapfy é apenas um leitor e não suporta IPTV ilegal. Precisa do seu próprio serviço legal. Este produto utiliza a API do TMDB, mas não é aprovado nem certificado pelo TMDB.",
+  "legal": "* Apenas imagens de exemplo. O Zapfy é apenas um leitor e não suporta IPTV ilegal. Precisa do seu próprio serviço legal.",
   "more": "Veja o que faz",
   "nav": [
    "Funcionalidades",
@@ -381,7 +381,7 @@
   "h1": "خدمة IPTV لديك،<br>منظّمة بشكل جميل.",
   "hero_note": "على Google Play · Android TV والهاتف والجهاز اللوحي · قريبًا على تلفزيونات Samsung (Tizen)",
   "lead": "تلفزيون مباشر مع دليل برامج حقيقي، وأفلام ومسلسلات بصور كبيرة، وChromecast وتنزيلات للمشاهدة دون اتصال. كل ذلك من الخدمة التي تدفع مقابلها أصلًا.",
-  "legal": "* الصور للتوضيح فقط. Zapfy مشغّل فقط ولا يدعم IPTV غير القانوني. تحتاج إلى خدمة قانونية خاصة بك. يستخدم هذا المنتج واجهة TMDB API لكنه غير معتمد أو مصدّق من TMDB.",
+  "legal": "* الصور للتوضيح فقط. Zapfy مشغّل فقط ولا يدعم IPTV غير القانوني. تحتاج إلى خدمة قانونية خاصة بك.",
   "more": "اكتشف ما يقدّمه",
   "nav": [
    "المزايا",
@@ -462,7 +462,7 @@
   "h1": "ה-IPTV שלך,<br>מסודר להפליא.",
   "hero_note": "ב-Google Play · Android TV, טלפון וטאבלט · בקרוב לטלוויזיות Samsung (Tizen)",
   "lead": "טלוויזיה בשידור חי עם מדריך שידורים אמיתי, סרטים וסדרות עם תמונות גדולות, Chromecast והורדות לצפייה ללא חיבור. הכול מהשירות שאתה כבר משלם עליו.",
-  "legal": "* התמונות להמחשה בלבד. Zapfy היא נגן בלבד ואינה תומכת ב-IPTV לא חוקי. דרוש שירות חוקי משלך. מוצר זה משתמש ב-API של TMDB אך אינו מאושר או מוסמך על ידי TMDB.",
+  "legal": "* התמונות להמחשה בלבד. Zapfy היא נגן בלבד ואינה תומכת ב-IPTV לא חוקי. דרוש שירות חוקי משלך.",
   "more": "לגלות מה יש בה",
   "nav": [
    "תכונות",
@@ -543,7 +543,7 @@
   "h1": "あなたのIPTVを、<br>美しく整理。",
   "hero_note": "Google Playで配信中 · Android TV、スマホ、タブレット · Samsung TV（Tizen）版は近日公開",
   "lead": "本物の番組表つきのライブTV、大きなアートワークの映画とドラマ、Chromecast、オフライン用ダウンロード。すべて、すでに料金を払っているサービスから。",
-  "legal": "※ 画像はイメージです。Zapfyはプレーヤーのみで、違法なIPTVには対応していません。ご自身の合法的なサービスが必要です。本製品はTMDB APIを使用していますが、TMDBによる承認や認定は受けていません。",
+  "legal": "※ 画像はイメージです。Zapfyはプレーヤーのみで、違法なIPTVには対応していません。ご自身の合法的なサービスが必要です。",
   "more": "できることを見る",
   "nav": [
    "機能",
@@ -624,7 +624,7 @@
   "h1": "你的 IPTV，<br>整理得賞心悅目。",
   "hero_note": "Google Play 上架中 · Android TV、手機和平板 · Samsung 電視（Tizen）即將推出",
   "lead": "附真正節目表的直播電視、大圖呈現的電影與影集、Chromecast，以及可離線觀看的下載。全部來自你已經付費的服務。",
-  "legal": "* 圖片僅供示意。Zapfy 只是播放器，不支援非法 IPTV。你需要自己合法的服務。本產品使用 TMDB API，但未經 TMDB 背書或認證。",
+  "legal": "* 圖片僅供示意。Zapfy 只是播放器，不支援非法 IPTV。你需要自己合法的服務。",
   "more": "看看它能做什麼",
   "nav": [
    "功能",
@@ -705,7 +705,7 @@
   "h1": "Vaše IPTV,<br>krásně uspořádané.",
   "hero_note": "Na Google Play · Android TV, telefon a tablet · Samsung TV (Tizen) se připravuje",
   "lead": "Živé vysílání s opravdovým televizním programem, filmy a seriály s velkými obrázky, Chromecast a stahování pro offline sledování. Vše ze služby, za kterou už platíte.",
-  "legal": "* Pouze ukázkové obrázky. Zapfy je pouze přehrávač a nepodporuje nelegální IPTV. Potřebujete vlastní legální službu. Tento produkt používá API TMDB, ale TMDB jej neschválila ani necertifikovala.",
+  "legal": "* Pouze ukázkové obrázky. Zapfy je pouze přehrávač a nepodporuje nelegální IPTV. Potřebujete vlastní legální službu.",
   "more": "Podívejte se, co umí",
   "nav": [
    "Funkce",
@@ -786,7 +786,7 @@
   "h1": "IPTV Anda,<br>tertata dengan indah.",
   "hero_note": "Di Google Play · Android TV, ponsel, dan tablet · Samsung TV (Tizen) segera hadir",
   "lead": "TV langsung dengan panduan acara sungguhan, film dan serial dengan gambar besar, Chromecast, dan unduhan untuk offline. Semua dari layanan yang sudah Anda bayar.",
-  "legal": "* Hanya gambar contoh. Zapfy hanya pemutar dan tidak mendukung IPTV ilegal. Anda memerlukan layanan sah Anda sendiri. Produk ini menggunakan API TMDB tetapi tidak didukung atau disertifikasi oleh TMDB.",
+  "legal": "* Hanya gambar contoh. Zapfy hanya pemutar dan tidak mendukung IPTV ilegal. Anda memerlukan layanan sah Anda sendiri.",
   "more": "Lihat kemampuannya",
   "nav": [
    "Fitur",
@@ -867,7 +867,7 @@
   "h1": "IPTV-ið þitt,<br>fallega skipulagt.",
   "hero_note": "Á Google Play · Android TV, sími og spjaldtölva · Samsung TV (Tizen) á leiðinni",
   "lead": "Beint sjónvarp með alvöru dagskrá, kvikmyndir og þættir með stórum myndum, Chromecast og niðurhal fyrir áhorf án nettengingar. Allt frá þjónustunni sem þú borgar þegar fyrir.",
-  "legal": "* Aðeins dæmamyndir. Zapfy er eingöngu spilari og styður ekki ólöglegt IPTV. Þú þarft þína eigin löglegu þjónustu. Þessi vara notar TMDB API en er ekki samþykkt eða vottuð af TMDB.",
+  "legal": "* Aðeins dæmamyndir. Zapfy er eingöngu spilari og styður ekki ólöglegt IPTV. Þú þarft þína eigin löglegu þjónustu.",
   "more": "Sjáðu hvað það gerir",
   "nav": [
    "Eiginleikar",
@@ -948,7 +948,7 @@
   "h1": "IPTV-ul tău,<br>organizat frumos.",
   "hero_note": "Pe Google Play · Android TV, telefon și tabletă · Samsung TV (Tizen) în curând",
   "lead": "TV în direct cu un ghid de programe adevărat, filme și seriale cu imagini mari, Chromecast și descărcări pentru offline. Totul din serviciul pentru care plătești deja.",
-  "legal": "* Doar imagini de exemplu. Zapfy este doar un player și nu susține IPTV-ul ilegal. Ai nevoie de propriul serviciu legal. Acest produs folosește API-ul TMDB, dar nu este aprobat sau certificat de TMDB.",
+  "legal": "* Doar imagini de exemplu. Zapfy este doar un player și nu susține IPTV-ul ilegal. Ai nevoie de propriul serviciu legal.",
   "more": "Vezi ce poate face",
   "nav": [
    "Funcții",
@@ -1029,7 +1029,7 @@
   "h1": "IPTV của bạn,<br>được sắp xếp thật đẹp.",
   "hero_note": "Trên Google Play · Android TV, điện thoại và máy tính bảng · Samsung TV (Tizen) sắp ra mắt",
   "lead": "TV trực tiếp với lịch phát sóng thực thụ, phim và phim bộ với hình ảnh lớn, Chromecast và tải xuống để xem ngoại tuyến. Tất cả từ dịch vụ bạn đã trả tiền.",
-  "legal": "* Chỉ là hình ảnh ví dụ. Zapfy chỉ là trình phát và không hỗ trợ IPTV bất hợp pháp. Bạn cần dịch vụ hợp pháp của riêng mình. Sản phẩm này sử dụng API TMDB nhưng không được TMDB chứng thực hay chứng nhận.",
+  "legal": "* Chỉ là hình ảnh ví dụ. Zapfy chỉ là trình phát và không hỗ trợ IPTV bất hợp pháp. Bạn cần dịch vụ hợp pháp của riêng mình.",
   "more": "Xem Zapfy làm được gì",
   "nav": [
    "Tính năng",

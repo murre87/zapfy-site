@@ -93,8 +93,8 @@ T = {
   cta_h="Gör din IPTV snygg i kväll.",
   cta_p="Gratis på Google Play. Premium 69 kr/år eller 249 kr för alltid.",
   foot_privacy="Integritetspolicy", foot_contact="Kontakt",
-  foot_note="Zapfy är en spelare och innehåller inga kanaler, filmer eller serier. Bilderna på sidan visar påhittade titlar. Den här produkten använder TMDB:s API men är inte godkänd eller certifierad av TMDB. Google Play och Chromecast är varumärken som tillhör Google LLC.",
-  legal="* Exempelbilder. Zapfy är bara en spelare och stödjer inte olaglig IPTV. Du behöver en egen laglig tjänst. Den här produkten använder TMDB:s API men är inte godkänd eller certifierad av TMDB.", shot_alt={"01b_home_top10": "Zapfys startsida med topp 10 och fortsätt titta", "08_live_guide": "Tv-guiden i Zapfy", "05_series_detail": "Seriesida med säsonger och fortsätt-knapp",
+ foot_note="Google Play och Chromecast är varumärken som tillhör Google LLC.",
+ legal="* Exempelbilder. Zapfy är bara en spelare och stödjer inte olaglig IPTV. Du behöver en egen laglig tjänst.", shot_alt={"01b_home_top10": "Zapfys startsida med topp 10 och fortsätt titta", "08_live_guide": "Tv-guiden i Zapfy", "05_series_detail": "Seriesida med säsonger och fortsätt-knapp",
             "06_quality_picker": "Val av nedladdningskvalitet", "09_saved": "Nedladdat med lagringsmätare", "03_film_detail": "Filmsida", "07_live_list": "Kanallista", "02_films": "Filmer"},
 ),
 "en": dict(
@@ -180,13 +180,13 @@ T = {
   cta_h="Make your IPTV look good tonight.",
   cta_p="Free on Google Play. Premium 69 SEK/year or 249 SEK forever.",
   foot_privacy="Privacy policy", foot_contact="Contact",
-  foot_note="Zapfy is a player and does not include any channels, films or series. Images on this page show made-up titles. This product uses the TMDB API but is not endorsed or certified by TMDB. Google Play and Chromecast are trademarks of Google LLC.",
-  legal="* Example images only. Zapfy is a player only and does not support illegal IPTV. You need your own lawful service. This product uses the TMDB API but is not endorsed or certified by TMDB.", shot_alt={"01b_home_top10": "Zapfy home screen with Top 10 and continue watching", "08_live_guide": "The Zapfy TV guide", "05_series_detail": "Series page with seasons and resume button",
+ foot_note="Google Play and Chromecast are trademarks of Google LLC.",
+ legal="* Example images only. Zapfy is a player only and does not support illegal IPTV. You need your own lawful service.", shot_alt={"01b_home_top10": "Zapfy home screen with Top 10 and continue watching", "08_live_guide": "The Zapfy TV guide", "05_series_detail": "Series page with seasons and resume button",
             "06_quality_picker": "Choosing download quality", "09_saved": "Downloads with storage meter", "03_film_detail": "Film page", "07_live_list": "Channel list", "02_films": "Films"},
 ),
 }
 
-POSTERS = """1E5baAaEse26fej7uHcjOgEE2t2 d5NXSklXo0qyIYkgV94XAgMIckC q6y0Go1tsGEsmtFryDOJo3dEmqu arw2vcBveWOVZr6pxd9XTd1TdQa 9gk7adHYeDvHkCSEqAvQNLV5Uge pB8BM7pdSp6B6Ih7QZ4DrQ3PmJK f89U3ADr1oiB1s9GkdPOEpXUk5H xBHvZcjRiWyobQ9kxBhO6B2dtRI gEU2QniE6E77NI6lCU6MxlNBvIx qJ2tW6WMUDux911r6m7haRef0WH d5iIlFn5s0ImszYzBPb8JPIfbXD 6oom5QYQ2yQTMJIbnvbkBL9cHo6 RYMX2wcKCBAr24UyPD7xwmjaTn udDclJoHjfjb8Ekgsd4FDteOkCU 7IiTTgloJzvGI1TAYymCfbfl3vT 39wmItIWsg5sZMyRUHLkWBcuVCM""".split()
+POSTERS=[f"poster-{i+1:02d}.jpg" for i in range(12)]
 LANGS=[("en","English"),("sv","Svenska"),("fr","Français"),("it","Italiano"),("he","עברית"),("ja","日本語"),("ro","Română"),("zh-Hant","繁體中文"),("is","Íslenska"),("id","Bahasa Indonesia"),("ar","العربية"),("vi","Tiếng Việt"),("de","Deutsch"),("pt","Português"),("cs","Čeština")]
 def lang_url(code): return SITE if code=="en" else SITE+code+"/"
 
@@ -229,7 +229,7 @@ def soon_badge(t):
 
 def page(t):
     r, L = t["root"], t["lang"]
-    wall = "".join(f'<img src="https://image.tmdb.org/t/p/w342/{p}.jpg" alt="*" width="300" height="450" loading="lazy">' for p in POSTERS * 2)
+    wall = "".join(f'<img src="{r}assets/art/example/{p}" alt="*" width="300" height="450" loading="lazy">' for p in POSTERS * 2)
     feats = []
     for i, (k, h, p, li, shot) in enumerate(t["f"]):
         items = "".join(f"<li>{ICON['check']}<span>{e(x)}</span></li>" for x in li)
