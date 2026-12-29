@@ -70,7 +70,7 @@
   "play": "تشغيل",
   "play_small": "احصل عليه على",
   "prem_h": "ابدأ مجانًا. وافتح كل شيء متى شئت.",
-  "prem_p": "يبلغ سعر Premium ‏69 كرونة سويدية (SEK) سنويًا أو 249 SEK مدى الحياة، ويُشترى في Google Play ويسري على ما يصل إلى 5 أجهزة. مجانًا: التلفزيون المباشر والدليل والأفلام والمسلسلات والبحث والمفضلة وخدمة واحدة. في Premium: المشاهدة اللاحقة (catch-up) وإخفاء المجموعات والقنوات والفرز والمجموعات المخصصة وخدمات متعددة وChromecast والتنزيلات.",
+  "prem_p": "يبلغ سعر Premium ‏69 كرونة سويدية (SEK) سنويًا أو 249 SEK مدى الحياة، ويُشترى على الويب أو في Google Play ويسري على ما يصل إلى 5 أجهزة. مجانًا: التلفزيون المباشر والدليل والأفلام والمسلسلات والبحث والمفضلة وخدمة واحدة. في Premium: المشاهدة اللاحقة (catch-up) وإخفاء المجموعات والقنوات والفرز والمجموعات المخصصة وخدمات متعددة وChromecast والتنزيلات.",
   "priv_h": "تبقى بيانات تسجيل دخولك على هاتفك.",
   "search": "بحث",
   "shot_films": "الأفلام",
@@ -98,7 +98,10 @@
     "افتح Zapfy على التلفزيون وسجّل الدخول بنفس حساب الهاتف. تتم مزامنة الخدمات والإعدادات مشفّرة."
    ]
   ],
-  "works": "يعمل مع"
+  "works": "يعمل مع",
+  "buy_year": "اشترِ Premium – ‏69 SEK سنويًا",
+  "buy_life": "اشترِ مدى الحياة – ‏249 SEK",
+  "buy_note": "يرتبط الشراء بحساب Zapfy الخاص بك ويفتح Premium على ما يصل إلى 5 أجهزة. سجّل الدخول في صفحة الشراء أولًا."
  },
  "cs": {
   "big_h": "Na velké obrazovce jako doma.",
@@ -171,7 +174,7 @@
   "play": "Přehrát",
   "play_small": "Získejte na",
   "prem_h": "Začněte zdarma. Odemkněte vše, kdykoli budete chtít.",
-  "prem_p": "Premium stojí 69 SEK ročně nebo 249 SEK navždy, kupuje se na Google Play a platí až pro 5 zařízení. Zdarma: živé vysílání, program, filmy a seriály, vyhledávání a oblíbené, jedna služba. Premium: zpětné sledování (catch-up), skrývání skupin a kanálů, řazení, vlastní skupiny, více služeb, Chromecast a stahování.",
+  "prem_p": "Premium stojí 69 SEK ročně nebo 249 SEK navždy, kupuje se na webu nebo na Google Play a platí až pro 5 zařízení. Zdarma: živé vysílání, program, filmy a seriály, vyhledávání a oblíbené, jedna služba. Premium: zpětné sledování (catch-up), skrývání skupin a kanálů, řazení, vlastní skupiny, více služeb, Chromecast a stahování.",
   "priv_h": "Vaše přihlašovací údaje zůstávají ve vašem telefonu.",
   "search": "Hledat",
   "shot_films": "Filmy",
@@ -199,7 +202,10 @@
     "Otevřete Zapfy v televizi a přihlaste se stejným účtem jako v telefonu. Služby a nastavení se synchronizují šifrovaně."
    ]
   ],
-  "works": "Funguje s"
+  "works": "Funguje s",
+  "buy_year": "Koupit Premium – 69 SEK ročně",
+  "buy_life": "Koupit navždy – 249 SEK",
+  "buy_note": "Nákup se propojí s vaším účtem Zapfy a odemkne Premium až na 5 zařízeních. Nejprve se přihlaste na stránce nákupu."
  },
  "de": {
   "big_h": "Auf dem großen Bildschirm genauso zu Hause.",
@@ -272,7 +278,7 @@
   "play": "Abspielen",
   "play_small": "Jetzt bei",
   "prem_h": "Starte kostenlos. Schalte alles frei, wann du willst.",
-  "prem_p": "Premium kostet 69 SEK pro Jahr oder 249 SEK für immer, wird bei Google Play gekauft und gilt für bis zu 5 Geräte. Kostenlos: Live-TV, Programm, Filme und Serien, Suche und Favoriten, ein Dienst. Premium: Catch-up, Gruppen und Sender ausblenden, Sortieren, eigene Gruppen, mehrere Dienste, Chromecast und Downloads.",
+  "prem_p": "Premium kostet 69 SEK pro Jahr oder 249 SEK für immer, wird im Web oder bei Google Play gekauft und gilt für bis zu 5 Geräte. Kostenlos: Live-TV, Programm, Filme und Serien, Suche und Favoriten, ein Dienst. Premium: Catch-up, Gruppen und Sender ausblenden, Sortieren, eigene Gruppen, mehrere Dienste, Chromecast und Downloads.",
   "priv_h": "Deine Zugangsdaten bleiben auf deinem Handy.",
   "search": "Suchen",
   "shot_films": "Filme",
@@ -300,7 +306,10 @@
     "Öffne Zapfy am Fernseher und melde dich mit demselben Konto wie auf dem Handy an. Dienste und Einstellungen synchronisieren sich verschlüsselt."
    ]
   ],
-  "works": "Funktioniert mit"
+  "works": "Funktioniert mit",
+  "buy_year": "Premium kaufen – 69 SEK/Jahr",
+  "buy_life": "Lifetime kaufen – 249 SEK",
+  "buy_note": "Der Kauf wird mit deinem Zapfy-Konto verknüpft und schaltet Premium auf bis zu 5 Geräten frei. Melde dich zuerst auf der Kaufseite an."
  },
  "fr": {
   "big_h": "Tout aussi à l'aise sur grand écran.",
@@ -373,7 +382,7 @@
   "play": "Lecture",
   "play_small": "Disponible sur",
   "prem_h": "Commencez gratuitement. Débloquez tout quand vous voulez.",
-  "prem_p": "Premium coûte 69 SEK par an ou 249 SEK à vie, s'achète sur Google Play et vaut pour 5 appareils maximum. Gratuit : TV en direct, guide, films et séries, recherche et favoris, un service. Premium : replay, masquage de groupes et de chaînes, tri, groupes personnalisés, plusieurs services, Chromecast et téléchargements.",
+  "prem_p": "Premium coûte 69 SEK par an ou 249 SEK à vie, s'achète sur le web ou sur Google Play et vaut pour 5 appareils maximum. Gratuit : TV en direct, guide, films et séries, recherche et favoris, un service. Premium : replay, masquage de groupes et de chaînes, tri, groupes personnalisés, plusieurs services, Chromecast et téléchargements.",
   "priv_h": "Vos identifiants restent sur votre téléphone.",
   "search": "Rechercher",
   "shot_films": "Films",
@@ -401,7 +410,10 @@
     "Ouvrez Zapfy sur le téléviseur et connectez-vous avec le même compte que sur votre téléphone. Services et réglages se synchronisent chiffrés."
    ]
   ],
-  "works": "Compatible avec"
+  "works": "Compatible avec",
+  "buy_year": "Acheter Premium – 69 SEK/an",
+  "buy_life": "Acheter à vie – 249 SEK",
+  "buy_note": "L'achat est lié à votre compte Zapfy et débloque Premium sur 5 appareils maximum. Connectez-vous d'abord sur la page d'achat."
  },
  "he": {
   "big_h": "מרגיש בבית גם על המסך הגדול.",
@@ -474,7 +486,7 @@
   "play": "נגן",
   "play_small": "זמין ב-",
   "prem_h": "מתחילים בחינם. פותחים הכול מתי שמתאים.",
-  "prem_p": "Premium עולה 69 קרונות שוודיות (SEK) לשנה או 249 SEK לתמיד, נרכש ב-Google Play ותקף בעד 5 מכשירים. בחינם: טלוויזיה בשידור חי, מדריך שידורים, סרטים וסדרות, חיפוש ומועדפים, שירות אחד. ב-Premium: צפייה חוזרת בשידורים (catch-up), הסתרת קבוצות וערוצים, מיון, קבוצות מותאמות, כמה שירותים, Chromecast והורדות.",
+  "prem_p": "Premium עולה 69 קרונות שוודיות (SEK) לשנה או 249 SEK לתמיד, נרכש באינטרנט או ב-Google Play ותקף בעד 5 מכשירים. בחינם: טלוויזיה בשידור חי, מדריך שידורים, סרטים וסדרות, חיפוש ומועדפים, שירות אחד. ב-Premium: צפייה חוזרת בשידורים (catch-up), הסתרת קבוצות וערוצים, מיון, קבוצות מותאמות, כמה שירותים, Chromecast והורדות.",
   "priv_h": "פרטי ההתחברות שלך נשארים בטלפון שלך.",
   "search": "חיפוש",
   "shot_films": "סרטים",
@@ -502,7 +514,10 @@
     "פתח את Zapfy בטלוויזיה והיכנס עם אותו חשבון כמו בטלפון. שירותים והגדרות מסונכרנים מוצפנים."
    ]
   ],
-  "works": "עובד עם"
+  "works": "עובד עם",
+  "buy_year": "קנו Premium – ‏69 SEK לשנה",
+  "buy_life": "קנו לכל החיים – ‏249 SEK",
+  "buy_note": "הרכישה מקושרת לחשבון Zapfy שלכם ופותחת את Premium בעד 5 מכשירים. התחברו תחילה בדף הרכישה."
  },
  "id": {
   "big_h": "Senyaman di rumah di layar besar.",
@@ -575,7 +590,7 @@
   "play": "Putar",
   "play_small": "Dapatkan di",
   "prem_h": "Mulai gratis. Buka semuanya kapan pun Anda mau.",
-  "prem_p": "Premium seharga 69 SEK per tahun atau 249 SEK selamanya, dibeli di Google Play dan berlaku hingga 5 perangkat. Gratis: TV langsung, panduan, film dan serial, pencarian dan favorit, satu layanan. Premium: catch-up, menyembunyikan grup dan saluran, pengurutan, grup kustom, banyak layanan, Chromecast, dan unduhan.",
+  "prem_p": "Premium seharga 69 SEK per tahun atau 249 SEK selamanya, dibeli di web atau di Google Play dan berlaku hingga 5 perangkat. Gratis: TV langsung, panduan, film dan serial, pencarian dan favorit, satu layanan. Premium: catch-up, menyembunyikan grup dan saluran, pengurutan, grup kustom, banyak layanan, Chromecast, dan unduhan.",
   "priv_h": "Login Anda tetap di ponsel Anda.",
   "search": "Cari",
   "shot_films": "Film",
@@ -603,7 +618,10 @@
     "Buka Zapfy di TV dan masuk dengan akun yang sama seperti di ponsel. Layanan dan pengaturan tersinkron terenkripsi."
    ]
   ],
-  "works": "Bekerja dengan"
+  "works": "Bekerja dengan",
+  "buy_year": "Beli Premium – 69 SEK/tahun",
+  "buy_life": "Beli selamanya – 249 SEK",
+  "buy_note": "Pembelian terhubung ke akun Zapfy Anda dan membuka Premium di hingga 5 perangkat. Masuk dulu di halaman pembelian."
  },
  "is": {
   "big_h": "Eins og heima á stóra skjánum.",
@@ -676,7 +694,7 @@
   "play": "Spila",
   "play_small": "Sækja á",
   "prem_h": "Byrjaðu ókeypis. Opnaðu allt þegar þér hentar.",
-  "prem_p": "Premium kostar 69 SEK á ári eða 249 SEK að eilífu, keypt á Google Play og gilt á allt að 5 tækjum. Ókeypis: beint sjónvarp, dagskrá, kvikmyndir og þættir, leit og uppáhalds, ein þjónusta. Premium: eftiráhorf (catch-up), felun hópa og stöðva, röðun, sérsniðnir hópar, margar þjónustur, Chromecast og niðurhal.",
+  "prem_p": "Premium kostar 69 SEK á ári eða 249 SEK að eilífu, keypt á vefnum eða á Google Play og gilt á allt að 5 tækjum. Ókeypis: beint sjónvarp, dagskrá, kvikmyndir og þættir, leit og uppáhalds, ein þjónusta. Premium: eftiráhorf (catch-up), felun hópa og stöðva, röðun, sérsniðnir hópar, margar þjónustur, Chromecast og niðurhal.",
   "priv_h": "Innskráningarnar þínar verða áfram í símanum þínum.",
   "search": "Leita",
   "shot_films": "Kvikmyndir",
@@ -704,7 +722,10 @@
     "Opnaðu Zapfy í sjónvarpinu og skráðu þig inn með sama reikningi og í símanum. Þjónustur og stillingar samstillast dulkóðaðar."
    ]
   ],
-  "works": "Virkar með"
+  "works": "Virkar með",
+  "buy_year": "Kaupa Premium – 69 SEK á ári",
+  "buy_life": "Kaupa að eilífu – 249 SEK",
+  "buy_note": "Kaupin tengjast Zapfy-reikningnum þínum og opna Premium á allt að 5 tækjum. Skráðu þig fyrst inn á kaupsiðunni."
  },
  "it": {
   "big_h": "A suo agio anche sul grande schermo.",
@@ -777,7 +798,7 @@
   "play": "Riproduci",
   "play_small": "Disponibile su",
   "prem_h": "Inizia gratis. Sblocca tutto quando vuoi.",
-  "prem_p": "Premium costa 69 SEK all'anno o 249 SEK per sempre, si acquista su Google Play ed è valido su un massimo di 5 dispositivi. Gratis: TV in diretta, guida, film e serie, ricerca e preferiti, un servizio. Premium: catch-up, nascondere gruppi e canali, ordinamento, gruppi personalizzati, più servizi, Chromecast e download.",
+  "prem_p": "Premium costa 69 SEK all'anno o 249 SEK per sempre, si acquista sul web o su Google Play ed è valido su un massimo di 5 dispositivi. Gratis: TV in diretta, guida, film e serie, ricerca e preferiti, un servizio. Premium: catch-up, nascondere gruppi e canali, ordinamento, gruppi personalizzati, più servizi, Chromecast e download.",
   "priv_h": "Le tue credenziali restano sul tuo telefono.",
   "search": "Cerca",
   "shot_films": "Film",
@@ -805,7 +826,10 @@
     "Apri Zapfy sul televisore e accedi con lo stesso account del telefono. Servizi e impostazioni si sincronizzano cifrati."
    ]
   ],
-  "works": "Compatibile con"
+  "works": "Compatibile con",
+  "buy_year": "Acquista Premium – 69 SEK/anno",
+  "buy_life": "Acquista a vita – 249 SEK",
+  "buy_note": "L'acquisto è collegato al tuo account Zapfy e sblocca Premium su un massimo di 5 dispositivi. Accedi prima alla pagina di acquisto."
  },
  "ja": {
   "big_h": "大画面でも、まるで自宅のように。",
@@ -878,7 +902,7 @@
   "play": "再生",
   "play_small": "入手先：",
   "prem_h": "まずは無料で。好きなときにすべてを解放。",
-  "prem_p": "Premiumは年額69 SEK、または買い切り249 SEK。Google Playで購入でき、最大5台のデバイスで有効です。無料版：ライブTV、番組表、映画とドラマ、検索、お気に入り、サービス1つ。Premium：見逃し配信（キャッチアップ）、グループとチャンネルの非表示、並べ替え、カスタムグループ、複数サービス、Chromecast、ダウンロード。",
+  "prem_p": "Premiumは年額69 SEK、または買い切り249 SEK。ウェブまたはGoogle Playで購入でき、最大5台のデバイスで有効です。無料版：ライブTV、番組表、映画とドラマ、検索、お気に入り、サービス1つ。Premium：見逃し配信（キャッチアップ）、グループとチャンネルの非表示、並べ替え、カスタムグループ、複数サービス、Chromecast、ダウンロード。",
   "priv_h": "ログイン情報はスマホの中だけに。",
   "search": "検索",
   "shot_films": "映画",
@@ -906,7 +930,10 @@
     "テレビで Zapfy を開き、スマホと同じアカウントでサインインします。サービスと設定は暗号化されて同期されます。"
    ]
   ],
-  "works": "対応サービス"
+  "works": "対応サービス",
+  "buy_year": "Premiumを購入 – 年額69 SEK",
+  "buy_life": "買い切りを購入 – 249 SEK",
+  "buy_note": "購入はZapfyアカウントに紐づき、最大5台のデバイスでPremiumが有効になります。まず購入ページでログインしてください。"
  },
  "pt": {
   "big_h": "Igualmente à vontade no grande ecrã.",
@@ -979,7 +1006,7 @@
   "play": "Reproduzir",
   "play_small": "Disponível no",
   "prem_h": "Comece grátis. Desbloqueie tudo quando quiser.",
-  "prem_p": "O Premium custa 69 SEK por ano ou 249 SEK para sempre, compra-se no Google Play e é válido em até 5 dispositivos. Grátis: TV em direto, guia, filmes e séries, pesquisa e favoritos, um serviço. Premium: catch-up, ocultar grupos e canais, ordenação, grupos personalizados, vários serviços, Chromecast e transferências.",
+  "prem_p": "O Premium custa 69 SEK por ano ou 249 SEK para sempre, compra-se na web ou no Google Play e é válido em até 5 dispositivos. Grátis: TV em direto, guia, filmes e séries, pesquisa e favoritos, um serviço. Premium: catch-up, ocultar grupos e canais, ordenação, grupos personalizados, vários serviços, Chromecast e transferências.",
   "priv_h": "Os seus dados de acesso ficam no seu telefone.",
   "search": "Pesquisar",
   "shot_films": "Filmes",
@@ -1007,7 +1034,10 @@
     "Abra o Zapfy na TV e inicie sessão com a mesma conta do telemóvel. Serviços e definições sincronizam cifrados."
    ]
   ],
-  "works": "Funciona com"
+  "works": "Funciona com",
+  "buy_year": "Comprar Premium – 69 SEK/ano",
+  "buy_life": "Comprar para sempre – 249 SEK",
+  "buy_note": "A compra fica ligada à sua conta Zapfy e desbloqueia o Premium em até 5 dispositivos. Inicie sessão primeiro na página de compra."
  },
  "ro": {
   "big_h": "La fel de acasă pe ecranul mare.",
@@ -1080,7 +1110,7 @@
   "play": "Redă",
   "play_small": "Obține din",
   "prem_h": "Începe gratuit. Deblochează totul când vrei.",
-  "prem_p": "Premium costă 69 SEK pe an sau 249 SEK pentru totdeauna, cumpărat din Google Play și valabil pe până la 5 dispozitive. Gratuit: TV în direct, ghid, filme și seriale, căutare și favorite, un singur serviciu. Premium: reluare (catch-up), ascunderea grupurilor și canalelor, sortare, grupuri personalizate, servicii multiple, Chromecast și descărcări.",
+  "prem_p": "Premium costă 69 SEK pe an sau 249 SEK pentru totdeauna, cumpărat de pe web sau din Google Play și valabil pe până la 5 dispozitive. Gratuit: TV în direct, ghid, filme și seriale, căutare și favorite, un singur serviciu. Premium: reluare (catch-up), ascunderea grupurilor și canalelor, sortare, grupuri personalizate, servicii multiple, Chromecast și descărcări.",
   "priv_h": "Datele tale de autentificare rămân pe telefonul tău.",
   "search": "Caută",
   "shot_films": "Filme",
@@ -1108,7 +1138,10 @@
     "Deschide Zapfy pe televizor și autentifică-te cu același cont ca pe telefon. Serviciile și setările se sincronizează criptat."
    ]
   ],
-  "works": "Funcționează cu"
+  "works": "Funcționează cu",
+  "buy_year": "Cumpără Premium – 69 SEK/an",
+  "buy_life": "Cumpără pe viață – 249 SEK",
+  "buy_note": "Achiziția este legată de contul tău Zapfy și deblochează Premium pe până la 5 dispozitive. Autentifică-te mai întâi pe pagina de cumpărare."
  },
  "vi": {
   "big_h": "Thoải mái như ở nhà trên màn hình lớn.",
@@ -1181,7 +1214,7 @@
   "play": "Phát",
   "play_small": "Tải trên",
   "prem_h": "Bắt đầu miễn phí. Mở khóa mọi thứ khi bạn muốn.",
-  "prem_p": "Premium có giá 69 SEK mỗi năm hoặc 249 SEK mãi mãi, mua trên Google Play và dùng được trên tối đa 5 thiết bị. Miễn phí: TV trực tiếp, lịch phát sóng, phim và phim bộ, tìm kiếm và yêu thích, một dịch vụ. Premium: xem lại (catch-up), ẩn nhóm và kênh, sắp xếp, nhóm tùy chỉnh, nhiều dịch vụ, Chromecast và tải xuống.",
+  "prem_p": "Premium có giá 69 SEK mỗi năm hoặc 249 SEK mãi mãi, mua trên web hoặc trên Google Play và dùng được trên tối đa 5 thiết bị. Miễn phí: TV trực tiếp, lịch phát sóng, phim và phim bộ, tìm kiếm và yêu thích, một dịch vụ. Premium: xem lại (catch-up), ẩn nhóm và kênh, sắp xếp, nhóm tùy chỉnh, nhiều dịch vụ, Chromecast và tải xuống.",
   "priv_h": "Thông tin đăng nhập của bạn ở lại trên điện thoại.",
   "search": "Tìm kiếm",
   "shot_films": "Phim",
@@ -1209,7 +1242,10 @@
     "Mở Zapfy trên TV và đăng nhập bằng cùng tài khoản như trên điện thoại. Dịch vụ và cài đặt đồng bộ mã hóa."
    ]
   ],
-  "works": "Hoạt động với"
+  "works": "Hoạt động với",
+  "buy_year": "Mua Premium – 69 SEK/năm",
+  "buy_life": "Mua trọn đời – 249 SEK",
+  "buy_note": "Giao dịch được liên kết với tài khoản Zapfy của bạn và mở khóa Premium trên tối đa 5 thiết bị. Hãy đăng nhập trên trang mua trước."
  },
  "zh-Hant": {
   "big_h": "在大螢幕上同樣自在。",
@@ -1282,7 +1318,7 @@
   "play": "播放",
   "play_small": "前往取得：",
   "prem_h": "免費開始，隨時解鎖全部功能。",
-  "prem_p": "Premium 每年 69 SEK，或 249 SEK 終身買斷，於 Google Play 購買，最多可用於 5 台裝置。免費版：直播電視、節目表、電影與影集、搜尋和我的最愛，一個服務。Premium：回看（catch-up）、隱藏群組與頻道、排序、自訂群組、多個服務、Chromecast 和下載。",
+  "prem_p": "Premium 每年 69 SEK，或 249 SEK 終身買斷，於網路或 Google Play 購買，最多可用於 5 台裝置。免費版：直播電視、節目表、電影與影集、搜尋和我的最愛，一個服務。Premium：回看（catch-up）、隱藏群組與頻道、排序、自訂群組、多個服務、Chromecast 和下載。",
   "priv_h": "你的登入資料只留在手機裡。",
   "search": "搜尋",
   "shot_films": "電影",
@@ -1310,6 +1346,9 @@
     "在電視上開啟 Zapfy，用與手機相同的帳戶登入。服務與設定會加密同步。"
    ]
   ],
-  "works": "支援"
+  "works": "支援",
+  "buy_year": "購買 Premium – 每年 69 SEK",
+  "buy_life": "購買終身版 – 249 SEK",
+  "buy_note": "購買會連結到你的 Zapfy 帳戶，並在最多 5 台裝置上解鎖 Premium。請先在購買頁面登入。"
  }
 }

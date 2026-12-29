@@ -84,8 +84,9 @@ T = {
   tiz_note="* Samsung-butiken är på väg. Developer Mode-installation är på egen risk och kan behöva göras om efter tv-uppdateringar.",
   prem_kicker="Gratis och Premium",
   prem_h="Börja gratis. Lås upp allt när du vill.",
-  prem_p="Premium kostar 69 kr per år eller 249 kr för alltid, köps i Google Play och gäller på upp till 5 enheter. Gratis: live-tv, tablå, filmer och serier, sök och favoriter, en tjänst. Premium: catchup, dölja grupper och kanaler, sortering, egna grupper, flera tjänster, Chromecast och nedladdning.",
+  prem_p="Premium kostar 69 kr per år eller 249 kr för alltid, köps på webben eller i Google Play och gäller på upp till 5 enheter. Gratis: live-tv, tablå, filmer och serier, sök och favoriter, en tjänst. Premium: catchup, dölja grupper och kanaler, sortering, egna grupper, flera tjänster, Chromecast och nedladdning.",
   free="Gratis", prem="Premium",
+  buy_year='Köp Premium – 69 kr/år', buy_life='Köp Lifetime – 249 kr', buy_note='Köpet kopplas till ditt Zapfy-konto och låser upp Premium på upp till 5 enheter. Logga in på köpsidan först.',
   rows=[("Live-tv, tv-guide, filmer och serier", 1, 1), ("Sök, favoriter och topplistor", 1, 1), ("En tjänst, bild-i-bild och minispelare", 1, 1),
         ("Catchup – se program i efterhand", 0, 1), ("Dölja grupper och kanaler, sortering, egna grupper", 0, 1), ("Flera tjänster samtidigt", 0, 1), ("Casta till Chromecast och Google TV", 0, 1), ("Ladda ner och titta offline", 0, 1)],
   yes="Ingår", no="Ingår inte",
@@ -180,8 +181,9 @@ T = {
   tiz_note="* The Samsung store version is on its way. Developer Mode installation is at your own risk and may need redoing after TV updates.",
   prem_kicker="Free and Premium",
   prem_h="Start free. Unlock everything when you like.",
-  prem_p="Premium is 69 SEK per year or 249 SEK forever, bought in Google Play and valid on up to 5 devices. Free: live TV, guide, films and series, search and favourites, one service. Premium: catch-up, hiding groups and channels, sorting, custom groups, multiple services, Chromecast and downloads.",
+  prem_p="Premium is 69 SEK per year or 249 SEK forever, bought on the web or in Google Play and valid on up to 5 devices. Free: live TV, guide, films and series, search and favourites, one service. Premium: catch-up, hiding groups and channels, sorting, custom groups, multiple services, Chromecast and downloads.",
   free="Free", prem="Premium",
+  buy_year='Buy Premium – 69 SEK/year', buy_life='Buy Lifetime – 249 SEK', buy_note='The purchase is linked to your Zapfy account and unlocks Premium on up to 5 devices. Sign in on the buy page first.',
   rows=[("Live TV, TV guide, films and series", 1, 1), ("Search, favourites and top lists", 1, 1), ("One service, picture-in-picture and mini player", 1, 1),
         ("Catch-up – watch programmes afterwards", 0, 1), ("Hide groups and channels, sorting, custom groups", 0, 1), ("Several services at once", 0, 1), ("Cast to Chromecast and Google TV", 0, 1), ("Download and watch offline", 0, 1)],
   yes="Included", no="Not included",
@@ -362,7 +364,7 @@ def page(t):
 </div></section>
 
 <section class="premium" id="premium"><div class="prem-in">
-  <div class="prem-text"><p class="kicker">{e(t["prem_kicker"])}</p><h2>{e(t["prem_h"])}</h2><p>{e(t["prem_p"])}</p></div>
+  <div class="prem-text"><p class="kicker">{e(t["prem_kicker"])}</p><h2>{e(t["prem_h"])}</h2><p>{e(t["prem_p"])}</p><div class="ctas"><a class="btn" href="https://energywizzard.profitalgos.com/zapfy/account/buy">{e(t["buy_year"])}</a><a class="btn" href="https://energywizzard.profitalgos.com/zapfy/account/buy">{e(t["buy_life"])}</a></div><p class="small">{e(t["buy_note"])}</p></div>
   <div class="table-wrap"><table class="cmp">
     <thead><tr><th></th><th scope="col">{e(t["free"])}</th><th scope="col" class="p">{e(t["prem"])}</th></tr></thead>
     <tbody>{rows}</tbody>
@@ -542,7 +544,7 @@ def privacy():
 def localized(code):
     import copy
     x=json.load(open("tools/i18n.json"))[code]; t=copy.deepcopy(T["en"])
-    for k in ("title","desc","nav","h1","lead","play_small","more","hero_note","works","get","dl_btn","dl_meta","cast_h","cast_p","big_h","big_p","priv_h","prem_h","prem_p","faq_h","cta_h","legal","tiz_kicker","tiz_h","tiz_p","tiz_prem","tiz_note","tiz_dl"):
+    for k in ("title","desc","nav","h1","lead","play_small","more","hero_note","works","get","dl_btn","dl_meta","cast_h","cast_p","big_h","big_p","priv_h","prem_h","prem_p","buy_year","buy_life","buy_note","faq_h","cta_h","legal","tiz_kicker","tiz_h","tiz_p","tiz_prem","tiz_note","tiz_dl"):
         if k in x: t[k]=x[k]
     t["lang"]=code; t["root"]="../"; t["other"]="en"; t["other_label"]="English"; t["other_href"]="../"
     t["f"]=[(x["feat_k"][i],x["feat_h"][i],x["feat_p"][i],x["feat_li"][i],shot) for i,shot in enumerate(["01b_home_top10","08_live_guide","05_series_detail"])]
