@@ -81,7 +81,7 @@
   "tiz_h": "Zapfy وصل إلى تلفزيونات Samsung (Tizen).",
   "tiz_kicker": "Samsung TV",
   "tiz_note": "* نسخة متجر Samsung في الطريق. التثبيت بوضع المطوّر على مسؤوليتك وقد يحتاج إلى إعادة بعد تحديثات التلفزيون.",
-  "tiz_dl": "تنزيل ZapfyTizen.wgt (2.0.131)",
+  "tiz_dl": "تنزيل ZapfyTizen.wgt (2.0.132)",
   "tiz_p": "نفس Zapfy ونفس الحساب والمزامنة كما في Android: الخدمات والمجموعات والمفضلة والرياضة تنتقل معك إلى التلفزيون. التطبيق موجود لكنه ليس بعد في متجر Samsung. حاليًا يُثبَّت بوضع المطوّر وsdb من كمبيوتر.",
   "tiz_prem": "يُشترى Premium على الويب أو في تطبيق Android ويُفتح على التلفزيون عبر حساب Zapfy. لا دفع داخل تطبيق Samsung.",
   "tiz_steps": [
@@ -185,7 +185,7 @@
   "tiz_h": "Zapfy je tady pro Samsung TV (Tizen).",
   "tiz_kicker": "Samsung TV",
   "tiz_note": "* Verze pro obchod Samsung je na cestě. Instalace v režimu vývojáře je na vlastní riziko a po aktualizacích televize ji možná budete muset opakovat.",
-  "tiz_dl": "Stáhnout ZapfyTizen.wgt (2.0.131)",
+  "tiz_dl": "Stáhnout ZapfyTizen.wgt (2.0.132)",
   "tiz_p": "Stejné Zapfy, stejný účet a synchronizace jako na Androidu: služby, skupiny, oblíbené a sport vás následují do televize. Aplikace existuje, ale zatím není v obchodě Samsung. Zatím se instaluje přes režim vývojáře a sdb z počítače.",
   "tiz_prem": "Premium se kupuje na webu nebo v aplikaci Android a odemyká se v televizi přes váš účet Zapfy. Žádná platba v aplikaci Samsung.",
   "tiz_steps": [
@@ -289,7 +289,7 @@
   "tiz_h": "Zapfy ist da für Samsung TV (Tizen).",
   "tiz_kicker": "Samsung TV",
   "tiz_note": "* Die Samsung-Store-Version ist unterwegs. Installation im Entwicklermodus auf eigenes Risiko, nach TV-Updates eventuell erneut nötig.",
-  "tiz_dl": "ZapfyTizen.wgt herunterladen (2.0.131)",
+  "tiz_dl": "ZapfyTizen.wgt herunterladen (2.0.132)",
   "tiz_p": "Dasselbe Zapfy, dasselbe Konto und dieselbe Synchronisierung wie auf Android: Dienste, Gruppen, Favoriten und Sport folgen dir auf den Fernseher. Die App gibt es, aber sie ist noch nicht im Samsung Store. Vorerst wird sie mit Entwicklermodus und sdb von einem Computer installiert.",
   "tiz_prem": "Premium wird im Web oder in der Android-App gekauft und am Fernseher über dein Zapfy-Konto freigeschaltet. Keine Zahlung in der Samsung-App.",
   "tiz_steps": [
@@ -393,7 +393,7 @@
   "tiz_h": "Zapfy est là pour Samsung TV (Tizen).",
   "tiz_kicker": "Samsung TV",
   "tiz_note": "* La version boutique Samsung arrive. L'installation en mode développeur se fait à vos risques et peut devoir être refaite après les mises à jour du téléviseur.",
-  "tiz_dl": "Télécharger ZapfyTizen.wgt (2.0.131)",
+  "tiz_dl": "Télécharger ZapfyTizen.wgt (2.0.132)",
   "tiz_p": "Le même Zapfy, le même compte et la même synchronisation que sur Android : services, groupes, favoris et sport vous suivent sur le téléviseur. L'application existe, mais elle n'est pas encore dans la boutique Samsung. Pour l'instant, elle s'installe avec le mode développeur et sdb depuis un ordinateur.",
   "tiz_prem": "Premium s'achète sur le web ou dans l'application Android et se débloque sur le téléviseur via votre compte Zapfy. Aucun paiement dans l'application Samsung.",
   "tiz_steps": [
@@ -497,7 +497,7 @@
   "tiz_h": "Zapfy כאן לטלוויזיות Samsung (Tizen).",
   "tiz_kicker": "Samsung TV",
   "tiz_note": "* גרסת החנות של Samsung בדרך. התקנה במצב מפתח היא על אחריותך וייתכן שתצטרך לחזור עליה אחרי עדכוני טלוויזיה.",
-  "tiz_dl": "הורד ZapfyTizen.wgt (2.0.131)",
+  "tiz_dl": "הורד ZapfyTizen.wgt (2.0.132)",
   "tiz_p": "אותו Zapfy, אותו חשבון ואותו סנכרון כמו ב-Android: שירותים, קבוצות, מועדפים וספורט עוברים איתך לטלוויזיה. האפליקציה קיימת, אבל היא עדיין לא בחנות של Samsung. בינתיים מתקינים אותה במצב מפתח וב-sdb ממחשב.",
   "tiz_prem": "Premium נרכש באינטרנט או באפליקציית Android ונפתח בטלוויזיה דרך חשבון Zapfy שלך. אין תשלום באפליקציית Samsung.",
   "tiz_steps": [
@@ -601,7 +601,7 @@
   "tiz_h": "Zapfy hadir untuk Samsung TV (Tizen).",
   "tiz_kicker": "Samsung TV",
   "tiz_note": "* Versi toko Samsung sedang dalam perjalanan. Pemasangan Mode Pengembang atas risiko Anda sendiri dan mungkin perlu diulang setelah pembaruan TV.",
-  "tiz_dl": "Unduh ZapfyTizen.wgt (2.0.131)",
+  "tiz_dl": "Unduh ZapfyTizen.wgt (2.0.132)",
   "tiz_p": "Zapfy yang sama, akun dan sinkronisasi yang sama seperti di Android: layanan, grup, favorit, dan olahraga mengikuti Anda ke TV. Aplikasinya sudah ada, tetapi belum di toko Samsung. Untuk saat ini dipasang dengan Mode Pengembang dan sdb dari komputer.",
   "tiz_prem": "Premium dibeli di web atau aplikasi Android dan dibuka di TV melalui akun Zapfy Anda. Tanpa pembayaran di aplikasi Samsung.",
   "tiz_steps": [
@@ -705,7 +705,7 @@
   "tiz_h": "Zapfy er komið á Samsung TV (Tizen).",
   "tiz_kicker": "Samsung TV",
   "tiz_note": "* Samsung-búðarútgáfan er á leiðinni. Uppsetning með Developer Mode er á þína ábyrgð og gæti þurft að endurtaka eftir uppfærslur sjónvarpsins.",
-  "tiz_dl": "Sækja ZapfyTizen.wgt (2.0.131)",
+  "tiz_dl": "Sækja ZapfyTizen.wgt (2.0.132)",
   "tiz_p": "Sama Zapfy, sami reikningur og samstilling og á Android: þjónustur, hópar, uppáhald og íþróttir fylgja þér í sjónvarpið. Appið er til en er ekki enn í Samsung-búðinni. Í bili er það sett upp með Developer Mode og sdb úr tölvu.",
   "tiz_prem": "Premium er keypt á vefnum eða í Android-appinu og opnast í sjónvarpinu í gegnum Zapfy-reikninginn þinn. Engin greiðsla í Samsung-appinu.",
   "tiz_steps": [
@@ -809,7 +809,7 @@
   "tiz_h": "Zapfy è arrivato su Samsung TV (Tizen).",
   "tiz_kicker": "Samsung TV",
   "tiz_note": "* La versione per lo store Samsung è in arrivo. L'installazione in modalità sviluppatore è a tuo rischio e potrebbe dover essere ripetuta dopo gli aggiornamenti del televisore.",
-  "tiz_dl": "Scarica ZapfyTizen.wgt (2.0.131)",
+  "tiz_dl": "Scarica ZapfyTizen.wgt (2.0.132)",
   "tiz_p": "Lo stesso Zapfy, lo stesso account e la stessa sincronizzazione di Android: servizi, gruppi, preferiti e sport ti seguono sul televisore. L'app esiste, ma non è ancora nello store Samsung. Per ora si installa con la modalità sviluppatore e sdb da un computer.",
   "tiz_prem": "Premium si acquista sul web o nell'app Android e si sblocca sul televisore tramite il tuo account Zapfy. Nessun pagamento nell'app Samsung.",
   "tiz_steps": [
@@ -913,7 +913,7 @@
   "tiz_h": "Zapfy が Samsung TV（Tizen）に登場。",
   "tiz_kicker": "Samsung TV",
   "tiz_note": "* Samsung ストア版は準備中です。開発者モードでのインストールは自己責任で、テレビのアップデート後に再インストールが必要な場合があります。",
-  "tiz_dl": "ZapfyTizen.wgt をダウンロード (2.0.131)",
+  "tiz_dl": "ZapfyTizen.wgt をダウンロード (2.0.132)",
   "tiz_p": "Android と同じ Zapfy、同じアカウントと同期。サービス、グループ、お気に入り、スポーツがテレビにも引き継がれます。アプリは存在しますが、Samsung ストアにはまだありません。当面はパソコンから開発者モードと sdb でインストールします。",
   "tiz_prem": "Premium はウェブまたは Android アプリで購入し、Zapfy アカウント経由でテレビで有効になります。Samsung アプリ内での支払いはありません。",
   "tiz_steps": [
@@ -1017,7 +1017,7 @@
   "tiz_h": "O Zapfy chegou à Samsung TV (Tizen).",
   "tiz_kicker": "Samsung TV",
   "tiz_note": "* A versão da loja Samsung está a caminho. A instalação em Modo de Programador é por sua conta e risco e pode ter de ser repetida após atualizações da TV.",
-  "tiz_dl": "Baixar ZapfyTizen.wgt (2.0.131)",
+  "tiz_dl": "Baixar ZapfyTizen.wgt (2.0.132)",
   "tiz_p": "O mesmo Zapfy, a mesma conta e sincronização do Android: serviços, grupos, favoritos e desporto seguem consigo para a TV. A aplicação existe, mas ainda não está na loja Samsung. Por agora instala-se com o Modo de Programador e sdb a partir de um computador.",
   "tiz_prem": "O Premium compra-se na web ou na aplicação Android e desbloqueia-se na TV através da sua conta Zapfy. Sem pagamentos na aplicação Samsung.",
   "tiz_steps": [
@@ -1121,7 +1121,7 @@
   "tiz_h": "Zapfy a sosit pe Samsung TV (Tizen).",
   "tiz_kicker": "Samsung TV",
   "tiz_note": "* Versiunea pentru magazinul Samsung este pe drum. Instalarea în modul dezvoltator este pe riscul tău și poate trebui repetată după actualizările televizorului.",
-  "tiz_dl": "Descarcă ZapfyTizen.wgt (2.0.131)",
+  "tiz_dl": "Descarcă ZapfyTizen.wgt (2.0.132)",
   "tiz_p": "Același Zapfy, același cont și aceeași sincronizare ca pe Android: serviciile, grupurile, favoritele și sportul te urmează pe televizor. Aplicația există, dar nu este încă în magazinul Samsung. Deocamdată se instalează cu modul dezvoltator și sdb de pe un computer.",
   "tiz_prem": "Premium se cumpără pe web sau în aplicația Android și se deblochează pe televizor prin contul tău Zapfy. Fără plăți în aplicația Samsung.",
   "tiz_steps": [
@@ -1225,7 +1225,7 @@
   "tiz_h": "Zapfy đã có cho Samsung TV (Tizen).",
   "tiz_kicker": "Samsung TV",
   "tiz_note": "* Bản cửa hàng Samsung sắp ra mắt. Cài bằng Chế độ nhà phát triển là rủi ro của bạn và có thể phải cài lại sau khi TV cập nhật.",
-  "tiz_dl": "Tải xuống ZapfyTizen.wgt (2.0.131)",
+  "tiz_dl": "Tải xuống ZapfyTizen.wgt (2.0.132)",
   "tiz_p": "Cùng Zapfy, cùng tài khoản và đồng bộ như trên Android: dịch vụ, nhóm, yêu thích và thể thao theo bạn lên TV. Ứng dụng đã có nhưng chưa lên cửa hàng Samsung. Hiện tại cài bằng Chế độ nhà phát triển và sdb từ máy tính.",
   "tiz_prem": "Premium mua trên web hoặc ứng dụng Android và mở khóa trên TV qua tài khoản Zapfy của bạn. Không thanh toán trong ứng dụng Samsung.",
   "tiz_steps": [
@@ -1329,7 +1329,7 @@
   "tiz_h": "Zapfy 已登陸 Samsung TV（Tizen）。",
   "tiz_kicker": "Samsung TV",
   "tiz_note": "* Samsung 商店版即將推出。開發者模式安裝風險自負，電視更新後可能需要重新安裝。",
-  "tiz_dl": "下載 ZapfyTizen.wgt (2.0.131)",
+  "tiz_dl": "下載 ZapfyTizen.wgt (2.0.132)",
   "tiz_p": "與 Android 相同的 Zapfy、相同帳戶與同步：服務、群組、最愛與體育都會跟著你到電視上。應用程式已存在，但尚未上架 Samsung 商店。目前需從電腦以開發者模式和 sdb 安裝。",
   "tiz_prem": "Premium 在網路或 Android 應用程式購買，並透過你的 Zapfy 帳戶在電視上解鎖。Samsung 應用程式內不收款。",
   "tiz_steps": [
