@@ -8,6 +8,7 @@ SITE = "https://murre87.github.io/zapfy-site/"
 PLAY = "https://play.google.com/store/apps/details?id=app.zapfy"
 APK = "https://github.com/murre87/zapfy-site/releases/latest/download/zapfy.apk"
 MAIL = "info@profitalgos.com"
+DISCORD = "https://discord.gg/rMNmxD6GUQ"
 
 T = {
 "sv": dict(
@@ -102,7 +103,7 @@ T = {
   ],
   cta_h="Gör din IPTV snygg i kväll.",
   cta_p="Gratis på Google Play. Premium 69 kr/år eller 249 kr för alltid.",
-  foot_privacy="Integritetspolicy", foot_contact="Kontakt",
+  foot_privacy="Integritetspolicy", foot_contact="Kontakt", foot_discord="Gå med i vår Discord",
  foot_note="Google Play och Chromecast är varumärken som tillhör Google LLC.",
  legal="* Exempelbilder. Zapfy är bara en spelare och stödjer inte olaglig IPTV. Du behöver en egen laglig tjänst.", shot_alt={"01b_home_top10": "Zapfys startsida med topp 10 och fortsätt titta", "08_live_guide": "Tv-guiden i Zapfy", "05_series_detail": "Seriesida med säsonger och fortsätt-knapp",
             "06_quality_picker": "Val av nedladdningskvalitet", "09_saved": "Nedladdat med lagringsmätare", "03_film_detail": "Filmsida", "07_live_list": "Kanallista", "02_films": "Filmer"},
@@ -199,7 +200,7 @@ T = {
   ],
   cta_h="Make your IPTV look good tonight.",
   cta_p="Free on Google Play. Premium 69 SEK/year or 249 SEK forever.",
-  foot_privacy="Privacy policy", foot_contact="Contact",
+  foot_privacy="Privacy policy", foot_contact="Contact", foot_discord="Join our Discord",
  foot_note="Google Play and Chromecast are trademarks of Google LLC.",
  legal="* Example images only. Zapfy is a player only and does not support illegal IPTV. You need your own lawful service.", shot_alt={"01b_home_top10": "Zapfy home screen with Top 10 and continue watching", "08_live_guide": "The Zapfy TV guide", "05_series_detail": "Series page with seasons and resume button",
             "06_quality_picker": "Choosing download quality", "09_saved": "Downloads with storage meter", "03_film_detail": "Film page", "07_live_list": "Channel list", "02_films": "Films"},
@@ -395,6 +396,7 @@ def page(t):
     <a class="brand" href="./">{LOGO}<span>Zapfy</span></a>
     <nav><a href="{r}{'privacy/#svenska' if L == 'sv' else 'privacy/'}">{e(t["foot_privacy"])}</a>
     <a href="mailto:info@profitalgos.com">{e(t["foot_contact"])}: info@profitalgos.com</a>
+    <a href="{DISCORD}" rel="noopener">{e(t["foot_discord"])}</a>
     <a href="{t["other_href"]}" lang="{t["other"]}">{e(t["other_label"])}</a></nav>
   </div>
   <p class="small">{e(t["legal"])}</p><p class="small">{e(t["foot_note"])}</p>
@@ -544,7 +546,7 @@ def privacy():
 def localized(code):
     import copy
     x=json.load(open("tools/i18n.json"))[code]; t=copy.deepcopy(T["en"])
-    for k in ("title","desc","nav","h1","lead","play_small","more","hero_note","works","get","dl_btn","dl_meta","cast_h","cast_p","big_h","big_p","priv_h","prem_h","prem_p","buy_year","buy_life","buy_note","faq_h","cta_h","legal","tiz_kicker","tiz_h","tiz_p","tiz_prem","tiz_note","tiz_dl"):
+    for k in ("title","desc","nav","h1","lead","play_small","more","hero_note","works","get","dl_btn","dl_meta","cast_h","cast_p","big_h","big_p","priv_h","prem_h","prem_p","buy_year","buy_life","buy_note","faq_h","cta_h","legal","tiz_kicker","tiz_h","tiz_p","tiz_prem","tiz_note","tiz_dl","foot_discord"):
         if k in x: t[k]=x[k]
     t["lang"]=code; t["root"]="../"; t["other"]="en"; t["other_label"]="English"; t["other_href"]="../"
     t["f"]=[(x["feat_k"][i],x["feat_h"][i],x["feat_p"][i],x["feat_li"][i],shot) for i,shot in enumerate(["01b_home_top10","08_live_guide","05_series_detail"])]

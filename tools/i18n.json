@@ -101,7 +101,8 @@
   "works": "يعمل مع",
   "buy_year": "اشترِ Premium – ‏69 SEK سنويًا",
   "buy_life": "اشترِ مدى الحياة – ‏249 SEK",
-  "buy_note": "يرتبط الشراء بحساب Zapfy الخاص بك ويفتح Premium على ما يصل إلى 5 أجهزة. سجّل الدخول في صفحة الشراء أولًا."
+  "buy_note": "يرتبط الشراء بحساب Zapfy الخاص بك ويفتح Premium على ما يصل إلى 5 أجهزة. سجّل الدخول في صفحة الشراء أولًا.",
+  "foot_discord": "انضم إلى Discord الخاص بنا"
  },
  "cs": {
   "big_h": "Na velké obrazovce jako doma.",
@@ -205,7 +206,8 @@
   "works": "Funguje s",
   "buy_year": "Koupit Premium – 69 SEK ročně",
   "buy_life": "Koupit navždy – 249 SEK",
-  "buy_note": "Nákup se propojí s vaším účtem Zapfy a odemkne Premium až na 5 zařízeních. Nejprve se přihlaste na stránce nákupu."
+  "buy_note": "Nákup se propojí s vaším účtem Zapfy a odemkne Premium až na 5 zařízeních. Nejprve se přihlaste na stránce nákupu.",
+  "foot_discord": "Připojte se k našemu Discordu"
  },
  "de": {
   "big_h": "Auf dem großen Bildschirm genauso zu Hause.",
@@ -309,7 +311,8 @@
   "works": "Funktioniert mit",
   "buy_year": "Premium kaufen – 69 SEK/Jahr",
   "buy_life": "Lifetime kaufen – 249 SEK",
-  "buy_note": "Der Kauf wird mit deinem Zapfy-Konto verknüpft und schaltet Premium auf bis zu 5 Geräten frei. Melde dich zuerst auf der Kaufseite an."
+  "buy_note": "Der Kauf wird mit deinem Zapfy-Konto verknüpft und schaltet Premium auf bis zu 5 Geräten frei. Melde dich zuerst auf der Kaufseite an.",
+  "foot_discord": "Tritt unserem Discord bei"
  },
  "fr": {
   "big_h": "Tout aussi à l'aise sur grand écran.",
@@ -413,7 +416,8 @@
   "works": "Compatible avec",
   "buy_year": "Acheter Premium – 69 SEK/an",
   "buy_life": "Acheter à vie – 249 SEK",
-  "buy_note": "L'achat est lié à votre compte Zapfy et débloque Premium sur 5 appareils maximum. Connectez-vous d'abord sur la page d'achat."
+  "buy_note": "L'achat est lié à votre compte Zapfy et débloque Premium sur 5 appareils maximum. Connectez-vous d'abord sur la page d'achat.",
+  "foot_discord": "Rejoignez notre Discord"
  },
  "he": {
   "big_h": "מרגיש בבית גם על המסך הגדול.",
@@ -517,7 +521,8 @@
   "works": "עובד עם",
   "buy_year": "קנו Premium – ‏69 SEK לשנה",
   "buy_life": "קנו לכל החיים – ‏249 SEK",
-  "buy_note": "הרכישה מקושרת לחשבון Zapfy שלכם ופותחת את Premium בעד 5 מכשירים. התחברו תחילה בדף הרכישה."
+  "buy_note": "הרכישה מקושרת לחשבון Zapfy שלכם ופותחת את Premium בעד 5 מכשירים. התחברו תחילה בדף הרכישה.",
+  "foot_discord": "הצטרפו ל-Discord שלנו"
  },
  "id": {
   "big_h": "Senyaman di rumah di layar besar.",
@@ -621,7 +626,8 @@
   "works": "Bekerja dengan",
   "buy_year": "Beli Premium – 69 SEK/tahun",
   "buy_life": "Beli selamanya – 249 SEK",
-  "buy_note": "Pembelian terhubung ke akun Zapfy Anda dan membuka Premium di hingga 5 perangkat. Masuk dulu di halaman pembelian."
+  "buy_note": "Pembelian terhubung ke akun Zapfy Anda dan membuka Premium di hingga 5 perangkat. Masuk dulu di halaman pembelian.",
+  "foot_discord": "Gabung Discord kami"
  },
  "is": {
   "big_h": "Eins og heima á stóra skjánum.",
@@ -725,7 +731,8 @@
   "works": "Virkar með",
   "buy_year": "Kaupa Premium – 69 SEK á ári",
   "buy_life": "Kaupa að eilífu – 249 SEK",
-  "buy_note": "Kaupin tengjast Zapfy-reikningnum þínum og opna Premium á allt að 5 tækjum. Skráðu þig fyrst inn á kaupsiðunni."
+  "buy_note": "Kaupin tengjast Zapfy-reikningnum þínum og opna Premium á allt að 5 tækjum. Skráðu þig fyrst inn á kaupsiðunni.",
+  "foot_discord": "Gakktu í Discordið okkar"
  },
  "it": {
   "big_h": "A suo agio anche sul grande schermo.",
@@ -829,7 +836,8 @@
   "works": "Compatibile con",
   "buy_year": "Acquista Premium – 69 SEK/anno",
   "buy_life": "Acquista a vita – 249 SEK",
-  "buy_note": "L'acquisto è collegato al tuo account Zapfy e sblocca Premium su un massimo di 5 dispositivi. Accedi prima alla pagina di acquisto."
+  "buy_note": "L'acquisto è collegato al tuo account Zapfy e sblocca Premium su un massimo di 5 dispositivi. Accedi prima alla pagina di acquisto.",
+  "foot_discord": "Unisciti al nostro Discord"
  },
  "ja": {
   "big_h": "大画面でも、まるで自宅のように。",
@@ -933,7 +941,8 @@
   "works": "対応サービス",
   "buy_year": "Premiumを購入 – 年額69 SEK",
   "buy_life": "買い切りを購入 – 249 SEK",
-  "buy_note": "購入はZapfyアカウントに紐づき、最大5台のデバイスでPremiumが有効になります。まず購入ページでログインしてください。"
+  "buy_note": "購入はZapfyアカウントに紐づき、最大5台のデバイスでPremiumが有効になります。まず購入ページでログインしてください。",
+  "foot_discord": "Discordに参加する"
  },
  "pt": {
   "big_h": "Igualmente à vontade no grande ecrã.",
@@ -1037,7 +1046,8 @@
   "works": "Funciona com",
   "buy_year": "Comprar Premium – 69 SEK/ano",
   "buy_life": "Comprar para sempre – 249 SEK",
-  "buy_note": "A compra fica ligada à sua conta Zapfy e desbloqueia o Premium em até 5 dispositivos. Inicie sessão primeiro na página de compra."
+  "buy_note": "A compra fica ligada à sua conta Zapfy e desbloqueia o Premium em até 5 dispositivos. Inicie sessão primeiro na página de compra.",
+  "foot_discord": "Junte-se ao nosso Discord"
  },
  "ro": {
   "big_h": "La fel de acasă pe ecranul mare.",
@@ -1141,7 +1151,8 @@
   "works": "Funcționează cu",
   "buy_year": "Cumpără Premium – 69 SEK/an",
   "buy_life": "Cumpără pe viață – 249 SEK",
-  "buy_note": "Achiziția este legată de contul tău Zapfy și deblochează Premium pe până la 5 dispozitive. Autentifică-te mai întâi pe pagina de cumpărare."
+  "buy_note": "Achiziția este legată de contul tău Zapfy și deblochează Premium pe până la 5 dispozitive. Autentifică-te mai întâi pe pagina de cumpărare.",
+  "foot_discord": "Alătură-te Discord-ului nostru"
  },
  "vi": {
   "big_h": "Thoải mái như ở nhà trên màn hình lớn.",
@@ -1245,7 +1256,8 @@
   "works": "Hoạt động với",
   "buy_year": "Mua Premium – 69 SEK/năm",
   "buy_life": "Mua trọn đời – 249 SEK",
-  "buy_note": "Giao dịch được liên kết với tài khoản Zapfy của bạn và mở khóa Premium trên tối đa 5 thiết bị. Hãy đăng nhập trên trang mua trước."
+  "buy_note": "Giao dịch được liên kết với tài khoản Zapfy của bạn và mở khóa Premium trên tối đa 5 thiết bị. Hãy đăng nhập trên trang mua trước.",
+  "foot_discord": "Tham gia Discord của chúng tôi"
  },
  "zh-Hant": {
   "big_h": "在大螢幕上同樣自在。",
@@ -1349,6 +1361,7 @@
   "works": "支援",
   "buy_year": "購買 Premium – 每年 69 SEK",
   "buy_life": "購買終身版 – 249 SEK",
-  "buy_note": "購買會連結到你的 Zapfy 帳戶，並在最多 5 台裝置上解鎖 Premium。請先在購買頁面登入。"
+  "buy_note": "購買會連結到你的 Zapfy 帳戶，並在最多 5 台裝置上解鎖 Premium。請先在購買頁面登入。",
+  "foot_discord": "加入我們的 Discord"
  }
 }
