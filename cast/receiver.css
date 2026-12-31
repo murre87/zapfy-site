@@ -1,18 +1,8 @@
-/* Zapfy: look of Google's Styled Media Receiver on the TV (registered in the Cast Developer Console).
-   Copyright (C) 2026 ProfitAlgos. All rights reserved. */
+/* Zapfy: Styled Media Receiver look. vc329: dark Nordic blue like the app loading view, ice-blue progress. */
 .background {
-  background: #1b1c20 radial-gradient(120% 90% at 30% 20%, #33363d 0%, #1b1c20 60%, #121316 100%);
+  background: #04121f radial-gradient(120% 90% at 30% 20%, #0a2a44 0%, #04121f 60%, #020a13 100%);
 }
-.logo {
-  background-image: url(logo.png);
-}
-.progressBar {
-  background-color: #F2A93B;
-}
-.splash {
-  background-image: url(splash.jpg);
-}
-.watermark {
-  background-image: url(watermark.png);
-  background-size: 57px 57px;
-}
+.logo { background-image: url(logo.png); }
+.progressBar { background-color: #8FD8FF; }
+.splash { background-image: url(splash.jpg); }
+.watermark { background-image: url(watermark.png); background-size: 57px 57px; }
