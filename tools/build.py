@@ -81,7 +81,7 @@ T = {
             ("Installera med sdb", "På datorn: sdb connect till tv:ns IP-adress och installera Zapfy-paketet (.wgt) med sdb. Inget Samsung-konto eller butiksköp behövs."),
             ("Logga in med Zapfy-kontot", "Öppna Zapfy på tv:n och logga in med samma konto som på mobilen. Tjänster och inställningar synkas krypterat.")],
   tiz_prem="Premium köps på webben eller i Android-appen och låses upp på tv:n via ditt Zapfy-konto. Ingen betalning i Samsung-appen.",
-  tiz_dl="Ladda ner ZapfyTizen.wgt (2.0.135, 1,6 MB)",
+  tiz_dl="Ladda ner ZapfyTizen.wgt (2.0.136, 1,6 MB)",
   tiz_note="* Samsung-butiken är på väg. Developer Mode-installation är på egen risk och kan behöva göras om efter tv-uppdateringar.",
   prem_kicker="Gratis och Premium",
   prem_h="Börja gratis. Lås upp allt när du vill.",
@@ -178,7 +178,7 @@ T = {
             ("Install with sdb", "On the computer: sdb connect to the TV's IP address and install the Zapfy package (.wgt) with sdb. No Samsung account or store purchase needed."),
             ("Sign in with your Zapfy account", "Open Zapfy on the TV and sign in with the same account as on your phone. Services and settings sync encrypted.")],
   tiz_prem="Premium is bought on the web or in the Android app and unlocked on the TV through your Zapfy account. No payment in the Samsung app.",
-  tiz_dl="Download ZapfyTizen.wgt (2.0.135, 1.6 MB)",
+  tiz_dl="Download ZapfyTizen.wgt (2.0.136, 1.6 MB)",
   tiz_note="* The Samsung store version is on its way. Developer Mode installation is at your own risk and may need redoing after TV updates.",
   prem_kicker="Free and Premium",
   prem_h="Start free. Unlock everything when you like.",
@@ -354,7 +354,7 @@ def page(t):
 <section class="tizen" id="samsung-tv"><div class="tiz-in">
   <p class="kicker">{e(t["tiz_kicker"])}</p><h2>{e(t["tiz_h"])}</h2><p class="lead2">{e(t["tiz_p"])}</p>
   <ol class="tiz-steps">{tiz_steps}</ol>
-  <p><a class="btn" href="{r}downloads/2.0.135/ZapfyTizen.wgt" download>{e(t["tiz_dl"])}</a></p>
+  <p><a class="btn" href="{r}downloads/2.0.136/ZapfyTizen.wgt" download>{e(t["tiz_dl"])}</a></p>
   <p>{e(t["tiz_prem"])}</p><p class="small">{e(t["tiz_note"])}</p>
 </div></section>
 
