@@ -70,7 +70,7 @@ T = {
   priv_h="Dina inloggningar stannar i telefonen.",
   priv=[
     ("Konto om du vill", "Zapfy-konto med e-postkod, Google, Apple, Microsoft eller Samsung synkar tjänster, grupper, favoriter och sport mellan TV och mobil. Premium följer kontot."),
-    ("Ingen reklam", "Inga annonser och ingen spårning för reklam."),
+    ("Ingen reklam", "Inga annonser och ingen spårning för reklam. Besök på webbplatsen mäts med Google Analytics (annonsanpassning av)."),
     ("Krypterad synk", "Din setup sparas krypterat. Tjänsteuppgifter och lösenord hamnar aldrig i kraschdata."),
     ("Kraschinsamling med avstängning", "Kraschrapporter hjälper oss fixa fel och är på som standard. Stäng av i inställningar när du vill."),
   ],
@@ -167,7 +167,7 @@ T = {
   priv_h="Your logins stay on your phone.",
   priv=[
     ("Account if you want", "A Zapfy account with email code, Google, Apple, Microsoft or Samsung syncs services, groups, favourites and sport across TV and phone. Premium follows the account."),
-    ("No ads", "No adverts and no ad tracking."),
+    ("No ads", "No adverts and no ad tracking. Website visits are measured with Google Analytics (ad personalisation off)."),
     ("Encrypted sync", "Your setup is stored encrypted. Service details and passwords never end up in crash data."),
     ("Crash reports with an off switch", "Crash reports help us fix faults and are on by default. Turn them off in settings any time."),
   ],
@@ -295,7 +295,7 @@ def page(t):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{r}assets/site.css">
+<link rel="stylesheet" href="{r}assets/site.css"> <script async src="https://www.googletagmanager.com/gtag/js?id=G-B5945HBST7"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag('consent','default',{{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'}});gtag('js',new Date());gtag('config','G-B5945HBST7');</script>
 </head>
 <body>
 <header class="top"><div class="top-in">
