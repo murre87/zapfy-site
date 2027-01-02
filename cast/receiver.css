@@ -3,6 +3,6 @@
   background: #04121f radial-gradient(120% 90% at 30% 20%, #0a2a44 0%, #04121f 60%, #020a13 100%);
 }
 .logo { background-image: url(logo.png); }
-.progressBar { background-color: #8FD8FF; }
+.progressBar { background-color: #4CC9E8; }
 .splash { background-image: url(splash.jpg); }
 .watermark { background-image: url(watermark.png); background-size: 57px 57px; }
