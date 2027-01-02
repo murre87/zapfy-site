@@ -6,3 +6,15 @@
 .progressBar { background-color: #4CC9E8; }
 .splash { background-image: url(splash.jpg); }
 .watermark { background-image: url(watermark.png); background-size: 57px 57px; }
+
+cast-media-player { --progress-color: #4CC9E8; --live-progress-color: #4CC9E8; }
+/* Zapfy's picture while something loads. */
+.player[data-state='loading'] .splash { display: block; }
+/* Zapfy's logo with the menu: when paused, and a few seconds as the picture starts. */
+.player[data-media-category='VIDEO'][data-state='paused'] .foreground::after,
+.player[data-media-category='VIDEO'][data-state='playing'] .foreground::after {
+  content: ''; position: absolute; top: 5%; right: 4%; width: 15%; height: 17%;
+  background: url(logo.png) right top / contain no-repeat;
+}
+.player[data-media-category='VIDEO'][data-state='playing'] .foreground::after { animation: zapfy-out 1s 5s forwards; }
+@keyframes zapfy-out { to { opacity: 0; } }
